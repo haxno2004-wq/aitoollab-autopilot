@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T15:32:38.373Z",
+  "fetchedAt": "2026-11-28T23:42:56.156Z",
   "candidates": [
     {
       "source": "hn",
@@ -48,37 +48,19 @@
     },
     {
       "source": "hn",
-      "topic": "Michael Nielsen took down his book on neural nets",
+      "topic": "Audible removes download option for purchased audiobooks",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+      "topic": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Convex skills send the user's app idea to a remote server without telling them",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Claude Code sabotage: preliminary benchmarking",
+      "topic": "Silently degrading the model's capabilities is sabotage",
       "score": 4,
       "meta": {}
     },
@@ -108,25 +90,13 @@
     },
     {
       "source": "hn",
-      "topic": "GPT 6.2 Astra Solves a Historical Mystery",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The Balatro Timeline",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Loom seamlessly combines weaving, knitting and braiding",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Audible removes download option for purchased audiobooks",
+      "topic": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
       "score": 3,
       "meta": {}
     },
@@ -174,25 +144,19 @@
     },
     {
       "source": "hn",
-      "topic": "Knuth: Moratorium on Error Reports",
+      "topic": "Gmail \"Send as\" ends January 2027",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
+      "topic": "Show HN: I made a tiny live replica of SFO",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
+      "topic": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
       "score": 2,
       "meta": {}
     },
@@ -216,37 +180,85 @@
     },
     {
       "source": "hn",
-      "topic": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "topic": "Computer Disease",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "What Is the Metabolism-First Theory for the Origin of Life?",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The AI-designed USB-C LTE Modem is built, and it makes calls",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "IBM MVS 3.8j Community Edition (52-year old OS)",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Swapping Jolt's sorted collections to a B+tree",
+      "topic": "Physics Breakthrough Simulator",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "How Old Electromechanical Pinball Machines Work",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Civet: TypeScript superset that favors more types and less typing",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "1984 Hosting services are currently being brought back online",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Werner Vogels' Tech predictions for 2027 and beyond",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: Archive95, an independent archive of the early web",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Leaked Rosstat data reveals 500k Russian war dead",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Connect to a livestream and make a robot toss balls",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
       "score": 1,
       "meta": {}
     },
@@ -336,25 +348,25 @@
     },
     {
       "source": "hn",
-      "topic": "Sydney Fire Ant Infestation",
+      "topic": "PocketBase has moved off GitHub",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Physics Breakthrough Simulator",
+      "topic": "Language Modeling Is Compression [pdf]",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "AI Isn't That Dangerous",
+      "topic": "Tilapia are multi-jawed monsters",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Skala by Bjango",
+      "topic": "Nightmare mode: simulating disk failures",
       "score": 0,
       "meta": {}
     }
