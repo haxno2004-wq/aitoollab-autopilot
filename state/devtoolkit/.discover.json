@@ -1,12 +1,18 @@
 {
-  "fetchedAt": "2026-11-28T23:42:50.820Z",
+  "fetchedAt": "2026-11-29T15:34:50.278Z",
   "candidates": [
+    {
+      "source": "hn",
+      "topic": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+      "score": 7,
+      "meta": {}
+    },
     {
       "source": "github",
       "topic": "awesome-obsidian: A curated list of awesome Obsidian plugins, themes, CSS snippets, publishing engines, CLI workflows, companion apps, start",
       "score": 6,
       "meta": {
-        "stars": 121,
+        "stars": 134,
         "url": "https://github.com/thebigby10/awesome-obsidian"
       }
     },
@@ -18,151 +24,151 @@
     },
     {
       "source": "hn",
-      "topic": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Silently degrading the model's capabilities is sabotage",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Loom seamlessly combines weaving, knitting and braiding",
-      "score": 3,
+      "topic": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "topic": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "An exhaustive review of design tool hover areas",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: I made a tiny live replica of SFO",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Gmail \"Send as\" ends January 2027",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: I made a tiny live replica of SFO",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Computer Disease",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Physics Breakthrough Simulator",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "How Old Electromechanical Pinball Machines Work",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Civet: TypeScript superset that favors more types and less typing",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "What Changes When You Upgrade from PostgreSQL 18 to 19",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "1984 Hosting services are currently being brought back online",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Werner Vogels' Tech predictions for 2027 and beyond",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Archive95, an independent archive of the early web",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Leaked Rosstat data reveals 500k Russian war dead",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Connect to a livestream and make a robot toss balls",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-      "score": 1,
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "PocketBase has moved off GitHub",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: A free online PDF editor that runs in the browser",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Computer Disease",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Google account banned due to Gemini usage",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Optimizing Rustc's next trait solver",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Get a Cable Modem Go to Jail",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Vernor Vinge: The curse of the mummy's tomb",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Borland's DOS compilers, rebuilt from their own binaries",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Your family should have a shared two-factor authentication code",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Hacker Laws",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Language Modeling Is Compression [pdf]",
+      "topic": "Disk Utility needs loving care and attention",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Tilapia are multi-jawed monsters",
+      "topic": "Guitar Hero, but for Hand Bells",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Nightmare mode: simulating disk failures",
+      "topic": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The Math Behind Counter-Strike Surfing",
       "score": 0,
       "meta": {}
     }
