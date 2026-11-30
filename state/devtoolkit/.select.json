@@ -1,10 +1,10 @@
 {
-  "pickedAt": "2026-11-30T00:21:22.997Z",
-  "topic": "Self-hosted software development factory",
+  "pickedAt": "2026-11-30T19:15:13.619Z",
+  "topic": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
   "angle": "a pragmatic setup-and-use guide focused on what it's genuinely good at, plus who should skip it",
-  "slug": "self-hosted-software-development-factory",
+  "slug": "nvdriver-is-a-clean-room-open-source-rust-linux-kernel-driver-fo",
   "source": "hn",
   "sourceMeta": {},
-  "finalScore": 7,
+  "finalScore": 6,
   "remaining": 29
 }
