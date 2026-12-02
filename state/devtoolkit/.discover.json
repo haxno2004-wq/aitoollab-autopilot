@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T02:32:45.097Z",
+  "fetchedAt": "2026-12-02T15:09:14.361Z",
   "candidates": [
     {
       "source": "hn",
@@ -21,25 +21,31 @@
     },
     {
       "source": "hn",
-      "topic": "Warren Buffett has died",
-      "score": 3,
+      "topic": "ATProto's private data protocol is now in beta",
+      "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Michael Caine has died",
-      "score": 3,
+      "topic": "Code-driven AI illustrations are more useful than images from image models",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "OpenMono: The open-source mono font",
+      "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Cryptopocalypse",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Goals don't work. Rely on your values",
       "score": 3,
       "meta": {}
     },
@@ -51,43 +57,49 @@
     },
     {
       "source": "hn",
-      "topic": "ATProto's private data protocol is now in beta",
+      "topic": "Don't Trust People Who Talk Like This",
       "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "GTA 6 and the weaponization of copyright",
-      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "TinyGo 0.45.0",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "topic": "Finding your ISP router's credentials",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "topic": "The Moat Is Sinking",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "How Neo4j built a graph database in 20 years and 10 weeks",
+      "topic": "Show HN: Learn Japanese kanji by understanding their parts",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
       "score": 2,
       "meta": {}
     },
@@ -99,79 +111,31 @@
     },
     {
       "source": "hn",
-      "topic": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "topic": "The Bitter Lesson Ate Your AI Factory",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "topic": "Objections to \"AI\"",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "topic": "Writing a primitive Forth in JavaScript",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "So you just bought a $450M Leonardo da Vinci painting. Now what?",
+      "topic": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The cost of misdiagnosing a performance problem",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Baggins End",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Unnatural Maths",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The invention of the supermarket",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Jovial J73 Compiler",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Finding your ISP router's credentials",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Lithography War: Never Interrupt the Enemy",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Gully Cricket",
+      "topic": "Paprika Powers This Village in Serbia",
       "score": 0,
       "meta": {}
     }
