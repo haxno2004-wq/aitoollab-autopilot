@@ -1,10 +1,10 @@
 {
-  "pickedAt": "2026-12-02T02:32:41.266Z",
-  "topic": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-  "angle": "a practical head-to-head comparison with a clear decision framework",
-  "slug": "claude-5-minute-prompt-cache-vs-gpt-30-minute-cache-the-cost-of",
+  "pickedAt": "2026-12-02T15:09:12.170Z",
+  "topic": "Amazon Ergo: A fast, cost-effective open-weights model",
+  "angle": "a hands-on review framing: what it is, where it shines, where it fails, and who should use it",
+  "slug": "amazon-ergo-a-fast-cost-effective-open-weights-model",
   "source": "hn",
   "sourceMeta": {},
-  "finalScore": 7,
-  "remaining": 45
+  "finalScore": 4,
+  "remaining": 38
 }
