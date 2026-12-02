@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-01T08:33:57.827Z",
+  "fetchedAt": "2026-12-02T02:32:41.226Z",
   "candidates": [
     {
       "source": "hn",
-      "topic": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "topic": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
       "score": 7,
       "meta": {}
     },
@@ -15,12 +15,6 @@
         "points": 20,
         "url": "https://github.com/katanemo/archgw"
       }
-    },
-    {
-      "source": "hn",
-      "topic": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "score": 6,
-      "meta": {}
     },
     {
       "source": "hn",
@@ -42,12 +36,6 @@
     },
     {
       "source": "hn",
-      "topic": "A Visual Guide to Agent Harnesses",
-      "score": 5,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Show HN: A tool to safely migrate GitHub Actions workflows to Ubuntu-slim runner",
       "score": 4,
       "meta": {
@@ -66,19 +54,13 @@
     },
     {
       "source": "hn",
-      "topic": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "topic": "Amazon Ergo: A fast, cost-effective open-weights model",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+      "topic": "Ty 1.0: Fast Python type checker and language server",
       "score": 4,
       "meta": {}
     },
@@ -108,19 +90,43 @@
     },
     {
       "source": "hn",
-      "topic": "We Must Pace the Frontier, Part 2",
+      "topic": "Warren Buffett has died",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "topic": "Michael Caine has died",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "topic": "Cryptopocalypse",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Goals don't work. Rely on your values",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Advent of Code 2026",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "ATProto's private data protocol is now in beta",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
       "score": 3,
       "meta": {}
     },
@@ -168,55 +174,31 @@
     },
     {
       "source": "hn",
-      "topic": "Usb2shell: Root on Linux from a USB Plug-In",
+      "topic": "GTA 6 and the weaponization of copyright",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "People must remain in control of the future",
+      "topic": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Writing a paper is no longer a signal",
+      "topic": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Netflix turns low-fidelity media into production-grade HDR with GlowNet",
+      "topic": "Amazon S3 now supports reading parts of multipart uploads in progress",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Red heads are linked to a mutation that makes them resistant to anesthesia",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
+      "topic": "How Neo4j built a graph database in 20 years and 10 weeks",
       "score": 2,
       "meta": {}
     },
@@ -240,49 +222,43 @@
     },
     {
       "source": "hn",
-      "topic": "iOS on iPod Nano",
+      "topic": "TCP/IP over the air with LinHT",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Post-quantum cryptography is still safe",
+      "topic": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Why is the keyboard and telephone numbers in a different order?",
+      "topic": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Cause of FAA systems failure that grounded flights nationwide identified",
+      "topic": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Pegasus spyware maker registers as a Canadian lobby",
+      "topic": "So you just bought a $450M Leonardo da Vinci painting. Now what?",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "'Tremendous' sight of bird 106 miles from home",
+      "topic": "The cost of misdiagnosing a performance problem",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Notes on the Martinez-Rueda Polygon Clipping Algorithm: Segments to Paths",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Reading unreadable tapes: A universal reader for mini QIC cartridges",
+      "topic": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
       "score": 1,
       "meta": {}
     },
@@ -372,7 +348,43 @@
     },
     {
       "source": "hn",
-      "topic": "Krenov's Hand Planes",
+      "topic": "Baggins End",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Unnatural Maths",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The invention of the supermarket",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Jovial J73 Compiler",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Finding your ISP router's credentials",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Lithography War: Never Interrupt the Enemy",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: Gully Cricket",
       "score": 0,
       "meta": {}
     }
