@@ -1,12 +1,6 @@
 {
-  "fetchedAt": "2026-12-02T15:09:12.130Z",
+  "fetchedAt": "2026-12-03T07:23:31.950Z",
   "candidates": [
-    {
-      "source": "hn",
-      "topic": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "score": 7,
-      "meta": {}
-    },
     {
       "source": "hn",
       "topic": "Show HN: archgw: open-source, intelligent proxy for AI agents, built on Envoy",
@@ -15,6 +9,18 @@
         "points": 20,
         "url": "https://github.com/katanemo/archgw"
       }
+    },
+    {
+      "source": "hn",
+      "topic": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "score": 6,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Open Source Theater: How to Fake a Multinational on a Hobby Budget",
+      "score": 6,
+      "meta": {}
     },
     {
       "source": "hn",
@@ -36,6 +42,12 @@
     },
     {
       "source": "hn",
+      "topic": "The end of freelance web development",
+      "score": 5,
+      "meta": {}
+    },
+    {
+      "source": "hn",
       "topic": "Show HN: A tool to safely migrate GitHub Actions workflows to Ubuntu-slim runner",
       "score": 4,
       "meta": {
@@ -54,37 +66,31 @@
     },
     {
       "source": "hn",
-      "topic": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "topic": "NSA advises immediate transition to post-quantum cryptography",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Ty 1.0: Fast Python type checker and language server",
+      "topic": "Anthropic and OpenAI should release their secret internal models",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "ATProto's private data protocol is now in beta",
+      "topic": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Code-driven AI illustrations are more useful than images from image models",
+      "topic": "Nvidia partners with SpaceX to launch datacenters into space",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "OpenMono: The open-source mono font",
+      "topic": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
       "score": 4,
       "meta": {}
     },
@@ -114,31 +120,25 @@
     },
     {
       "source": "hn",
-      "topic": "Cryptopocalypse",
+      "topic": "What to Make of the NSA Advisory",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Advent of Code 2026",
+      "topic": "Joint statement on transition to post-quantum cryptography",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Don't Trust People Who Talk Like This",
+      "topic": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "topic": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
       "score": 3,
       "meta": {}
     },
@@ -186,31 +186,25 @@
     },
     {
       "source": "hn",
-      "topic": "TinyGo 0.45.0",
+      "topic": "Zig gets improved float parser/formatter",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Finding your ISP router's credentials",
+      "topic": "Laravel Go",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The Moat Is Sinking",
+      "topic": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Show HN: Learn Japanese kanji by understanding their parts",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "topic": "After a year of tinkering, my factory is finally running smoothly",
       "score": 2,
       "meta": {}
     },
@@ -234,31 +228,49 @@
     },
     {
       "source": "hn",
-      "topic": "TCP/IP over the air with LinHT",
+      "topic": "Ask HN: Who is hiring? (December 2026)",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The Bitter Lesson Ate Your AI Factory",
+      "topic": "Subminute CI",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Objections to \"AI\"",
+      "topic": "Meta Announces IRL App",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Writing a primitive Forth in JavaScript",
+      "topic": "The E-ink Computing Challenge",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "topic": "Dfdu: Fast disk usage browser for the terminal and desktop",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "We moved 1.7 TB off pgvector to our own Rust search engine",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Fairy Tales Could Be Older Than You Ever Imagined",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
       "score": 1,
       "meta": {}
     },
@@ -348,7 +360,25 @@
     },
     {
       "source": "hn",
-      "topic": "Paprika Powers This Village in Serbia",
+      "topic": "Agent harnesses need their eBPF",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Jeff Dean's startup raises $1.2B",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Why the NSA Wants You to Hurry",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Only 22% of new sites run WordPress",
       "score": 0,
       "meta": {}
     }
