@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T07:23:31.950Z",
+  "fetchedAt": "2026-12-03T19:32:37.449Z",
   "candidates": [
     {
       "source": "hn",
@@ -9,18 +9,6 @@
         "points": 20,
         "url": "https://github.com/katanemo/archgw"
       }
-    },
-    {
-      "source": "hn",
-      "topic": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "score": 6,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Open Source Theater: How to Fake a Multinational on a Hobby Budget",
-      "score": 6,
-      "meta": {}
     },
     {
       "source": "hn",
@@ -39,12 +27,6 @@
         "points": 156,
         "url": "https://www.youtube.com/watch?v=sRPnX_f2V_c"
       }
-    },
-    {
-      "source": "hn",
-      "topic": "The end of freelance web development",
-      "score": 5,
-      "meta": {}
     },
     {
       "source": "hn",
@@ -72,25 +54,13 @@
     },
     {
       "source": "hn",
-      "topic": "Anthropic and OpenAI should release their secret internal models",
+      "topic": "Cloudflare will be fully post-quantum in 2027",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Nvidia partners with SpaceX to launch datacenters into space",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "topic": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
       "score": 4,
       "meta": {}
     },
@@ -120,25 +90,13 @@
     },
     {
       "source": "hn",
-      "topic": "What to Make of the NSA Advisory",
+      "topic": "Anatomy of an AI Kill Chain",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Joint statement on transition to post-quantum cryptography",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+      "topic": "Prelude 9B open European model",
       "score": 3,
       "meta": {}
     },
@@ -186,25 +144,31 @@
     },
     {
       "source": "hn",
-      "topic": "Zig gets improved float parser/formatter",
+      "topic": "Introducing MiniMax M4",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Laravel Go",
+      "topic": "How Far Behind Are Open-Weight Models?",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "topic": "Laravel for COBOL",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "After a year of tinkering, my factory is finally running smoothly",
+      "topic": "Rex is now available to everyone",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
       "score": 2,
       "meta": {}
     },
@@ -228,43 +192,55 @@
     },
     {
       "source": "hn",
-      "topic": "Ask HN: Who is hiring? (December 2026)",
+      "topic": "Transferring Human Thoughts into Qwen",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Subminute CI",
+      "topic": "All software sucks",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Meta Announces IRL App",
+      "topic": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The E-ink Computing Challenge",
+      "topic": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Dfdu: Fast disk usage browser for the terminal and desktop",
+      "topic": "Post-quantum key exchange in Tailscale v1.106",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "We moved 1.7 TB off pgvector to our own Rust search engine",
+      "topic": "Goldman Sachs is seeing the first signs of AI taking American jobs",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Fairy Tales Could Be Older Than You Ever Imagined",
+      "topic": "This Lady Is Hitting Every Shop in NYC",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Huang Says He Had Security Clearance but Did Not Report His Affair",
       "score": 1,
       "meta": {}
     },
@@ -360,25 +336,25 @@
     },
     {
       "source": "hn",
-      "topic": "Agent harnesses need their eBPF",
+      "topic": "Launching S3 Wormhole",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Jeff Dean's startup raises $1.2B",
+      "topic": "Mistral Crash Dynamics, aka Crashtral",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Why the NSA Wants You to Hurry",
+      "topic": "What Could Object Pascal Look Like in 2030?",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Only 22% of new sites run WordPress",
+      "topic": "Rex is now publicly available",
       "score": 0,
       "meta": {}
     }
