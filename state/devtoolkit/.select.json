@@ -1,13 +1,10 @@
 {
-  "pickedAt": "2026-12-03T19:32:36.171Z",
-  "topic": "coregold-usdt-vcc-mcp-cli-developer-toolchain-subscriptions-guide: As MCP servers and terminal-first AI coding tools take center stage in la",
-  "angle": "a step-by-step workflow tutorial with concrete setup advice and common pitfalls",
-  "slug": "coregold-usdt-vcc-mcp-cli-developer-toolchain-subscriptions-guid",
-  "source": "github",
-  "sourceMeta": {
-    "stars": 83,
-    "url": "https://github.com/ozanazhuang-eng/coregold-usdt-vcc-mcp-cli-developer-toolchain-subscriptions-guide"
-  },
-  "finalScore": 10,
-  "remaining": 24
+  "pickedAt": "2026-12-04T14:52:17.739Z",
+  "topic": "Future of Software Is Open Source",
+  "angle": "a pragmatic setup-and-use guide focused on what it's genuinely good at, plus who should skip it",
+  "slug": "future-of-software-is-open-source",
+  "source": "hn",
+  "sourceMeta": {},
+  "finalScore": 8,
+  "remaining": 28
 }
