@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T19:32:37.449Z",
+  "fetchedAt": "2026-12-04T14:52:22.051Z",
   "candidates": [
     {
       "source": "hn",
@@ -30,6 +30,12 @@
     },
     {
       "source": "hn",
+      "topic": "How to hard-fork to save most funds in a quantum emergency",
+      "score": 5,
+      "meta": {}
+    },
+    {
+      "source": "hn",
       "topic": "Show HN: A tool to safely migrate GitHub Actions workflows to Ubuntu-slim runner",
       "score": 4,
       "meta": {
@@ -48,19 +54,25 @@
     },
     {
       "source": "hn",
-      "topic": "NSA advises immediate transition to post-quantum cryptography",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Cloudflare will be fully post-quantum in 2027",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "topic": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Post-quantum key exchange in Tailscale v1.106",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
       "score": 4,
       "meta": {}
     },
@@ -90,13 +102,61 @@
     },
     {
       "source": "hn",
-      "topic": "Anatomy of an AI Kill Chain",
+      "topic": "Rex is now available to everyone",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Prelude 9B open European model",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Qwen4-35B-A3B",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "How far behind are open-weight models?",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "I quit big tech to build with AI",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Laravel for COBOL",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Keeping HTTPS Connections Safe in Chrome",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "How I almost found the eMudhra d=4 Private Key",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Future of Software Is Open Source",
       "score": 3,
       "meta": {}
     },
@@ -144,31 +204,43 @@
     },
     {
       "source": "hn",
-      "topic": "Introducing MiniMax M4",
+      "topic": "Intellectual Debt After Generative AI",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "How Far Behind Are Open-Weight Models?",
+      "topic": "Avoiding embarrassment is getting expensive",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Laravel for COBOL",
+      "topic": "Launching S3 Wormhole",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Rex is now available to everyone",
+      "topic": "Fingerprinting Chess Players by Their Move Timings",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
+      "topic": "Am I a developer or just a good Googler?",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
       "score": 2,
       "meta": {}
     },
@@ -192,61 +264,37 @@
     },
     {
       "source": "hn",
-      "topic": "Transferring Human Thoughts into Qwen",
+      "topic": "An OS with no threads: The Actor Model",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "All software sucks",
+      "topic": "Why Aren't We Working Less?",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
+      "topic": "Honeypots that hack the hacking agent back",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+      "topic": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Post-quantum key exchange in Tailscale v1.106",
+      "topic": "Fears over OpenAI missing revenue targets prompt tech sell-off",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Goldman Sachs is seeing the first signs of AI taking American jobs",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "This Lady Is Hitting Every Shop in NYC",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Huang Says He Had Security Clearance but Did Not Report His Affair",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
+      "topic": "Examining a vintage RAM chip, I find a counterfeit with a different die",
       "score": 1,
       "meta": {}
     },
@@ -336,25 +384,7 @@
     },
     {
       "source": "hn",
-      "topic": "Launching S3 Wormhole",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Mistral Crash Dynamics, aka Crashtral",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "What Could Object Pascal Look Like in 2030?",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Rex is now publicly available",
+      "topic": "Plain Text Accounting",
       "score": 0,
       "meta": {}
     }
