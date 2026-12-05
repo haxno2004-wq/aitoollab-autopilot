@@ -90,7 +90,8 @@
     "claude-solves-two-open-problems-in-the-physics-of-black-holes",
     "ask-hn-i-have-been-unemployed-for-2y-15-years-of-experience-us-w",
     "smart-people-who-give-a-shit-use-tools",
-    "show-hn-ai-tools-that-run-in-browser-via-webgpu-with-no-uploads"
+    "show-hn-ai-tools-that-run-in-browser-via-webgpu-with-no-uploads",
+    "betterspice-is-a-free-open-source-spice-circuit-simulator"
   ],
   "usedTopics": [
     "logo-design-skill: A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, test",
@@ -236,7 +237,8 @@
     "Amber Eye: a Slay the Spire engine approaching top-level play",
     "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
     "How to hard-fork to save most funds in a quantum emergency",
-    "Show HN: AI tools that run in browser via WebGPU with no uploads"
+    "Show HN: AI tools that run in browser via WebGPU with no uploads",
+    "BetterSPICE is a free, open-source SPICE circuit simulator"
   ],
-  "lastRun": "2026-12-05T01:01:14.305Z"
+  "lastRun": "2026-12-05T15:42:10.689Z"
 }
