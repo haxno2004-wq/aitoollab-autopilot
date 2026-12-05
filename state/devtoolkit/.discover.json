@@ -1,12 +1,6 @@
 {
-  "fetchedAt": "2026-12-05T00:59:59.676Z",
+  "fetchedAt": "2026-12-05T15:38:52.082Z",
   "candidates": [
-    {
-      "source": "hn",
-      "topic": "Open Source Volumetric Capture",
-      "score": 6,
-      "meta": {}
-    },
     {
       "source": "hn",
       "topic": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
@@ -15,7 +9,7 @@
     },
     {
       "source": "hn",
-      "topic": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+      "topic": "My OpenAI Dot made a discovery without me asking",
       "score": 4,
       "meta": {}
     },
@@ -27,25 +21,31 @@
     },
     {
       "source": "hn",
-      "topic": "How I almost found the eMudhra d=4 Private Key",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Into which trinitarian heresy hath ye fallen?",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+      "topic": "Google Play Integrity locks out alternative operating systems",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "topic": "Claude still falls for old jailbreak exploits",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "California to require businesses to provide customers with human support",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "BetterSPICE is a free, open-source SPICE circuit simulator",
       "score": 4,
       "meta": {}
     },
@@ -57,115 +57,97 @@
     },
     {
       "source": "hn",
-      "topic": "Avoiding embarrassment is getting expensive",
+      "topic": "Attention Costs $100k",
       "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "HN Jobs Trends",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Claude still falls for old jailbreak exploits",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "I just heard from a reliable source that ECC P-256 was broken",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "An OS with no threads: The Actor Model",
-      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Rare books destroyed in truck crash, upending Oakland man's future",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Our next chapter: Thunderbird Technologies Corporation",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Measuring model capabilities for pacing the frontier",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Darling: Steam, WebKit and the Road to Mac OS 9",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Wax: A User-Friendly Syntax for WebAssembly",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The spectrum between coding and vibe coding",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "C64 3D first person game written in assembly by an LLM",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-      "score": 1,
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "OpenAI mcpfs: MCP Filesystem Tools",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "What broke when I enabled PQC for Git and SSH",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "NSA, NIST, and post-quantum cryptography",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Tinybrowser: A browser running directly in the browser",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Making cement in seconds just needs a big microwave",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Rust (game) is being rewritten in C#",
+      "topic": "Claude refuses to share information on Dario Amodei's wife",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Website where an animated cat generates your password",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "OpenEMR Electronic Health Record Platform Under Siege",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Why not rewrite ESLint in Rust?",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Minimax M4 Benchmarks on Artificial Analysis",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Post-Quantum GitHub SSH",
+      "topic": "SSA from Bytecode: Imperative Pearl",
       "score": 0,
       "meta": {}
     }

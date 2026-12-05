@@ -1,8 +1,8 @@
 {
-  "slug": "open-source-volumetric-capture",
-  "title": "Open Source Volumetric Capture: Practical Setup & Workflow",
-  "description": "Learn how to build a self-hosted open source volumetric capture pipeline with modern dev tools, terminal workflows, and realistic hardware expectations.",
-  "date": "2026-12-05T01:01:34.892Z",
-  "words": 1107,
+  "slug": "betterspice-is-a-free-open-source-spice-circuit-simulator",
+  "title": "BetterSPICE & Top Open-Source Circuit Simulators Guide",
+  "description": "Explore BetterSPICE and top open-source SPICE alternatives. Compare workflows, CLI tooling, and editor integrations to choose the best simulator.",
+  "date": "2026-12-05T15:44:08.316Z",
+  "words": 989,
   "provider": "gemini"
 }

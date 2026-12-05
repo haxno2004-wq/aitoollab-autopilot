@@ -1,10 +1,10 @@
 {
-  "pickedAt": "2026-12-05T00:59:59.707Z",
-  "topic": "Open Source Volumetric Capture",
-  "angle": "a pragmatic setup-and-use guide focused on what it's genuinely good at, plus who should skip it",
-  "slug": "open-source-volumetric-capture",
+  "pickedAt": "2026-12-05T15:38:52.121Z",
+  "topic": "BetterSPICE is a free, open-source SPICE circuit simulator",
+  "angle": "a curated alternatives/shortlist guide with honest trade-offs",
+  "slug": "betterspice-is-a-free-open-source-spice-circuit-simulator",
   "source": "hn",
   "sourceMeta": {},
-  "finalScore": 8,
-  "remaining": 27
+  "finalScore": 4,
+  "remaining": 24
 }
