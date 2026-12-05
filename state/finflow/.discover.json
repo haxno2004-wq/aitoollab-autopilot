@@ -1,177 +1,171 @@
 {
-  "fetchedAt": "2026-12-04T14:52:19.992Z",
+  "fetchedAt": "2026-12-05T00:59:55.497Z",
   "candidates": [
     {
       "source": "hn",
-      "topic": "How to hard-fork to save most funds in a quantum emergency",
-      "score": 5,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Cloudflare will be fully post-quantum in 2027",
+      "topic": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "topic": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Post-quantum key exchange in Tailscale v1.106",
+      "topic": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
       "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Rex is now available to everyone",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Prelude 9B open European model",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Qwen4-35B-A3B",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "How far behind are open-weight models?",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "I quit big tech to build with AI",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Laravel for COBOL",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Keeping HTTPS Connections Safe in Chrome",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "How I almost found the eMudhra d=4 Private Key",
-      "score": 3,
+      "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Future of Software Is Open Source",
-      "score": 3,
+      "topic": "Into which trinitarian heresy hath ye fallen?",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Intellectual Debt After Generative AI",
-      "score": 2,
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Avoiding embarrassment is getting expensive",
-      "score": 2,
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Launching S3 Wormhole",
-      "score": 2,
+      "topic": "HN Jobs Trends",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Fingerprinting Chess Players by Their Move Timings",
-      "score": 2,
+      "topic": "Claude still falls for old jailbreak exploits",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Am I a developer or just a good Googler?",
-      "score": 2,
+      "topic": "I just heard from a reliable source that ECC P-256 was broken",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
-      "score": 2,
+      "topic": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "score": 2,
+      "topic": "Open Source Volumetric Capture",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "An OS with no threads: The Actor Model",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Our next chapter: Thunderbird Technologies Corporation",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Measuring model capabilities for pacing the frontier",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Wax: A User-Friendly Syntax for WebAssembly",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Why Aren't We Working Less?",
+      "topic": "The spectrum between coding and vibe coding",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Honeypots that hack the hacking agent back",
+      "topic": "C64 3D first person game written in assembly by an LLM",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "topic": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "topic": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Examining a vintage RAM chip, I find a counterfeit with a different die",
-      "score": 1,
+      "topic": "Rust (game) is being rewritten in C#",
+      "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Plain Text Accounting",
+      "topic": "Minimax M4 Benchmarks on Artificial Analysis",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Post-Quantum GitHub SSH",
       "score": 0,
       "meta": {}
     }
