@@ -1,21 +1,9 @@
 {
-  "fetchedAt": "2026-12-06T00:09:19.058Z",
+  "fetchedAt": "2026-12-06T15:41:00.177Z",
   "candidates": [
     {
       "source": "hn",
       "topic": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Google Play Integrity locks out alternative operating systems",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
       "score": 4,
       "meta": {}
     },
@@ -27,139 +15,163 @@
     },
     {
       "source": "hn",
-      "topic": "OpenAI mcpfs: MCP Filesystem Tools",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Just know stuff, or how to achieve success in a machine learning Ph.D",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Your Attention Costs $100k",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Proof-oriented programming in Verus vs. Lean",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Anthropic is not living up to its ideals",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Why not rewrite ESLint in Rust?",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "OpenBridge, a modern standard for industrial UIs",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "OpenEMR Electronic Health Record Platform Under Siege",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Reinforcement Learning from Verifiable Rewards (eBook)",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "RSS Still Works",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Yes, P-256 is probably cooked",
-      "score": 1,
+      "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "The need for at least a third mobile OS option",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "LLM UI Smells and How to Avoid Them",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The bitter lesson for agent memory",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Yes, P-256 is probably cooked",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "I gave Claude a $100 drone and some instructions",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Open Music Theory",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Local models are good enough now",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Cryptography rumors are getting more specific",
+      "topic": "Linux 7.3 on a stock 4 MB Macintosh Plus",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "A growing number of heists target cargoes of kit for data centres",
+      "topic": "Minisign 2 Is Here",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Science Fiction for People Who Hate Science Fiction",
+      "topic": "How Hot Are Mitochondria?",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Royal Society Publishing Photography Competition Finalists 2026",
+      "topic": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "I'm Archiving the GTK Bindings",
+      "topic": "Handling dates and times in SQL queries with PostgreSQL",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Dexterity assessment of hospital workers: prospective comparative study",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Making It Easier to Build and Ship Games on Xbox",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The Busy Beaver Frontier (2020) [pdf]",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "All-Attention Transformer",
+      "topic": "An Antikythera Field Trip",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "13 Years' Data Fuels NASA's Prithvi AI Model",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Celestial Navigation",
+      "topic": "Variable-Length Integers in Go",
       "score": 0,
       "meta": {}
     }
