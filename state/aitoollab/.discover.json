@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T15:38:51.830Z",
+  "fetchedAt": "2026-12-06T00:09:18.901Z",
   "candidates": [
     {
       "source": "hn",
@@ -48,25 +48,7 @@
     },
     {
       "source": "hn",
-      "topic": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "My OpenAI Dot made a discovery without me asking",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Into which trinitarian heresy hath ye fallen?",
+      "topic": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "score": 4,
       "meta": {}
     },
@@ -78,19 +60,25 @@
     },
     {
       "source": "hn",
-      "topic": "Claude still falls for old jailbreak exploits",
+      "topic": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "California to require businesses to provide customers with human support",
+      "topic": "Mistral Vibe: The coding agent for chonky codebases",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "topic": "OpenAI mcpfs: MCP Filesystem Tools",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Just know stuff, or how to achieve success in a machine learning Ph.D",
       "score": 4,
       "meta": {}
     },
@@ -120,37 +108,13 @@
     },
     {
       "source": "hn",
-      "topic": "Intellectual Debt After Generative AI",
+      "topic": "Your Attention Costs $100k",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Attention Costs $100k",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Rare books destroyed in truck crash, upending Oakland man's future",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "OpenAI mcpfs: MCP Filesystem Tools",
+      "topic": "Proof-oriented programming in Verus vs. Lean",
       "score": 3,
       "meta": {}
     },
@@ -198,25 +162,49 @@
     },
     {
       "source": "hn",
-      "topic": "What broke when I enabled PQC for Git and SSH",
+      "topic": "Anthropic is not living up to its ideals",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "NSA, NIST, and post-quantum cryptography",
+      "topic": "Why not rewrite ESLint in Rust?",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Tinybrowser: A browser running directly in the browser",
+      "topic": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "topic": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "OpenBridge, a modern standard for industrial UIs",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "OpenEMR Electronic Health Record Platform Under Siege",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Reinforcement Learning from Verifiable Rewards (eBook)",
       "score": 2,
       "meta": {}
     },
@@ -240,31 +228,43 @@
     },
     {
       "source": "hn",
-      "topic": "Making cement in seconds just needs a big microwave",
+      "topic": "RSS Still Works",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Claude refuses to share information on Dario Amodei's wife",
+      "topic": "Yes, P-256 is probably cooked",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Website where an animated cat generates your password",
+      "topic": "The need for at least a third mobile OS option",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "OpenEMR Electronic Health Record Platform Under Siege",
+      "topic": "Cryptography rumors are getting more specific",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "topic": "A growing number of heists target cargoes of kit for data centres",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Science Fiction for People Who Hate Science Fiction",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Royal Society Publishing Photography Competition Finalists 2026",
       "score": 1,
       "meta": {}
     },
@@ -354,13 +354,25 @@
     },
     {
       "source": "hn",
-      "topic": "Why not rewrite ESLint in Rust?",
+      "topic": "I'm Archiving the GTK Bindings",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "SSA from Bytecode: Imperative Pearl",
+      "topic": "All-Attention Transformer",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "13 Years' Data Fuels NASA's Prithvi AI Model",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Celestial Navigation",
       "score": 0,
       "meta": {}
     }
