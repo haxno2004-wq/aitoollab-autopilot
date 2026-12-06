@@ -136,3 +136,4 @@ timestamp,slug,topic_title,provider,words,success
 2026-12-04T14:54:14.258Z,claude-code-sabotage-preliminary-benchmarking,"Claude Code Review: Benchmarking Risks, Bugs, and Strengths",gemini,1177,success
 2026-12-05T01:01:49.309Z,open-source-volumetric-capture,Open Source Volumetric Capture: Practical Setup & Workflow,gemini,1107,success
 2026-12-05T15:44:29.470Z,betterspice-is-a-free-open-source-spice-circuit-simulator,BetterSPICE & Top Open-Source Circuit Simulators Guide,gemini,989,success
+2026-12-06T00:17:49.020Z,betterspice-is-a-free-open-source-spice-circuit-simulator,BetterSPICE & Top Open-Source Circuit Simulators Guide,gemini,989,success
