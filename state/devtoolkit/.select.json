@@ -1,10 +1,10 @@
 {
-  "pickedAt": "2026-12-07T00:17:51.446Z",
-  "topic": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-  "angle": "a pragmatic setup-and-use guide focused on what it's genuinely good at, plus who should skip it",
-  "slug": "open-source-firmware-for-mediatek-mt7601u-usb-wifi-cards",
+  "pickedAt": "2026-12-07T19:36:47.794Z",
+  "topic": "Critical Vulnerability Chain in TeamViewer Clients",
+  "angle": "a hands-on review framing: what it is, where it shines, where it fails, and who should use it",
+  "slug": "critical-vulnerability-chain-in-teamviewer-clients",
   "source": "hn",
   "sourceMeta": {},
-  "finalScore": 8,
-  "remaining": 26
+  "finalScore": 9,
+  "remaining": 25
 }

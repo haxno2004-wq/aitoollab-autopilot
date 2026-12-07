@@ -1,165 +1,159 @@
 {
-  "fetchedAt": "2026-12-07T00:17:51.414Z",
+  "fetchedAt": "2026-12-07T19:36:47.752Z",
   "candidates": [
     {
       "source": "hn",
-      "topic": "Making open-source models reliable research assistants for mathematicians",
-      "score": 6,
+      "topic": "Critical Vulnerability Chain in TeamViewer Clients",
+      "score": 7,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "LLM UI smells and how to avoid them",
-      "score": 6,
+      "topic": "So all software is free as in money now?",
+      "score": 5,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-      "score": 6,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "topic": "Materia-UI: A Final Fantasy VII UI component library",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "French chateau owner takes Google to court over fake reviews",
+      "topic": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The bitter lesson for agent memory",
+      "topic": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Electronic hardware design rules",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Local models are good enough now",
+      "topic": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "I randomly started caring about coconut water",
+      "topic": "A Better UTF-8 Automaton",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "How Hot Are Mitochondria?",
+      "topic": "Tesla and SpaceX end talks over merger",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "How fast can you break an elliptic curve?",
+      "topic": "When your kids cut snowflakes this December, teach them prime factorization",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+      "topic": "The Flattening of Culture Enters the A.I. Era",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Making It Easier to Build and Ship Games on Xbox",
+      "topic": "GitHub needs collective moderation primitives",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "topic": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Lawmakers Probe Data Security at ID Verification Firms",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "If you use Tokio, you should override the default allocator",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Little Snitch 7 is available",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Mid-conversation system instructions in the Gemini API",
+      "topic": "Bento: Take Software Apart",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "topic": "They are vibecoding in the field",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "topic": "Small acts of kindness matter more than you think",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Learnings from running an LLM honeypot network",
+      "topic": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "topic": "NamiOS: Declarative, Opinionated and Polished Linux",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "topic": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "topic": "Converge (YC S23) is hiring a product engineer (NYC)",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Chrome's P-256 CA distrust is about the intermediate's key, not your site key",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "What It Takes to Make Critical Mineral Recovery Bankable and Insurable",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: German Enigma Machine Walkthrough",
+      "topic": "P-256, Workhorse Elliptic Curve, Dies at 29",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Show HN: Plastic disk force chain simulator",
+      "topic": "Thank You HN: Six Years of Mathematics",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Data Centers in Space Don't Work",
+      "topic": "Security Incident Follow-Up",
       "score": 0,
       "meta": {}
     }
