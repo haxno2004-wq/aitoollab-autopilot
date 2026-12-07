@@ -1,45 +1,27 @@
 {
-  "fetchedAt": "2026-12-06T15:41:00.177Z",
+  "fetchedAt": "2026-12-07T00:17:54.467Z",
   "candidates": [
     {
       "source": "hn",
-      "topic": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "topic": "Making open-source models reliable research assistants for mathematicians",
+      "score": 6,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "LLM UI smells and how to avoid them",
+      "score": 6,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Mistral Vibe: The coding agent for chonky codebases",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "OpenBridge, a modern standard for industrial UIs",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The need for at least a third mobile OS option",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "LLM UI Smells and How to Avoid Them",
+      "topic": "French chateau owner takes Google to court over fake reviews",
       "score": 4,
       "meta": {}
     },
@@ -51,127 +33,133 @@
     },
     {
       "source": "hn",
-      "topic": "Yes, P-256 is probably cooked",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Snakes can cartwheel, hilarious new slow-motion footage shows",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "I gave Claude a $100 drone and some instructions",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Intel confirms Hyper-Threading flaw in several CPUs",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Open Music Theory",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Local models are good enough now",
-      "score": 1,
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "score": 1,
+      "topic": "I randomly started caring about coconut water",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Minisign 2 Is Here",
-      "score": 1,
+      "topic": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "How Hot Are Mitochondria?",
-      "score": 1,
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
-      "score": 1,
+      "topic": "How fast can you break an elliptic curve?",
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Handling dates and times in SQL queries with PostgreSQL",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Dexterity assessment of hospital workers: prospective comparative study",
-      "score": 1,
+      "topic": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Making It Easier to Build and Ship Games on Xbox",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Using Kindle Paperwhite first gen (5th gen) in 2026",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism",
+      "topic": "Mid-conversation system instructions in the Gemini API",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The Busy Beaver Frontier (2020) [pdf]",
+      "topic": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Learnings from running an LLM honeypot network",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Chrome's P-256 CA distrust is about the intermediate's key, not your site key",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "What It Takes to Make Critical Mineral Recovery Bankable and Insurable",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: German Enigma Machine Walkthrough",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "An Antikythera Field Trip",
+      "topic": "Show HN: Plastic disk force chain simulator",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Variable-Length Integers in Go",
+      "topic": "Data Centers in Space Don't Work",
       "score": 0,
       "meta": {}
     }
