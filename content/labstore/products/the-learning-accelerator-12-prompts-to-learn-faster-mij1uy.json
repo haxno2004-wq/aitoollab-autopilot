@@ -1,0 +1,92 @@
+{
+  "_slug": "the-learning-accelerator-12-prompts-to-learn-faster-mij1uy",
+  "_date": "2026-12-08T18:30:56.232Z",
+  "name": "The Learning Accelerator: 12 Prompts to Learn Faster",
+  "tagline": "Master complex topics in record time using cognitive science, the Feynman technique, and spaced retrieval.",
+  "metaDescription": "Accelerate your learning curve with 12 prompts built on the Feynman technique and spaced repetition. Master complex skills and retain knowledge permanently.",
+  "description": "This toolkit is designed for self-directed learners, students, technical professionals, and career switchers who need to digest dense material quickly without passive re-reading.\n\nTraditional studying relies heavily on highlighting and linear note-taking, creating a false illusion of competence while leaving long-term retention fragile. When nuanced concepts surface in real-world scenarios, learners often struggle to articulate the mechanics or recall foundational details weeks later.\n\nThe Learning Accelerator shifts your AI into an active cognitive sparring partner. Built upon evidence-backed cognitive frameworks—specifically the Feynman technique, elaborative interrogation, and spaced retrieval scheduling—these prompts force active synthesis and expose hidden conceptual blind spots. Instead of generating passive summaries, each prompt guides your language model to stress-test your comprehension, translate dense jargon into concrete mental models, design custom flashcard intervals, and simulate realistic skill applications. Use them to break down technical documentation, internalize foundational theories, or build job-ready skills in a fraction of standard study time.",
+  "tags": [
+    "learning",
+    "feynman technique",
+    "spaced repetition",
+    "prompts",
+    "study skills"
+  ],
+  "price": 19,
+  "license": "personal use license",
+  "includes": [
+    "12 battle-tested AI learning prompts in JSON and Markdown formats",
+    "Quick-reference PDF guide for system prompts and parameters",
+    "Spaced repetition implementation interval chart",
+    "Feynman-technique active comprehension rubric"
+  ],
+  "sampleItems": [
+    "Act as an expert instructor who specializes in first-principles thinking. I want to understand [Topic/Concept]. First, break down this concept into its foundational components without using domain jargon, acronyms, or circular definitions. Explain it as if teaching a bright fifth-grader, using a relatable everyday physical analogy. Afterwards, present two simple diagnostic questions to test if I truly comprehend the underlying mechanics rather than just memorizing vocabulary.",
+    "I am trying to master [Topic]. I will explain my current understanding of how it works in three to four paragraphs below. Analyze my explanation critically: identify any gaps in logic, missing prerequisites, vague generalizations, or hand-waving explanations. Do not merely correct my errors. Instead, ask me three targeted probing questions that force me to reconstruct the parts of the model I misunderstood or skipped."
+  ],
+  "items": [
+    {
+      "title": "The 5th-Grade Feynman Translation",
+      "category": "Feynman Comprehension",
+      "body": "Act as an expert instructor who specializes in first-principles thinking. I want to understand [Topic/Concept]. First, break down this concept into its foundational components without using domain jargon, acronyms, or circular definitions. Explain it as if teaching a bright fifth-grader, using a relatable everyday physical analogy. Afterwards, present two simple diagnostic questions to test if I truly comprehend the underlying mechanics rather than just memorizing vocabulary."
+    },
+    {
+      "title": "The Conceptual Blind Spot Audit",
+      "category": "Active Recall",
+      "body": "I am trying to master [Topic]. I will explain my current understanding of how it works in three to four paragraphs below. Analyze my explanation critically: identify any gaps in logic, missing prerequisites, vague generalizations, or hand-waving explanations. Do not merely correct my errors. Instead, ask me three targeted probing questions that force me to reconstruct the parts of the model I misunderstood or skipped."
+    },
+    {
+      "title": "Leitner Interval Study Scheduler",
+      "category": "Spaced Repetition",
+      "body": "I need to retain [Subject/Topic] over the next [Number] weeks for [Goal/Exam]. Design a dynamic spaced repetition schedule based on the Leitner box system. Group the core subtopics into 4 tiers of difficulty. Map out exact review intervals (Day 1, 3, 7, 14, 30) along with active recall tasks for each session rather than passive reading, ensuring the most challenging subtopics receive targeted consolidation."
+    },
+    {
+      "title": "High-Retention Dual-Coding Generator",
+      "category": "Memory & Encoding",
+      "body": "Act as a cognitive learning specialist. For the concept of [Topic/Formula/Rule], help me encode it deeply using dual-coding theory. Provide: 1) A vivid, concrete visual metaphor or mental diagram I can picture in my head; 2) A concise verbal rule under 15 words; and 3) A contrasting non-example showing what happens when this concept is misapplied. Keep all descriptions strictly focused on concrete mechanisms."
+    },
+    {
+      "title": "Deliberate Practice Micro-Drill Architect",
+      "category": "Skill Building",
+      "body": "I want to develop practical competence in [Specific Skill, e.g., SQL queries, negotiation, writing hooks]. Break this skill down into its component sub-skills. Identify the single highest-leverage sub-skill that beginners typically fail at. Then, generate three progressive deliberate-practice drills with immediate self-evaluation criteria so I can practice in isolation, assess my errors, and correct technique before moving to integrated scenarios."
+    },
+    {
+      "title": "First-Principles Boundary Case Explorer",
+      "category": "Feynman Comprehension",
+      "body": "I want to stress-test my mental model of [Concept/System]. Provide three edge cases or extreme scenarios where this principle is pushed to its absolute limits or begins to break down. For each scenario, explain what fails, why standard assumptions no longer apply, and what fundamental law takes over. Conclude with one question asking me how I would adapt the system under those constraints."
+    },
+    {
+      "title": "The Socratic Interrogator",
+      "category": "Active Recall",
+      "body": "Act as an unyielding Socratic tutor helping me learn [Topic]. Do not lecture me or give direct summaries. Instead, ask me one challenging question at a time that forces me to deduce the core principles from scratch. Wait for my response before proceeding. If my answer is incomplete or flawed, point out the contradiction with a counter-question rather than supplying the right answer directly."
+    },
+    {
+      "title": "Minimum Effective Anki Flashcard Formatter",
+      "category": "Spaced Repetition",
+      "body": "I want to create high-retention spaced repetition flashcards for [Text/Topic]. Convert the key insights into 8 atomic flashcard pairs following the minimum information principle. Each card must test exactly one clear idea or relationship, avoid ambiguous phrasing, and rely on fill-in-the-blank cloze deletions or precise two-way prompts. Eliminate extraneous context so reviewing takes under five seconds per card."
+    },
+    {
+      "title": "Immediate Feedback Simulation",
+      "category": "Skill Building",
+      "body": "Simulate a realistic scenario where I must apply [Skill/Topic] under pressure (e.g., debugging a production error, resolving a client objection). Set the scene in two sentences and present the initial problem. Stop and wait for my response. After I reply, evaluate my decision against industry best practices, point out subtle oversights, award a performance score, and introduce the next logical complication in the scenario."
+    },
+    {
+      "title": "Elaborative Interrogation Matrix",
+      "category": "Memory & Encoding",
+      "body": "Take the following factual claim or rule regarding [Topic]: '[Insert Fact/Claim]'. Guide me through elaborative interrogation to anchor it into long-term memory. Ask me: 'Why does this fact make sense given what I already know about [Related Baseline Topic]?' and 'Under what conditions would this fact be false?' Provide brief scaffolding hints to help me construct the causal link myself without giving away the complete rationale."
+    },
+    {
+      "title": "The Cross-Domain Analogizer",
+      "category": "Feynman Comprehension",
+      "body": "I am struggling to build an intuition for [Abstract Technical Topic]. Construct three distinct analogies comparing this topic to unrelated fields: 1) Architecture/Civil Engineering, 2) Culinary Arts, and 3) Ecology. For each analogy, explicitly map the corresponding components and mechanisms, highlight where the analogy holds true, and explicitly identify where the analogy breaks down to avoid false inferences."
+    },
+    {
+      "title": "Reverse-Engineering Case Study Challenge",
+      "category": "Active Recall",
+      "body": "Generate an anonymized case study illustrating a major failure caused by ignoring the principles of [Topic]. Describe the initial setup, the symptoms of breakdown, and the catastrophic outcome without naming the underlying flaw. Challenge me to diagnose the root cause, identify which fundamental principle was violated, and propose a corrective framework. Evaluate my diagnosis once submitted."
+    }
+  ],
+  "buyUrl": null,
+  "catalogTitle": "The Learning Accelerator: 12 prompts that teach anything faster",
+  "_provider": "gemini"
+}
