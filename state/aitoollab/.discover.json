@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T19:36:34.296Z",
+  "fetchedAt": "2026-12-08T06:07:01.653Z",
   "candidates": [
     {
       "source": "hn",
@@ -30,12 +30,6 @@
     },
     {
       "source": "hn",
-      "topic": "So all software is free as in money now?",
-      "score": 5,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Show HN: A tool to safely migrate GitHub Actions workflows to Ubuntu-slim runner",
       "score": 4,
       "meta": {
@@ -54,25 +48,31 @@
     },
     {
       "source": "hn",
-      "topic": "Materia-UI: A Final Fantasy VII UI component library",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Critical Vulnerability Chain in TeamViewer Clients",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "topic": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "topic": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Small acts of kindness matter more than you think",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Cohere Transcribe 2: Open-Weight Speech Recognition",
       "score": 4,
       "meta": {}
     },
@@ -102,19 +102,37 @@
     },
     {
       "source": "hn",
-      "topic": "Electronic hardware design rules",
+      "topic": "Thank You HN: Six Years of Mathematics",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "topic": "Ask HN: Is learning a waste of time?",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "A Better UTF-8 Automaton",
+      "topic": "They are vibecoding in the field",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Tesla and SpaceX end talks over merger",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
       "score": 3,
       "meta": {}
     },
@@ -162,19 +180,7 @@
     },
     {
       "source": "hn",
-      "topic": "Tesla and SpaceX end talks over merger",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "When your kids cut snowflakes this December, teach them prime factorization",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The Flattening of Culture Enters the A.I. Era",
+      "topic": "Ask HN: Is AI \"Skill\" Irrelevant?",
       "score": 2,
       "meta": {}
     },
@@ -186,19 +192,25 @@
     },
     {
       "source": "hn",
-      "topic": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Lawmakers Probe Data Security at ID Verification Firms",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "If you use Tokio, you should override the default allocator",
+      "topic": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Finding a zero-day RCE in Zoom's custom video codec",
       "score": 2,
       "meta": {}
     },
@@ -222,49 +234,43 @@
     },
     {
       "source": "hn",
-      "topic": "Little Snitch 7 is available",
+      "topic": "Dehydrated tardigrades may be able to survive a millennium on Mars",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Bento: Take Software Apart",
+      "topic": "First footage of an anglerfish sucking prey into its toothed maw",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "They are vibecoding in the field",
+      "topic": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Small acts of kindness matter more than you think",
+      "topic": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "topic": "Real Tracks Are Becoming Too Expensive for Racing Games",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "NamiOS: Declarative, Opinionated and Polished Linux",
+      "topic": "Sidewalk Archive: How has ordinary life changed since the earliest films?",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Converge (YC S23) is hiring a product engineer (NYC)",
+      "topic": "The life and times of \"Colorless green ideas sleep furiously\"",
       "score": 1,
       "meta": {}
     },
@@ -354,19 +360,25 @@
     },
     {
       "source": "hn",
-      "topic": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "topic": "Beyond the Theorem Economy",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Thank You HN: Six Years of Mathematics",
+      "topic": "The trouble with five",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Security Incident Follow-Up",
+      "topic": "Let's Make a Theremin",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The enduring appeal of the puzzle game",
       "score": 0,
       "meta": {}
     }
