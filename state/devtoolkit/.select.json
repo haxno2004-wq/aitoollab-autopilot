@@ -1,10 +1,10 @@
 {
-  "pickedAt": "2026-12-07T19:36:47.794Z",
-  "topic": "Critical Vulnerability Chain in TeamViewer Clients",
+  "pickedAt": "2026-12-08T06:07:00.183Z",
+  "topic": "Cohere Transcribe 2: Open-Weight Speech Recognition",
   "angle": "a hands-on review framing: what it is, where it shines, where it fails, and who should use it",
-  "slug": "critical-vulnerability-chain-in-teamviewer-clients",
+  "slug": "cohere-transcribe-2-open-weight-speech-recognition",
   "source": "hn",
   "sourceMeta": {},
-  "finalScore": 9,
-  "remaining": 25
+  "finalScore": 4,
+  "remaining": 26
 }
