@@ -1,18 +1,6 @@
 {
-  "fetchedAt": "2026-12-08T06:07:02.877Z",
+  "fetchedAt": "2026-12-08T18:28:55.181Z",
   "candidates": [
-    {
-      "source": "hn",
-      "topic": "Critical Vulnerability Chain in TeamViewer Clients",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-      "score": 4,
-      "meta": {}
-    },
     {
       "source": "hn",
       "topic": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
@@ -21,13 +9,7 @@
     },
     {
       "source": "hn",
-      "topic": "Small acts of kindness matter more than you think",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "topic": "Security Update Regarding HashiCorp CI Systems",
       "score": 4,
       "meta": {}
     },
@@ -39,133 +21,151 @@
     },
     {
       "source": "hn",
-      "topic": "Ask HN: Is learning a waste of time?",
+      "topic": "Ten years ago I asked HN for help",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "They are vibecoding in the field",
+      "topic": "Donald Knuth, Near the End",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Tesla and SpaceX end talks over merger",
+      "topic": "Record number of downloads and donations for LibreOffice",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "topic": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "topic": "Nano Banana 3",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "GitHub needs collective moderation primitives",
+      "topic": "Ask HN: I'm Burned Out",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Lawmakers Probe Data Security at ID Verification Firms",
+      "topic": "The EU is sneaking Chat Control mass surveillance through the backdoor",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "topic": "Show HN: Gaussian Splat of a Blue Morpho Didius",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "topic": "Australia Post hacked, data of 5M customers accessed",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Finding a zero-day RCE in Zoom's custom video codec",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Dehydrated tardigrades may be able to survive a millennium on Mars",
+      "topic": "Updates to R2 Pricing in 2027",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "First footage of an anglerfish sucking prey into its toothed maw",
+      "topic": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "topic": "Ladies of the Kasbah, the Story of Ireland's Most Infamous Brothel",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+      "topic": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Real Tracks Are Becoming Too Expensive for Racing Games",
+      "topic": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Sidewalk Archive: How has ordinary life changed since the earliest films?",
+      "topic": "Plasma physics progress towards fusion energy",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The life and times of \"Colorless green ideas sleep furiously\"",
+      "topic": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Beyond the Theorem Economy",
+      "topic": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Life has seven secrets but I can only remember one at a time",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The dangerous idea that we can just replace someone",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: FiiO Snowsky Disc player custom firmware",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "System Settings and its last mile problem",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The trouble with five",
+      "topic": "Frank Miller, Comic Book Titan, Dies at 69",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Let's Make a Theremin",
+      "topic": "State of AI 2026 by OpenRouter",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The enduring appeal of the puzzle game",
+      "topic": "Kite Gas/Fuel Ship",
       "score": 0,
       "meta": {}
     }
