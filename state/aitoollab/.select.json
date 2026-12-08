@@ -1,10 +1,10 @@
 {
-  "pickedAt": "2026-12-08T06:07:01.695Z",
-  "topic": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+  "pickedAt": "2026-12-08T18:28:51.639Z",
+  "topic": "Security Update Regarding HashiCorp CI Systems",
   "angle": "a hands-on review framing: what it is, where it shines, where it fails, and who should use it",
-  "slug": "cohere-transcribe-2-open-weight-speech-recognition",
+  "slug": "security-update-regarding-hashicorp-ci-systems",
   "source": "hn",
   "sourceMeta": {},
   "finalScore": 4,
-  "remaining": 43
+  "remaining": 44
 }
