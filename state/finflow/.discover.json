@@ -1,34 +1,28 @@
 {
-  "fetchedAt": "2026-12-09T03:47:02.416Z",
+  "fetchedAt": "2026-12-09T21:00:41.580Z",
   "candidates": [
     {
       "source": "hn",
-      "topic": "Security Update Regarding HashiCorp CI Systems",
+      "topic": "Ask HN: What are the best resources/examples for writing well?",
+      "score": 5,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Kodak Revives Microfilm for Long-Term Records Preservation",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The EU is sneaking Chat Control through the backdoor",
+      "topic": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Every infra tool eventually hosts a Minecraft server",
+      "topic": "The internet needs new locks. Don't let NSA pick them",
       "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Nano Banana 3",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Ask HN: I'm burned out",
-      "score": 3,
       "meta": {}
     },
     {
@@ -39,122 +33,128 @@
     },
     {
       "source": "hn",
-      "topic": "After the Lead Detonation in Iowa",
+      "topic": "I am curious about the anti-AI motivations",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Life has seven secrets but I can only remember one at a time",
+      "topic": "The 10 Levels of Shader Math",
       "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Repair vs. Replace",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Local LLM development is here?",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Frank Miller has died",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Gaussian Splat of a Blue Morpho Didius",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "GameStop exits its entire Bitcoin position at below purchase price",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Plasma physics progress towards fusion energy",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Why did big pharmaceutical companies abandon antibiotics?",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Copilot Fusion",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The War Thunder Forum Closure",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The New Autodidacts",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Cloudflare CLI (cf) 1.0 is now generally available",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: FiiO Snowsky Disc player custom firmware",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The Long-Haul Legend of Mudflap Girl, the Busty Goddess of the Road",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The Impossible Dance: Proving Saari's four-body conjecture after 56 years",
-      "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Building a networking switch ASIC chip",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Anthropic tries to block Claude from being used to crack security systems",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "France bill would jail Monero and crypto-mixer users for five years",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Proofs for Free",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The Intel 8087 chip: logarithm algorithms",
       "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "What are OnlyFans creators really selling?",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "SwiftCrossUI",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "We Are All Playable Characters",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Solving the K8s-1M Problem",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "GPUI Has Its Own Repository",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Plants That Live Off Fungi",
+      "score": 0,
       "meta": {}
     }
   ]
