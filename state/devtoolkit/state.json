@@ -82,7 +82,8 @@
     "claude-code-sabotage-preliminary-benchmarking",
     "open-source-volumetric-capture",
     "betterspice-is-a-free-open-source-spice-circuit-simulator",
-    "cloudflare-cli-cf-1-0-is-now-generally-available"
+    "cloudflare-cli-cf-1-0-is-now-generally-available",
+    "ask-hn-what-are-the-best-resources-examples-for-writing-well"
   ],
   "usedTopics": [
     "A Brief History of the Bloomberg Terminal",
@@ -228,7 +229,8 @@
     "Critical Vulnerability Chain in TeamViewer Clients",
     "Cohere Transcribe 2: Open-Weight Speech Recognition",
     "Security Update Regarding HashiCorp CI Systems",
-    "Cloudflare CLI (cf) 1.0 is now generally available"
+    "Cloudflare CLI (cf) 1.0 is now generally available",
+    "Ask HN: What are the best resources/examples for writing well?"
   ],
-  "lastRun": "2026-12-09T03:48:46.820Z"
+  "lastRun": "2026-12-09T21:09:54.884Z"
 }
