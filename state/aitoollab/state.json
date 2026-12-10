@@ -93,7 +93,8 @@
     "show-hn-ai-tools-that-run-in-browser-via-webgpu-with-no-uploads",
     "betterspice-is-a-free-open-source-spice-circuit-simulator",
     "google-play-integrity-locks-out-alternative-operating-systems",
-    "every-infra-tool-eventually-hosts-a-minecraft-server"
+    "every-infra-tool-eventually-hosts-a-minecraft-server",
+    "after-oakland-installed-classroom-air-purifiers-kids-missed-less"
   ],
   "usedTopics": [
     "logo-design-skill: A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, test",
@@ -248,7 +249,8 @@
     "Cohere Transcribe 2: Open-Weight Speech Recognition",
     "Security Update Regarding HashiCorp CI Systems",
     "Every infra tool eventually hosts a Minecraft server",
-    "Ask HN: What are the best resources/examples for writing well?"
+    "Ask HN: What are the best resources/examples for writing well?",
+    "After Oakland installed classroom air purifiers, kids missed less school"
   ],
-  "lastRun": "2026-12-09T21:01:41.674Z"
+  "lastRun": "2026-12-10T07:40:50.904Z"
 }
