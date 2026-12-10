@@ -1,159 +1,171 @@
 {
-  "fetchedAt": "2026-12-10T07:39:52.412Z",
+  "fetchedAt": "2026-12-10T22:46:45.710Z",
   "candidates": [
     {
       "source": "hn",
-      "topic": "Ask HN: What are the best resources/examples for writing well?",
-      "score": 7,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The internet needs new locks. Don't let NSA pick them",
+      "topic": "GitHub Sponsors took a $1k fee on a $1k donation",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "topic": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "After Oakland installed classroom air purifiers, kids missed less school",
+      "topic": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "topic": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Proofs for Free",
+      "topic": "How to Build a Jet Engine from Scratch [video]",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "US draft law that could restrict publication of open weights AI models [pdf]",
+      "topic": "Worst. Car Rental. Ever.",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": ".NET Framework flaw lets unauthenticated attackers run code",
+      "topic": "Gemini Transcribe 1",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "topic": "GitLab Pushes a Prompt Injection to Every Instance",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "GPUI Has Its Own Repository",
+      "topic": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Art is best seen in person",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Raspberry Pi 5 sees suspend to RAM support",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "SwiftCrossUI",
+      "topic": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "topic": "The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Looks like the intelligence explosion will happen in 2027 after all",
+      "topic": "OpenWrt: Changes to the Security Support Policy",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Anthropic announces Explore, a Claude artifacts app store",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Run iOS 27 as an App on Android",
+      "topic": "Attention (Really) Is All You Need",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "topic": "Grafana introduces open-weight models for Observability",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Early Humans May Have Kept Souvenirs to Help Remember Their Lives",
+      "topic": "German restaurant serves up the full grandma experience",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Ancient islanders ferried wallabies across the open sea",
+      "topic": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "How the Heck Do Touchscreens Work? (An Interactive Exploration)",
+      "topic": "Foreign Hackers Reportedly Breached U.S. Cyber Command",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "topic": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Plants That Live Off Fungi",
+      "topic": "Visualizing Code Helps a Lot",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Oil Wells Hidden in Plain Sight in L.A",
+      "topic": "Evangelion UI",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "MyTcl Is a Tcl/Tk IDE",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "CSS Wrapped 2026",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Die Hards in Conway's Game of Life",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Making Sense of RP2350 DMA Data Requests",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "What's going on here, with this human?",
       "score": 0,
       "meta": {}
     }
