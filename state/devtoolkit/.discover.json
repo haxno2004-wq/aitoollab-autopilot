@@ -1,22 +1,10 @@
 {
-  "fetchedAt": "2026-12-09T21:00:43.347Z",
+  "fetchedAt": "2026-12-10T07:39:52.412Z",
   "candidates": [
     {
       "source": "hn",
       "topic": "Ask HN: What are the best resources/examples for writing well?",
-      "score": 5,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
-      "score": 4,
+      "score": 7,
       "meta": {}
     },
     {
@@ -27,133 +15,145 @@
     },
     {
       "source": "hn",
-      "topic": "State of AI, 2026",
-      "score": 3,
+      "topic": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "I am curious about the anti-AI motivations",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The 10 Levels of Shader Math",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "HashiCorp has identified unauthorized access to HCP Terraform",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Building a networking switch ASIC chip",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Anthropic tries to block Claude from being used to crack security systems",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "France bill would jail Monero and crypto-mixer users for five years",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Quantum attacks on ECC within the block times of most cryptocurrencies",
-      "score": 2,
+      "topic": "After Oakland installed classroom air purifiers, kids missed less school",
+      "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-      "score": 2,
+      "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Proofs for Free",
-      "score": 2,
+      "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The Intel 8087 chip: logarithm algorithms",
-      "score": 1,
+      "topic": "US draft law that could restrict publication of open weights AI models [pdf]",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "What are OnlyFans creators really selling?",
-      "score": 1,
+      "topic": ".NET Framework flaw lets unauthenticated attackers run code",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "SwiftCrossUI",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "We Are All Playable Characters",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Solving the K8s-1M Problem",
-      "score": 0,
+      "topic": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "GPUI Has Its Own Repository",
-      "score": 0,
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "SwiftCrossUI",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Looks like the intelligence explosion will happen in 2027 after all",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Anthropic announces Explore, a Claude artifacts app store",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Run iOS 27 as an App on Android",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Early Humans May Have Kept Souvenirs to Help Remember Their Lives",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Ancient islanders ferried wallabies across the open sea",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "How the Heck Do Touchscreens Work? (An Interactive Exploration)",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
+      "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Plants That Live Off Fungi",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Oil Wells Hidden in Plain Sight in L.A",
       "score": 0,
       "meta": {}
     }
