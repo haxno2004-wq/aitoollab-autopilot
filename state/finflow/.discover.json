@@ -1,166 +1,166 @@
 {
-  "fetchedAt": "2026-12-11T09:15:45.340Z",
+  "fetchedAt": "2026-12-11T23:32:06.051Z",
   "candidates": [
     {
       "source": "hn",
-      "topic": "Is your son an open source AI hacker?",
+      "topic": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
       "score": 5,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "New Danish social network Theta reaches 86k users in two days",
+      "topic": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "GitLab pushes a prompt injection to every instance",
+      "topic": "Compromising Global Passport, Visa and Immigration Systems",
       "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The vulnerability flood is 40 years of technical debt [pdf]",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Art is best seen in person",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Evangelion UI",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Attention really is all you need",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Gemini Transcribe 1",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Bring back netbooks please",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Grafana introduces open-weight models for Observability",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "How to Make Real Pixel Art Games with AI",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Visualizing code helps a lot",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Pretraining data can play a large role in misalignment",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Artex: AI autonomous penetration testing system",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "How Boom Supersonic is building a jet engine from scratch [video]",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "MyTcl Is a Tcl/Tk IDE",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
-      "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "DeepSeek weighs $250B IPO, filing by February",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "GPT-6.3 Astra",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "A Statement from Cryptography Researchers",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "IBM banning communications about HashiCorp incident",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Jank is being renamed to ClojureNative",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Crush v1.0",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "No Source Code? No Problem. Adding Features Through Reverse Engineering",
+      "topic": "Lean is cool, but have you heard of Dafny?",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "TBM Olga Reaches Destination tunnel boring machines shaped mechanised excavation",
+      "topic": "Drones that land on live power lines and recharge from the magnetic field",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "A tale of two production designs: Ramayana and Whalefall",
+      "topic": "Earliest evidence of human ancestors butchering an elephant, 2.6M years ago",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
+      "topic": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
       "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "My bike was stolen. I tracked it down and got it back",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: Danish public transport isochrones computed in the browser",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: I built a retro game console for my kids",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Detecting unreported random number generation in scientific papers",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: Trained a 2B LLM for multilingual grammar checking",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "PostHog got attacked and what we're doing about it",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Ask HN: Technical books for learning AI?",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The Oscillating Pendulum Is Bamboozling",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "A Kind Thing More People Should Do",
+      "score": 0,
       "meta": {}
     }
   ]
