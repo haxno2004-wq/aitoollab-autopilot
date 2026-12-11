@@ -147,3 +147,4 @@ timestamp,slug,topic_title,provider,words,success
 2026-12-10T07:40:31.625Z,ask-hn-what-are-the-best-resources-examples-for-writing-well,Reviewing Hacker News's Best Resources for Writing Well,gemini,1107,success
 2026-12-10T22:48:12.756Z,cloudflares-forced-withdrawal-of-1-1-1-1-from-belgium,Cloudflare 1.1.1.1 Review: Why Belgium Forced a Rollback,gemini,1100,success
 2026-12-11T09:16:18.143Z,cloudflares-forced-withdrawal-of-1-1-1-1-from-belgium,Cloudflare 1.1.1.1 Review: Why Belgium Forced a Rollback,gemini,1100,success
+2026-12-11T23:33:24.230Z,evolution-strategies-at-scale-llm-fine-tuning-beyond-reinforceme,Evolution Strategies for LLM Tuning: A Hands-On Guide,gemini,1091,success
