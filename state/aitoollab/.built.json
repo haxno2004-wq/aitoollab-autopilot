@@ -1,8 +1,8 @@
 {
-  "slug": "is-your-son-an-open-source-ai-hacker",
-  "title": "Is Your Son an Open-Source AI Hacker? The Pragmatic Guide",
-  "description": "Discover what running open-source AI locally is actually good for, how to set up a private AI workflow, and who should skip it for commercial cloud tools.",
-  "date": "2026-12-11T09:16:47.645Z",
-  "words": 1401,
+  "slug": "evolution-strategies-at-scale-llm-fine-tuning-beyond-reinforceme",
+  "title": "Evolution Strategies at Scale: Beyond LLM RLHF Tuning",
+  "description": "Explore how evolution strategies offer an alternative to RLHF for LLM fine-tuning. Learn the key benefits, compute trade-offs, and best implementation tips.",
+  "date": "2026-12-11T23:32:34.376Z",
+  "words": 1099,
   "provider": "gemini"
 }
