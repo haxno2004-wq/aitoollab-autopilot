@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T22:46:45.967Z",
+  "fetchedAt": "2026-12-11T09:15:43.754Z",
   "candidates": [
     {
       "source": "hn",
@@ -30,6 +30,12 @@
     },
     {
       "source": "hn",
+      "topic": "Is your son an open source AI hacker?",
+      "score": 5,
+      "meta": {}
+    },
+    {
+      "source": "hn",
       "topic": "Show HN: A tool to safely migrate GitHub Actions workflows to Ubuntu-slim runner",
       "score": 4,
       "meta": {
@@ -48,31 +54,31 @@
     },
     {
       "source": "hn",
-      "topic": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "topic": "New Danish social network Theta reaches 86k users in two days",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "topic": "GitLab pushes a prompt injection to every instance",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "topic": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+      "topic": "The vulnerability flood is 40 years of technical debt [pdf]",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "How to Build a Jet Engine from Scratch [video]",
+      "topic": "Art is best seen in person",
       "score": 4,
       "meta": {}
     },
@@ -102,7 +108,13 @@
     },
     {
       "source": "hn",
-      "topic": "Worst. Car Rental. Ever.",
+      "topic": "Evangelion UI",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Attention really is all you need",
       "score": 3,
       "meta": {}
     },
@@ -114,7 +126,7 @@
     },
     {
       "source": "hn",
-      "topic": "GitLab Pushes a Prompt Injection to Every Instance",
+      "topic": "Bring back netbooks please",
       "score": 3,
       "meta": {}
     },
@@ -126,13 +138,19 @@
     },
     {
       "source": "hn",
-      "topic": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+      "topic": "Grafana introduces open-weight models for Observability",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Art is best seen in person",
+      "topic": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "How to Make Real Pixel Art Games with AI",
       "score": 3,
       "meta": {}
     },
@@ -180,25 +198,37 @@
     },
     {
       "source": "hn",
-      "topic": "Raspberry Pi 5 sees suspend to RAM support",
+      "topic": "Visualizing code helps a lot",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
+      "topic": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]",
+      "topic": "Pretraining data can play a large role in misalignment",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "OpenWrt: Changes to the Security Support Policy",
+      "topic": "Artex: AI autonomous penetration testing system",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "How Boom Supersonic is building a jet engine from scratch [video]",
       "score": 2,
       "meta": {}
     },
@@ -222,31 +252,37 @@
     },
     {
       "source": "hn",
-      "topic": "Attention (Really) Is All You Need",
+      "topic": "MyTcl Is a Tcl/Tk IDE",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Grafana introduces open-weight models for Observability",
+      "topic": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "German restaurant serves up the full grandma experience",
+      "topic": "DeepSeek weighs $250B IPO, filing by February",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "topic": "No Source Code? No Problem. Adding Features Through Reverse Engineering",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Foreign Hackers Reportedly Breached U.S. Cyber Command",
+      "topic": "TBM Olga Reaches Destination tunnel boring machines shaped mechanised excavation",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "A tale of two production designs: Ramayana and Whalefall",
       "score": 1,
       "meta": {}
     },
@@ -338,48 +374,6 @@
       "source": "hn",
       "topic": "Forked CozoDB to give agents cognitive primitives",
       "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Visualizing Code Helps a Lot",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Evangelion UI",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "MyTcl Is a Tcl/Tk IDE",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "CSS Wrapped 2026",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Die Hards in Conway's Game of Life",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Making Sense of RP2350 DMA Data Requests",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "What's going on here, with this human?",
-      "score": 0,
       "meta": {}
     }
   ]
