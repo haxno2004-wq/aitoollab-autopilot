@@ -148,3 +148,4 @@ timestamp,slug,topic_title,provider,words,success
 2026-12-10T22:48:12.756Z,cloudflares-forced-withdrawal-of-1-1-1-1-from-belgium,Cloudflare 1.1.1.1 Review: Why Belgium Forced a Rollback,gemini,1100,success
 2026-12-11T09:16:18.143Z,cloudflares-forced-withdrawal-of-1-1-1-1-from-belgium,Cloudflare 1.1.1.1 Review: Why Belgium Forced a Rollback,gemini,1100,success
 2026-12-11T23:33:24.230Z,evolution-strategies-at-scale-llm-fine-tuning-beyond-reinforceme,Evolution Strategies for LLM Tuning: A Hands-On Guide,gemini,1091,success
+2026-12-12T09:40:19.701Z,dario-amodei-wants-to-destroy-open-llms-through-the-trace-act,"Dario Amodei, Policy Debates, and the Future of Open AI",gemini,1052,success
