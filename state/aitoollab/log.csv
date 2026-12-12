@@ -166,3 +166,4 @@ timestamp,slug,topic_title,provider,words,success
 2026-12-10T22:48:16.571Z,cloudflares-forced-withdrawal-of-1-1-1-1-from-belgium,Cloudflare 1.1.1.1 in Belgium: DNS Stability and Network Review,gemini,1151,success
 2026-12-11T09:17:10.821Z,is-your-son-an-open-source-ai-hacker,Is Your Son an Open-Source AI Hacker? The Pragmatic Guide,gemini,1401,success
 2026-12-11T23:32:55.456Z,evolution-strategies-at-scale-llm-fine-tuning-beyond-reinforceme,Evolution Strategies at Scale: Beyond LLM RLHF Tuning,gemini,1099,success
+2026-12-12T09:40:31.220Z,dario-amodei-wants-to-destroy-open-llms-through-the-trace-act,"Dario Amodei, the TRACE Act, and Open LLMs: An Analysis",gemini,1055,success

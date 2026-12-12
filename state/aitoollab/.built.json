@@ -1,8 +1,8 @@
 {
-  "slug": "evolution-strategies-at-scale-llm-fine-tuning-beyond-reinforceme",
-  "title": "Evolution Strategies at Scale: Beyond LLM RLHF Tuning",
-  "description": "Explore how evolution strategies offer an alternative to RLHF for LLM fine-tuning. Learn the key benefits, compute trade-offs, and best implementation tips.",
-  "date": "2026-12-11T23:32:34.376Z",
-  "words": 1099,
+  "slug": "dario-amodei-wants-to-destroy-open-llms-through-the-trace-act",
+  "title": "Dario Amodei, the TRACE Act, and Open LLMs: An Analysis",
+  "description": "Explore the debate surrounding Dario Amodei, the TRACE Act, and open-source LLMs, examining policy impacts, technical tradeoffs, and developer workflows.",
+  "date": "2026-12-12T09:40:15.700Z",
+  "words": 1055,
   "provider": "gemini"
 }

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T23:32:02.204Z",
+  "fetchedAt": "2026-12-12T09:38:57.073Z",
   "candidates": [
     {
       "source": "hn",
@@ -9,6 +9,12 @@
         "points": 20,
         "url": "https://github.com/katanemo/archgw"
       }
+    },
+    {
+      "source": "hn",
+      "topic": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "score": 6,
+      "meta": {}
     },
     {
       "source": "hn",
@@ -27,12 +33,6 @@
         "points": 156,
         "url": "https://www.youtube.com/watch?v=sRPnX_f2V_c"
       }
-    },
-    {
-      "source": "hn",
-      "topic": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "score": 5,
-      "meta": {}
     },
     {
       "source": "hn",
@@ -60,19 +60,25 @@
     },
     {
       "source": "hn",
-      "topic": "Compromising Global Passport, Visa and Immigration Systems",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "DeepSeek weighs $250B IPO, filing by February",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Detecting unreported random number generation in scientific papers",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Investigating an early 2000s video game licensing system",
       "score": 4,
       "meta": {}
     },
@@ -114,13 +120,19 @@
     },
     {
       "source": "hn",
-      "topic": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "topic": "Jank is being renamed to ClojureNative",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "IBM banning communications about HashiCorp incident",
+      "topic": "Show HN: I built a retro game console for my kids",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "My bike was stolen. I tracked it down and got it back",
       "score": 3,
       "meta": {}
     },
@@ -168,13 +180,43 @@
     },
     {
       "source": "hn",
-      "topic": "Jank is being renamed to ClojureNative",
+      "topic": "Cosmopolitan v5.0",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "topic": "Don McLean has died",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Crush v1.0",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "How Diplomats See the World",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Ask HN: Technical books for learning AI?",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Lean is cool, but have you heard of Dafny?",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
       "score": 2,
       "meta": {}
     },
@@ -198,79 +240,43 @@
     },
     {
       "source": "hn",
-      "topic": "Crush v1.0",
+      "topic": "A kind thing more people should do",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Lean is cool, but have you heard of Dafny?",
+      "topic": "Humans Have Rights. Machines Do Not",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Drones that land on live power lines and recharge from the magnetic field",
+      "topic": "TensorFlow Enters Maintenance Mode",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Earliest evidence of human ancestors butchering an elephant, 2.6M years ago",
+      "topic": "Search smuggling: AI rigs its research to prove its point",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "topic": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+      "topic": "France's first electronic instrument library to open in Saint-Denis",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "My bike was stolen. I tracked it down and got it back",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Danish public transport isochrones computed in the browser",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: I built a retro game console for my kids",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Detecting unreported random number generation in scientific papers",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Trained a 2B LLM for multilingual grammar checking",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "PostHog got attacked and what we're doing about it",
+      "topic": "Show HN: Turning an old iPad into an always-on wall dashboard",
       "score": 1,
       "meta": {}
     },
@@ -360,19 +366,19 @@
     },
     {
       "source": "hn",
-      "topic": "Ask HN: Technical books for learning AI?",
+      "topic": "Notes on the TRACE Act",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The Oscillating Pendulum Is Bamboozling",
+      "topic": "Managing Ubuntu Desktops \"As Code\"",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "A Kind Thing More People Should Do",
+      "topic": "The Ardent Titan, part 1",
       "score": 0,
       "meta": {}
     }
