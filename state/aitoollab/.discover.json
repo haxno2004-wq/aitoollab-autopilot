@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T22:12:24.616Z",
+  "fetchedAt": "2026-12-13T07:36:42.186Z",
   "candidates": [
     {
       "source": "hn",
@@ -30,6 +30,12 @@
     },
     {
       "source": "hn",
+      "topic": "How to Build a Free Flight SIM",
+      "score": 5,
+      "meta": {}
+    },
+    {
+      "source": "hn",
       "topic": "Show HN: A tool to safely migrate GitHub Actions workflows to Ubuntu-slim runner",
       "score": 4,
       "meta": {
@@ -48,7 +54,19 @@
     },
     {
       "source": "hn",
-      "topic": "Search smuggling: AI rigs its research to prove its point",
+      "topic": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
       "score": 4,
       "meta": {}
     },
@@ -78,12 +96,6 @@
     },
     {
       "source": "hn",
-      "topic": "Stop the STOP CSAM Act",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "How Diplomats See the World",
       "score": 3,
       "meta": {}
@@ -96,19 +108,19 @@
     },
     {
       "source": "hn",
-      "topic": "Notes on the TRACE Act",
+      "topic": "I found re-used images in Alzheimer's papers",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "topic": "Ask HN: What are your favorite niche books?",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "topic": "Critical security update in Home Assistant 2026.12.2",
       "score": 3,
       "meta": {}
     },
@@ -156,7 +168,19 @@
     },
     {
       "source": "hn",
-      "topic": "Critical security update in Home Assistant 2026.12.2",
+      "topic": "Cat Petting Simulator",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
       "score": 2,
       "meta": {}
     },
@@ -180,49 +204,43 @@
     },
     {
       "source": "hn",
-      "topic": "Show HN: Building a peer to peer \"internet\"",
+      "topic": "Installing PWA just became way easier",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Where we live, and where we don't",
+      "topic": "Zinc: An OCaml Bytecode CPU on FPGA",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Ask HN: What are your favorite niche books?",
+      "topic": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "topic": "Memory safe C and C++, checked at compile time",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Show HN: Turning an old iPad into an always-on wall dashboard",
+      "topic": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "topic": "Teaching distributed SQLite to agree on what time it is",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: OiaPeda, a tiny jukebox on your home WiFi",
+      "topic": "SSH-only operating system for the Macintosh SE",
       "score": 1,
       "meta": {}
     },
@@ -312,67 +330,31 @@
     },
     {
       "source": "hn",
-      "topic": "QEMU is wasting your time",
+      "topic": "Where does P-256 live in a passport?",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Show HN: No Slop UI",
+      "topic": "Unblockable Communication with Gravity [pdf]",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Claude Ultra Plan now only 10x Pro",
+      "topic": "Play accordion on your laptop keyboard",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "A Brain Tumor Patient's Journey",
+      "topic": "Ask HN: What Are You Optimistic About?",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "I found re-used images in Alzheimer's papers",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Zinc: An OCaml Bytecode CPU on FPGA",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Sony's Camera BootROM Backdoor",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Interoperable Context",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Deconstructing Creativity [pdf]",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Ask HN: How unsafe are old devices?",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "At the Mountains of Madness",
+      "topic": "The Squishy Physics Behind Sticky Notes",
       "score": 0,
       "meta": {}
     }
