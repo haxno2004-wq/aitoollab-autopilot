@@ -1,40 +1,28 @@
 {
-  "fetchedAt": "2026-12-13T07:34:55.832Z",
+  "fetchedAt": "2026-12-13T21:39:09.110Z",
   "candidates": [
     {
       "source": "hn",
-      "topic": "How to Build a Free Flight SIM",
-      "score": 5,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "topic": "Apple's password reset is offline with error 503",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "topic": "Memory safe C and C++, checked at compile time",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "topic": "Ask HN: Best Podcasts of 2026?",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "How Diplomats See the World",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The abc conjecture [pdf]",
-      "score": 3,
+      "topic": "A guide through civil court for people who show up alone",
+      "score": 4,
       "meta": {}
     },
     {
@@ -45,103 +33,133 @@
     },
     {
       "source": "hn",
-      "topic": "Ask HN: What are your favorite niche books?",
+      "topic": "Ask HN: What are you optimistic about?",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Critical security update in Home Assistant 2026.12.2",
+      "topic": "Disappearing White Christmas",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Cat Petting Simulator",
+      "topic": "First steps on a new server",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "AI is writing the equivalent of the public internet every 15 days",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "topic": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "topic": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Installing PWA just became way easier",
+      "topic": "An FSK radio on a tiny open-source chip",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Rust Needs to Decentralize",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "topic": "Google Fi adds Verizon as a second 5G network",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "topic": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Memory safe C and C++, checked at compile time",
+      "topic": "Ask HN: What are you working on? (December 2026)",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "topic": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Teaching distributed SQLite to agree on what time it is",
+      "topic": "Bild AI (YC W25) Is a Founding Product Engineer",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "SSH-only operating system for the Macintosh SE",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Where does P-256 live in a passport?",
+      "topic": "Lap: A Lisp Assembly Program for x86-64",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Unblockable Communication with Gravity [pdf]",
+      "topic": "Consider the Lobster (2004) [pdf]",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Play accordion on your laptop keyboard",
+      "topic": "Global Azure Outage",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Ask HN: What Are You Optimistic About?",
+      "topic": "A Language for Nobody",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The Squishy Physics Behind Sticky Notes",
+      "topic": "Native macOS on OnePlus Pad 2 Pro",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "3D Printed Octocontrabass Clarinet [video]",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "TldrTLS: TLS in Plain English",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Proof of the Dao De Jing 42 Conjecture",
       "score": 0,
       "meta": {}
     }
