@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T07:58:28.234Z",
+  "fetchedAt": "2026-12-15T01:46:13.741Z",
   "candidates": [
     {
       "source": "hn",
@@ -12,33 +12,12 @@
     },
     {
       "source": "hn",
-      "topic": "Ask HN: Best podcasts of 2026?",
-      "score": 6,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Ask HN: What are some actual use cases of AI Agents right now?",
       "score": 5,
       "meta": {
         "points": 169,
         "url": "https://news.ycombinator.com/item?id=39373662"
       }
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: We started building an AI dev tool but it turned into a Sims-style game",
-      "score": 5,
-      "meta": {
-        "points": 156,
-        "url": "https://www.youtube.com/watch?v=sRPnX_f2V_c"
-      }
-    },
-    {
-      "source": "hn",
-      "topic": "A guide through civil court for people who show up alone",
-      "score": 5,
-      "meta": {}
     },
     {
       "source": "hn",
@@ -60,25 +39,25 @@
     },
     {
       "source": "hn",
-      "topic": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "topic": "Permission received from Arm to keep running this site",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "topic": "HashiCorp HCP Terraform is still down after the weekend",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Young viewers are losing interest in AI-made content",
+      "topic": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "topic": "Technical Review at Oxide",
       "score": 4,
       "meta": {}
     },
@@ -108,37 +87,25 @@
     },
     {
       "source": "hn",
-      "topic": "First steps on a new server",
+      "topic": "DeepSeek-v4.1-Flash-1214",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Disappearing White Christmas",
+      "topic": "Ask HN: How do you deal with AI anxiety?",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "topic": "Gemini Agent",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Ask HN: What are you working on? (December 2026)",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Google Fi adds Verizon as a second 5G network",
+      "topic": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
       "score": 3,
       "meta": {}
     },
@@ -186,13 +153,49 @@
     },
     {
       "source": "hn",
-      "topic": "Opus and Sonnet keep breaking written rules in skills",
+      "topic": "I cut GTA Online loading times by 70%",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "topic": "Service Degradation on Microsoft 365",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Algorithmic wage experiments destabilize nursing",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "I got hacked and now treat local security with more care",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Unauthorized access to the information system of France's Ministry of Finance",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
       "score": 2,
       "meta": {}
     },
@@ -216,49 +219,37 @@
     },
     {
       "source": "hn",
-      "topic": "Native macOS on OnePlus Pad 2 Pro",
+      "topic": "GPUI Kit 1.0",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "topic": "Simulating iOS and Android",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The Tiny Chip That Powers Montreal Subway Tickets",
+      "topic": "Ant Colony Simulation",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Be sure to clean up your SPF records when moving hosts",
+      "topic": "Wait till AI turns its attention to papers in the humanities and social sciences",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Instagram, WhatsApp, Muse, and other Meta products down",
+      "topic": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "MIT CADR Lisp Machine Emulator in the Browser",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "An OS inside one CUDA graph, 0.00 CPU cores, 0.008 ms 256-way CoW repo forks",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Bild AI (YC W25) Is a Founding Product Engineer",
+      "topic": "360-JEPA: Latent Prediction Is All You Need",
       "score": 1,
       "meta": {}
     },
@@ -348,25 +339,19 @@
     },
     {
       "source": "hn",
-      "topic": "Serial Diners Official Rules",
+      "topic": "LLM Memory Calculator",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Slatedb, Etcd in Rust",
+      "topic": "Multiple Return Values, Without Boxing",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "High Disruption WhatsApp Business API",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "An Interactive HDD Simulator",
+      "topic": "Vaught's Conjecture Is False",
       "score": 0,
       "meta": {}
     }
