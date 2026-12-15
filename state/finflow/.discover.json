@@ -1,9 +1,27 @@
 {
-  "fetchedAt": "2026-12-15T01:46:16.862Z",
+  "fetchedAt": "2026-12-15T13:58:59.015Z",
   "candidates": [
     {
       "source": "hn",
+      "topic": "Technical Review at Oxide",
+      "score": 6,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "How to get P-384 certificates from Let's Encrypt",
+      "score": 5,
+      "meta": {}
+    },
+    {
+      "source": "hn",
       "topic": "Permission received from Arm to keep running this site",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "score": 4,
       "meta": {}
     },
@@ -15,13 +33,13 @@
     },
     {
       "source": "hn",
-      "topic": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "topic": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Technical Review at Oxide",
+      "topic": "I got hacked and now treat local security with more care",
       "score": 4,
       "meta": {}
     },
@@ -33,13 +51,19 @@
     },
     {
       "source": "hn",
-      "topic": "Ask HN: How do you deal with AI anxiety?",
+      "topic": "Gemini Agent",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Gemini Agent",
+      "topic": "I cut GTA Online loading times by 70%",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Service Degradation on Microsoft 365",
       "score": 3,
       "meta": {}
     },
@@ -51,103 +75,85 @@
     },
     {
       "source": "hn",
-      "topic": "I cut GTA Online loading times by 70%",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Service Degradation on Microsoft 365",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Algorithmic wage experiments destabilize nursing",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "I got hacked and now treat local security with more care",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Unauthorized access to the information system of France's Ministry of Finance",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "GPUI Kit 1.0",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Simulating iOS and Android",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Ant Colony Simulation",
-      "score": 1,
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "score": 1,
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "score": 1,
+      "topic": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "360-JEPA: Latent Prediction Is All You Need",
+      "topic": "Polish Diacritics: How To?",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Principles of Loop Engineering",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "LLM Memory Calculator",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Haiku Activity and Contract Report, November 2026",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Qualcomm builds its next flagship phone chip like a laptop processor",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: Polyhedron nets, rearrange and fold in SVG+JS",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Beal's Conjecture Solved [pdf]",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Multiple Return Values, Without Boxing",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Vaught's Conjecture Is False",
+      "topic": "Relativistic Ringworlds",
       "score": 0,
       "meta": {}
     }
