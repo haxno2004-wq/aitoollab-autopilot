@@ -1,22 +1,16 @@
 {
-  "fetchedAt": "2026-12-16T08:37:42.005Z",
+  "fetchedAt": "2026-12-16T17:15:11.411Z",
   "candidates": [
     {
       "source": "hn",
-      "topic": "We call upon Congress to protect open source and open-weight A.I.",
-      "score": 9,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "topic": "I figured out how to handle cell phones in my classroom",
       "score": 7,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "AI attack tools are making margin calls on tech debt",
-      "score": 5,
+      "score": 7,
       "meta": {}
     },
     {
@@ -39,13 +33,31 @@
     },
     {
       "source": "hn",
-      "topic": "OpenPilot 1.0",
-      "score": 3,
+      "topic": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Go Contributions in the LLM Era",
+      "topic": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Pwned Rewind: Your Data Breach History in Review",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Allstate has been attacked almost continuously by AI tools",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "OpenPilot 1.0",
       "score": 3,
       "meta": {}
     },
@@ -57,32 +69,14 @@
     },
     {
       "source": "hn",
-      "topic": "I don't want to brag but I solved cell phones in the classroom",
+      "topic": "North Korea behind 83% of global crypto theft in 2026, report says",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "AI was cheap until we couldn't work without it",
+      "topic": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
       "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "ZRuby: A Ruby Implementation in Zig",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "score": 2,
       "meta": {}
     },
     {
@@ -93,61 +87,91 @@
     },
     {
       "source": "hn",
-      "topic": "Lyria 4: Evolving music generation into co-production",
+      "topic": "Micron and Apple expand partnership with American-made memory",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Way faster lossless compression with LLMs",
+      "topic": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Decoupling the Unix Dynamic Linker from the C Library",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Gemini Titanium",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Statement on Blacklight Findings",
+      "topic": "Myths of Maths: The Golden Ratio",
       "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Can AI models think creatively? Scientists fed them fake universes to find out",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Panel Cutout Dimensions for USB, RJ45, M12, DB9 and XLR Connectors",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The 'magical' Shell history: Atuin",
-      "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "New Number Theory Results",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "WD TrackFlex switches between conventional and shingled capacity levels",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Wiki-numbers: Every number in English Wikipedia",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Statular (YC S23) Is Hiring a Founding Engineer",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Mapping my living room with a toy drone",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "A one-instruction set computer (OISC)",
+      "topic": "OpenAI: Dynamic Weird Machine Programming",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Path to Flying FPV Quads",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Computing an inverse modulo a power of two",
       "score": 0,
       "meta": {}
     }
