@@ -1,21 +1,33 @@
 {
-  "fetchedAt": "2026-12-16T02:20:32.355Z",
+  "fetchedAt": "2026-12-16T08:37:42.005Z",
   "candidates": [
     {
       "source": "hn",
-      "topic": "Ask HN: Are you using your co-workers vibecoded tools?",
-      "score": 6,
+      "topic": "We call upon Congress to protect open source and open-weight A.I.",
+      "score": 9,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Owl attacks persist outside Boston, despite capture of top suspect",
+      "topic": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "score": 7,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "AI attack tools are making margin calls on tech debt",
       "score": 5,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Researcher releases iOS zero-day after no response from Apple",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
       "score": 4,
       "meta": {}
     },
@@ -33,19 +45,31 @@
     },
     {
       "source": "hn",
-      "topic": "Principles of Loop Engineering",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Go Contributions in the LLM Era",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "An Open Letter and Public Petition to the United States Congress",
+      "topic": "Gemini Decision 2",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "I don't want to brag but I solved cell phones in the classroom",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "AI was cheap until we couldn't work without it",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
       "score": 3,
       "meta": {}
     },
@@ -57,115 +81,73 @@
     },
     {
       "source": "hn",
-      "topic": "Gemini Decision 2",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Fibmalloc, the new fastest general-purpose memory allocator",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Ask HN: Is Hacker News getting slower?",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "This weight does not spark joy",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Why scientists can't recreate the sound of Stradivarius violins",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "AI was cheap until we couldn't work without it",
-      "score": 1,
+      "topic": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Lyria 4: Evolving music generation into co-production",
-      "score": 1,
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Why devs shouldn't concatenate translated strings",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Cornell-born detector that sees atoms now on the market",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Understanding the limits of Python function inspection",
+      "topic": "Way faster lossless compression with LLMs",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Statement on Blacklight Findings",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Panel Cutout Dimensions for USB, RJ45, M12, DB9 and XLR Connectors",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The 'magical' Shell history: Atuin",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "I found a bird in Gaussian primes",
+      "topic": "New Number Theory Results",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The Delian-Hyperborean Mythos",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Trisecting an Angle with Origami",
+      "topic": "A one-instruction set computer (OISC)",
       "score": 0,
       "meta": {}
     }
