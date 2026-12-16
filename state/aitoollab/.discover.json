@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T13:59:01.593Z",
+  "fetchedAt": "2026-12-16T02:20:32.902Z",
   "candidates": [
     {
       "source": "hn",
@@ -12,7 +12,7 @@
     },
     {
       "source": "hn",
-      "topic": "Technical Review at Oxide",
+      "topic": "Ask HN: Are you using your co-workers vibecoded tools?",
       "score": 6,
       "meta": {}
     },
@@ -27,7 +27,7 @@
     },
     {
       "source": "hn",
-      "topic": "How to get P-384 certificates from Let's Encrypt",
+      "topic": "Owl attacks persist outside Boston, despite capture of top suspect",
       "score": 5,
       "meta": {}
     },
@@ -51,31 +51,13 @@
     },
     {
       "source": "hn",
-      "topic": "Permission received from Arm to keep running this site",
+      "topic": "Researcher releases iOS zero-day after no response from Apple",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "HashiCorp HCP Terraform is still down after the weekend",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "I got hacked and now treat local security with more care",
+      "topic": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
       "score": 4,
       "meta": {}
     },
@@ -105,55 +87,25 @@
     },
     {
       "source": "hn",
-      "topic": "DeepSeek-v4.1-Flash-1214",
+      "topic": "OpenPilot 1.0",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Gemini Agent",
+      "topic": "Principles of Loop Engineering",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "I cut GTA Online loading times by 70%",
+      "topic": "Go Contributions in the LLM Era",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Service Degradation on Microsoft 365",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Unauthorized access to the information system of France's Ministry of Finance",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Polish Diacritics: How To?",
+      "topic": "An Open Letter and Public Petition to the United States Congress",
       "score": 3,
       "meta": {}
     },
@@ -201,7 +153,37 @@
     },
     {
       "source": "hn",
-      "topic": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "topic": "ZRuby: A Ruby Implementation in Zig",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Gemini Decision 2",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Fibmalloc, the new fastest general-purpose memory allocator",
       "score": 2,
       "meta": {}
     },
@@ -225,43 +207,61 @@
     },
     {
       "source": "hn",
-      "topic": "Principles of Loop Engineering",
+      "topic": "Ask HN: Is Hacker News getting slower?",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "LLM Memory Calculator",
+      "topic": "This weight does not spark joy",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Haiku Activity and Contract Report, November 2026",
+      "topic": "Why scientists can't recreate the sound of Stradivarius violins",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Qualcomm builds its next flagship phone chip like a laptop processor",
+      "topic": "AI was cheap until we couldn't work without it",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "topic": "Lyria 4: Evolving music generation into co-production",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+      "topic": "Why devs shouldn't concatenate translated strings",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Show HN: Polyhedron nets, rearrange and fold in SVG+JS",
+      "topic": "Cornell-born detector that sees atoms now on the market",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Understanding the limits of Python function inspection",
       "score": 1,
       "meta": {}
     },
@@ -351,13 +351,25 @@
     },
     {
       "source": "hn",
-      "topic": "Beal's Conjecture Solved [pdf]",
+      "topic": "Statement on Blacklight Findings",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Relativistic Ringworlds",
+      "topic": "I found a bird in Gaussian primes",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The Delian-Hyperborean Mythos",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Trisecting an Angle with Origami",
       "score": 0,
       "meta": {}
     }
