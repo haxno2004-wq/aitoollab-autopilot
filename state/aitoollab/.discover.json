@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T00:09:30.193Z",
+  "fetchedAt": "2026-12-17T13:07:31.164Z",
   "candidates": [
     {
       "source": "hn",
@@ -45,13 +45,7 @@
     },
     {
       "source": "hn",
-      "topic": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Micron and Apple expand partnership with American-made memory",
+      "topic": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "score": 4,
       "meta": {}
     },
@@ -63,7 +57,31 @@
     },
     {
       "source": "hn",
-      "topic": "Evaluating AI agents on open-ended computer architecture design",
+      "topic": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Linux privilege escalation on every kernel from v4.20",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Micron and Apple expand partnership with American-made memory",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: I'm 80 and built a wisdom playground with AI",
       "score": 4,
       "meta": {}
     },
@@ -99,37 +117,43 @@
     },
     {
       "source": "hn",
-      "topic": "Gemini Titanium",
+      "topic": "Own Your Phone",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Own Your Phone Initiative",
+      "topic": "Windscribe Is Leaving Canada",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "topic": "Gemini Live 1 and Gemini Live Duplex 1",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "topic": "Upcoming Critical PHP Security Release",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "topic": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Decoupling the Unix Dynamic Linker from the C Library",
+      "topic": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "FreeBSD 15.2",
       "score": 3,
       "meta": {}
     },
@@ -177,13 +201,25 @@
     },
     {
       "source": "hn",
-      "topic": "Gemini Live 1 and Gemini Live Duplex 1",
+      "topic": "What's using all my System Data on iOS?",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+      "topic": "Muse Ember 1.1",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "One of the largest crab aggregations ever recorded [video]",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "A woman buried in France 23k years ago carried Siberian DNA",
       "score": 2,
       "meta": {}
     },
@@ -207,55 +243,43 @@
     },
     {
       "source": "hn",
-      "topic": "I don't want your goddamn Claude output",
+      "topic": "2027 is prime year",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Xorg-Server 26.1.0",
+      "topic": "Typography of Neon Genesis Evangelion",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Muse Ember 1.1",
+      "topic": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "How Redis Stays Fast with a Single-Threaded Event Loop",
+      "topic": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+      "topic": "Do you notice any change in the quality of software around you?",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "topic": "The Oldest Digital Signature (Hash-based signatures, part 1)",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "What Is Entropy? A Measure of Just How Little We Know",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "CU scientists discover first new land mammal from the US in 8 decades",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Statular (YC S23) Is Hiring a Founding Engineer",
+      "topic": "A place to find type samples from non-Latin scripts",
       "score": 1,
       "meta": {}
     },
@@ -345,25 +369,7 @@
     },
     {
       "source": "hn",
-      "topic": "What's using all my System Data on iOS?",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Upcoming Critical PHP Security Release",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "PGPony: Real PGP encryption, in your pocket",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Finding Shakespeare in a Haystack",
+      "topic": "An Olive Harvest in England",
       "score": 0,
       "meta": {}
     }
