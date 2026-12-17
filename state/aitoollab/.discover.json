@@ -1,12 +1,6 @@
 {
-  "fetchedAt": "2026-12-17T13:07:31.164Z",
+  "fetchedAt": "2026-12-17T22:08:38.816Z",
   "candidates": [
-    {
-      "source": "hn",
-      "topic": "Allstate has been attacked almost continuously by AI tools",
-      "score": 10,
-      "meta": {}
-    },
     {
       "source": "hn",
       "topic": "Show HN: archgw: open-source, intelligent proxy for AI agents, built on Envoy",
@@ -45,43 +39,25 @@
     },
     {
       "source": "hn",
-      "topic": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "topic": "Bill C-22's passage is a generational mistake",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "AI undermines decades of research on effective problem solving",
+      "topic": "Goodbye Electron: Native desktop and web on Rune",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "topic": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Linux privilege escalation on every kernel from v4.20",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Micron and Apple expand partnership with American-made memory",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "topic": "Ask HN: Google disabled my company's billing mail out of the blue",
       "score": 4,
       "meta": {}
     },
@@ -111,49 +87,37 @@
     },
     {
       "source": "hn",
-      "topic": "The end of Anna's Archive",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Own Your Phone",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Windscribe Is Leaving Canada",
+      "topic": "Internet Friends",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Gemini Live 1 and Gemini Live Duplex 1",
+      "topic": "Mistral 5 Nano and Flash",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Upcoming Critical PHP Security Release",
+      "topic": "Claude Conjectures",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "topic": "Google Search now forcing login after 30 results",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "FreeBSD 15.2",
+      "topic": "Magnolia, a free post-quantum CA operated in Europe",
       "score": 3,
       "meta": {}
     },
@@ -201,25 +165,25 @@
     },
     {
       "source": "hn",
-      "topic": "What's using all my System Data on iOS?",
+      "topic": "Unshredding the Epstein Files",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Muse Ember 1.1",
+      "topic": "1Password autofill leaked name, email and partial card numbers",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "One of the largest crab aggregations ever recorded [video]",
+      "topic": "UK House of Lords to be replaced with elected Senate",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "A woman buried in France 23k years ago carried Siberian DNA",
+      "topic": "9.6 CVE in RedHat's Keycloak actively being exploited",
       "score": 2,
       "meta": {}
     },
@@ -243,43 +207,49 @@
     },
     {
       "source": "hn",
-      "topic": "2027 is prime year",
+      "topic": "Pixel art for an incompetent artist",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Typography of Neon Genesis Evangelion",
+      "topic": "Evolving a Coding Font for Astigmatism",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+      "topic": "Go 1.28 Release Candidate is released",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+      "topic": "Sergey Brin's remaking of Google",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Do you notice any change in the quality of software around you?",
+      "topic": "Superconductivity in high-pressure hydrides confirmed near the ice point",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The Oldest Digital Signature (Hash-based signatures, part 1)",
+      "topic": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "A place to find type samples from non-Latin scripts",
+      "topic": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
       "score": 1,
       "meta": {}
     },
@@ -363,13 +333,19 @@
     },
     {
       "source": "hn",
-      "topic": "Forked CozoDB to give agents cognitive primitives",
-      "score": 1,
+      "topic": "Mojo v1.3.0",
+      "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "An Olive Harvest in England",
+      "topic": "BX3D Engine for NES",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "AI companies said the quiet part out loud",
       "score": 0,
       "meta": {}
     }
