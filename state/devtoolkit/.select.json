@@ -1,10 +1,10 @@
 {
-  "pickedAt": "2026-12-17T00:09:28.680Z",
-  "topic": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+  "pickedAt": "2026-12-17T13:07:34.902Z",
+  "topic": "Linux privilege escalation on every kernel from v4.20",
   "angle": "a hands-on review framing: what it is, where it shines, where it fails, and who should use it",
-  "slug": "clickhouse-add-the-kdb-table-engine-and-the-kdb-table-function",
+  "slug": "linux-privilege-escalation-on-every-kernel-from-v4-20",
   "source": "hn",
   "sourceMeta": {},
-  "finalScore": 6,
+  "finalScore": 4,
   "remaining": 25
 }
