@@ -1,22 +1,10 @@
 {
-  "fetchedAt": "2026-12-16T17:15:18.611Z",
+  "fetchedAt": "2026-12-17T00:09:30.193Z",
   "candidates": [
     {
       "source": "hn",
-      "topic": "I figured out how to handle cell phones in my classroom",
-      "score": 7,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "AI attack tools are making margin calls on tech debt",
-      "score": 7,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Allstate has been attacked almost continuously by AI tools",
-      "score": 7,
+      "score": 10,
       "meta": {}
     },
     {
@@ -57,37 +45,25 @@
     },
     {
       "source": "hn",
-      "topic": "Researcher releases iOS zero-day after no response from Apple",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+      "topic": "Micron and Apple expand partnership with American-made memory",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Pwned Rewind: Your Data Breach History in Review",
+      "topic": "AI undermines decades of research on effective problem solving",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Evaluating AI agents on open-ended computer architecture design",
       "score": 4,
       "meta": {}
     },
@@ -117,25 +93,43 @@
     },
     {
       "source": "hn",
-      "topic": "OpenPilot 1.0",
+      "topic": "The end of Anna's Archive",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Gemini Decision 2",
+      "topic": "Gemini Titanium",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "topic": "Own Your Phone Initiative",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "topic": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Decoupling the Unix Dynamic Linker from the C Library",
       "score": 3,
       "meta": {}
     },
@@ -183,37 +177,13 @@
     },
     {
       "source": "hn",
-      "topic": "Gemini Titanium",
+      "topic": "Gemini Live 1 and Gemini Live Duplex 1",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Micron and Apple expand partnership with American-made memory",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Decoupling the Unix Dynamic Linker from the C Library",
+      "topic": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
       "score": 2,
       "meta": {}
     },
@@ -237,31 +207,49 @@
     },
     {
       "source": "hn",
-      "topic": "Myths of Maths: The Golden Ratio",
+      "topic": "I don't want your goddamn Claude output",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "New Number Theory Results",
+      "topic": "Xorg-Server 26.1.0",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "topic": "Muse Ember 1.1",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "WD TrackFlex switches between conventional and shingled capacity levels",
+      "topic": "How Redis Stays Fast with a Single-Threaded Event Loop",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Wiki-numbers: Every number in English Wikipedia",
+      "topic": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "What Is Entropy? A Measure of Just How Little We Know",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "CU scientists discover first new land mammal from the US in 8 decades",
       "score": 1,
       "meta": {}
     },
@@ -345,31 +333,37 @@
     },
     {
       "source": "hn",
+      "topic": "The AI Conundrum: We are living in highly subsidized, interesting times",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
       "topic": "Forked CozoDB to give agents cognitive primitives",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Mapping my living room with a toy drone",
+      "topic": "What's using all my System Data on iOS?",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "OpenAI: Dynamic Weird Machine Programming",
+      "topic": "Upcoming Critical PHP Security Release",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Path to Flying FPV Quads",
+      "topic": "PGPony: Real PGP encryption, in your pocket",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Computing an inverse modulo a power of two",
+      "topic": "Finding Shakespeare in a Haystack",
       "score": 0,
       "meta": {}
     }
