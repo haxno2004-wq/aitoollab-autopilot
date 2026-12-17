@@ -1,10 +1,10 @@
 {
-  "pickedAt": "2026-12-16T17:15:11.453Z",
-  "topic": "AI attack tools are making margin calls on tech debt",
+  "pickedAt": "2026-12-17T00:09:28.680Z",
+  "topic": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
   "angle": "a hands-on review framing: what it is, where it shines, where it fails, and who should use it",
-  "slug": "ai-attack-tools-are-making-margin-calls-on-tech-debt",
+  "slug": "clickhouse-add-the-kdb-table-engine-and-the-kdb-table-function",
   "source": "hn",
   "sourceMeta": {},
-  "finalScore": 7,
-  "remaining": 28
+  "finalScore": 6,
+  "remaining": 25
 }
