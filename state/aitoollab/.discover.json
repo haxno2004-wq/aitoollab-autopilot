@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T12:47:08.913Z",
+  "fetchedAt": "2026-12-18T22:02:54.673Z",
   "candidates": [
     {
       "source": "hn",
@@ -9,12 +9,6 @@
         "points": 20,
         "url": "https://github.com/katanemo/archgw"
       }
-    },
-    {
-      "source": "hn",
-      "topic": "Magnolia, a free post-quantum CA operated in Europe",
-      "score": 6,
-      "meta": {}
     },
     {
       "source": "hn",
@@ -45,55 +39,13 @@
     },
     {
       "source": "hn",
-      "topic": "Bill C-22's passage is a generational mistake",
+      "topic": "IP address retention by ISPs approved in Germany",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Goodbye Electron: Native desktop and web on Rune",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Google Search now forcing login after 30 results",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "1Password autofill leaked name, email and partial card numbers",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Keycloak authentication bypass/account takeover vulnerability",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Gmail \"Send as\" for third-party accounts is staying",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "topic": "Academic Conferences Are Overloaded. Peer Review Is Broken",
       "score": 4,
       "meta": {}
     },
@@ -123,37 +75,43 @@
     },
     {
       "source": "hn",
-      "topic": "Internet Friends",
+      "topic": "Long Live Anna's Archive",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Own Your Phone",
+      "topic": "Anna's Archive Torrent Swarm Triage",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Mistral 5 Nano and Flash",
+      "topic": "Gemini Helium",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Unshredding the Epstein Files",
+      "topic": "Anthropic's Rattle Language",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Claude Conjectures",
+      "topic": "Lies, Damned Lies, and AI Benchmarks",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The Hacker News community in your city",
+      "topic": "Contabo got pwned. How bad is it? They'd like to know too",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "British tax agency was hacked and never told 8.5M people their data was stolen",
       "score": 3,
       "meta": {}
     },
@@ -201,31 +159,37 @@
     },
     {
       "source": "hn",
-      "topic": "Evolving a Coding Font for Astigmatism",
+      "topic": "Ask HN: Should HN have its own /meet page?",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Pangram Bounty Claimed",
+      "topic": "The Future of Libjpeg-Turbo",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "BX3D Engine for NES",
+      "topic": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "topic": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "IP address retention by ISPs approved in Germany",
+      "topic": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Ask HN: What is the point of LICENCE in the AI age?",
       "score": 2,
       "meta": {}
     },
@@ -249,31 +213,49 @@
     },
     {
       "source": "hn",
-      "topic": "Mathocalypse Tracker",
+      "topic": "Using Apple's foundation models in Wolfram Language sessions",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Lies, Damned Lies, and AI Benchmarks",
+      "topic": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "My first hardware project in Shenzhen",
+      "topic": "New versions of CockroachDB are going to be closed source",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "GCC, Clang and Rust string sorting is quadratically slow",
+      "topic": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "topic": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The Issue with Nvidia No One Is Talking About",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Faster Monte Carlo with Rust's Algebraic Floats",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
       "score": 1,
       "meta": {}
     },
@@ -357,8 +339,20 @@
     },
     {
       "source": "hn",
-      "topic": "The AI Conundrum: We are living in highly subsidized, interesting times",
-      "score": 1,
+      "topic": "Ask HN: Intentional Typos on HN?",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "I Love APL and Tacit Programming [video]",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Muse Glimmer 30B",
+      "score": 0,
       "meta": {}
     }
   ]
