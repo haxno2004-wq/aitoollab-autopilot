@@ -1,6 +1,12 @@
 {
-  "fetchedAt": "2026-12-17T22:08:34.998Z",
+  "fetchedAt": "2026-12-18T12:47:02.981Z",
   "candidates": [
+    {
+      "source": "hn",
+      "topic": "Magnolia, a free post-quantum CA operated in Europe",
+      "score": 6,
+      "meta": {}
+    },
     {
       "source": "hn",
       "topic": "Bill C-22's passage is a generational mistake",
@@ -15,25 +21,55 @@
     },
     {
       "source": "hn",
-      "topic": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Ask HN: Google disabled my company's billing mail out of the blue",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Own Your Phone",
-      "score": 3,
+      "topic": "Google Search now forcing login after 30 results",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "1Password autofill leaked name, email and partial card numbers",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Keycloak authentication bypass/account takeover vulnerability",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Gmail \"Send as\" for third-party accounts is staying",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Internet Friends",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Own Your Phone",
       "score": 3,
       "meta": {}
     },
@@ -45,110 +81,86 @@
     },
     {
       "source": "hn",
+      "topic": "Unshredding the Epstein Files",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
       "topic": "Claude Conjectures",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Google Search now forcing login after 30 results",
+      "topic": "The Hacker News community in your city",
       "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Magnolia, a free post-quantum CA operated in Europe",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Unshredding the Epstein Files",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "1Password autofill leaked name, email and partial card numbers",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "UK House of Lords to be replaced with elected Senate",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "9.6 CVE in RedHat's Keycloak actively being exploited",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Pixel art for an incompetent artist",
-      "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Evolving a Coding Font for Astigmatism",
-      "score": 1,
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Go 1.28 Release Candidate is released",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Sergey Brin's remaking of Google",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Superconductivity in high-pressure hydrides confirmed near the ice point",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Mojo v1.3.0",
-      "score": 0,
+      "topic": "Pangram Bounty Claimed",
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "BX3D Engine for NES",
-      "score": 0,
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "AI companies said the quiet part out loud",
-      "score": 0,
+      "topic": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "IP address retention by ISPs approved in Germany",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Mathocalypse Tracker",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Lies, Damned Lies, and AI Benchmarks",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "My first hardware project in Shenzhen",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "GCC, Clang and Rust string sorting is quadratically slow",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+      "score": 1,
       "meta": {}
     }
   ]
