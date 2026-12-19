@@ -161,3 +161,4 @@ timestamp,slug,topic_title,provider,words,success
 2026-12-18T12:52:01.068Z,ask-hn-google-disabled-my-companys-billing-mail-out-of-the-blue,Google Disabled Company Billing: Reviewing Cloud Fragility,gemini,1015,success
 2026-12-18T22:07:38.483Z,ask-hn-google-disabled-my-companys-billing-mail-out-of-the-blue,Google Disabled Company Billing: Reviewing Cloud Fragility,gemini,1015,success
 2026-12-19T12:11:39.307Z,new-versions-of-cockroachdb-are-going-to-be-closed-source,CockroachDB Goes Closed Source: Complete Hands-On Review,gemini,1033,success
+2026-12-19T21:24:36.360Z,anthropic-is-becoming-one-of-the-greatest-threats-to-scientific,Anthropic Review: Why Safety Guardrails Threaten Science,gemini,1279,success

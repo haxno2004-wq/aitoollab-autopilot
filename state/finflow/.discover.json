@@ -1,51 +1,39 @@
 {
-  "fetchedAt": "2026-12-19T12:10:36.053Z",
+  "fetchedAt": "2026-12-19T21:23:32.472Z",
   "candidates": [
     {
       "source": "hn",
-      "topic": "Three bugs in Anthropic's verified Rattle parser",
+      "topic": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "score": 6,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Self-hosting your own media considered harmful according to YouTube",
+      "score": 5,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "New versions of CockroachDB are going to be closed source",
+      "topic": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "topic": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Ultrasonic Investigations in Shopping Centres",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Anna's Archive Torrent Swarm Triage",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Gemini Helium",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Anthropic's Rattle Language",
+      "topic": "MIT + NO CLAUDE License (MITNC-1.0)",
       "score": 3,
       "meta": {}
     },
@@ -63,97 +51,127 @@
     },
     {
       "source": "hn",
-      "topic": "GTA VI Now Playable at 30 FPS on Linux",
+      "topic": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The Future of Libjpeg-Turbo",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Ask HN: How can one help improve open models?",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The Interactive Guide to Unicycling",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Gitlab.com now supports post-quantum SSH keys",
+      "topic": "Tell HN: LinkedIn is resorting to fraud to sell premium",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Next-token prediction in 0.76 milliseconds on a single CPU core",
-      "score": 1,
+      "topic": "1Password to stop using Linux devices after fake job interview led to breach",
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck",
-      "score": 1,
+      "topic": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "1970s Houseplants",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The Missing IBM Slides",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Making Firecracker Deterministic",
-      "score": 0,
+      "topic": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "What Happened to 3dfx",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Lisperati 1000 DIY handheld computer",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "City Wikis could make the internet kinda fun again",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Low Tech Webring Directory",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "PureDarwin 2026.12: A Fresh Start",
+      "topic": "Disassembling a ThinkPad 220 from Japan",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The law of leaky abstractions",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Linear scan register allocation in Datalog",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "What code looks like when you're blind",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Linux in the Land of LLMs [video]",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The Shoebox Mindset",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Pwning the Wii: Contentbomb",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Notes from atop the A.I. summit",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The Resurrection of StaLIn",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "HTC, the Haskell Typechecker",
       "score": 0,
       "meta": {}
     }
