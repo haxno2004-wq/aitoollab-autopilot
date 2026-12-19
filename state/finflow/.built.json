@@ -1,8 +1,8 @@
 {
-  "slug": "ask-hn-google-disabled-my-companys-billing-mail-out-of-the-blue",
-  "title": "Google Disabled Company Billing: Reviewing Cloud Fragility",
-  "description": "A practical review of sudden Google billing lockouts: understand where automated suites fail, how to diversify, and protect your core business runway.",
-  "date": "2026-12-17T22:09:07.792Z",
-  "words": 1015,
+  "slug": "new-versions-of-cockroachdb-are-going-to-be-closed-source",
+  "title": "CockroachDB Goes Closed Source: Complete Hands-On Review",
+  "description": "CockroachDB is retiring its open-core model. Read our hands-on review covering performance, operational trade-offs, licensing shifts, and deployment fit.",
+  "date": "2026-12-19T12:11:22.313Z",
+  "words": 1033,
   "provider": "gemini"
 }

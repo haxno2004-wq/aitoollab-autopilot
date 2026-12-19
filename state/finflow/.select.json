@@ -1,10 +1,10 @@
 {
-  "pickedAt": "2026-12-18T22:02:55.402Z",
-  "topic": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+  "pickedAt": "2026-12-19T12:10:36.085Z",
+  "topic": "New versions of CockroachDB are going to be closed source",
   "angle": "a hands-on review framing: what it is, where it shines, where it fails, and who should use it",
-  "slug": "academic-conferences-are-overloaded-peer-review-is-broken",
+  "slug": "new-versions-of-cockroachdb-are-going-to-be-closed-source",
   "source": "hn",
   "sourceMeta": {},
   "finalScore": 4,
-  "remaining": 26
+  "remaining": 25
 }
