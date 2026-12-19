@@ -109,7 +109,8 @@
     "allstate-has-been-attacked-almost-continuously-by-ai-tools",
     "evaluating-ai-agents-on-open-ended-computer-architecture-design",
     "ask-hn-google-disabled-my-companys-billing-mail-out-of-the-blue",
-    "academic-conferences-are-overloaded-peer-review-is-broken"
+    "academic-conferences-are-overloaded-peer-review-is-broken",
+    "new-versions-of-cockroachdb-are-going-to-be-closed-source"
   ],
   "usedTopics": [
     "logo-design-skill: A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, test",
@@ -283,7 +284,8 @@
     "Linux privilege escalation on every kernel from v4.20",
     "Ask HN: Google disabled my company's billing mail out of the blue",
     "Magnolia, a free post-quantum CA operated in Europe",
-    "Academic Conferences Are Overloaded. Peer Review Is Broken"
+    "Academic Conferences Are Overloaded. Peer Review Is Broken",
+    "New versions of CockroachDB are going to be closed source"
   ],
-  "lastRun": "2026-12-18T22:06:07.099Z"
+  "lastRun": "2026-12-19T12:11:48.983Z"
 }

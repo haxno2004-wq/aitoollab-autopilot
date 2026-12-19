@@ -181,3 +181,4 @@ timestamp,slug,topic_title,provider,words,success
 2026-12-17T22:09:27.621Z,ask-hn-google-disabled-my-companys-billing-mail-out-of-the-blue,Google Workspace Billing Lockout: An Operational Review,gemini,1067,success
 2026-12-18T12:50:38.178Z,ask-hn-google-disabled-my-companys-billing-mail-out-of-the-blue,Google Workspace Billing Lockout: An Operational Review,gemini,1067,success
 2026-12-18T22:06:07.099Z,academic-conferences-are-overloaded-peer-review-is-broken,Fixing Peer Review: Can AI Tools Save Academic Conferences?,gemini,926,success
+2026-12-19T12:11:48.983Z,new-versions-of-cockroachdb-are-going-to-be-closed-source,CockroachDB Goes Closed Source: Hands-On Architecture Review,gemini,1161,success

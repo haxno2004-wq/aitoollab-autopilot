@@ -1,8 +1,8 @@
 {
-  "slug": "academic-conferences-are-overloaded-peer-review-is-broken",
-  "title": "Fixing Peer Review: Can AI Tools Save Academic Conferences?",
-  "description": "Explore how AI automation and workflow tools address overloaded academic conferences, where peer review tech excels, and where algorithmic vetting falls short.",
-  "date": "2026-12-18T22:05:45.301Z",
-  "words": 926,
+  "slug": "new-versions-of-cockroachdb-are-going-to-be-closed-source",
+  "title": "CockroachDB Goes Closed Source: Hands-On Architecture Review",
+  "description": "CockroachDB has transitioned to a closed-source model. Explore our hands-on review covering strengths, licensing pitfalls, and implications for AI stacks.",
+  "date": "2026-12-19T12:11:29.949Z",
+  "words": 1161,
   "provider": "gemini"
 }
