@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T12:18:47.835Z",
+  "fetchedAt": "2026-12-20T21:39:34.969Z",
   "candidates": [
     {
       "source": "hn",
@@ -9,12 +9,6 @@
         "points": 20,
         "url": "https://github.com/katanemo/archgw"
       }
-    },
-    {
-      "source": "hn",
-      "topic": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "score": 6,
-      "meta": {}
     },
     {
       "source": "hn",
@@ -45,25 +39,25 @@
     },
     {
       "source": "hn",
-      "topic": "1Password to stop using Linux devices after fake job interview led to breach",
+      "topic": "Cloudflare blocks users who try to avoid being fingerprinted",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "topic": "TypeScript's new Content Mapper API is a big deal",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Claudnt: A chatbot that refuses every request",
+      "topic": "Show HN: A web browser for going down rabbit holes",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "City Wikis could make the internet kinda fun again",
+      "topic": "Lode Runner 2099 (now with online vs/coop play)",
       "score": 4,
       "meta": {}
     },
@@ -93,31 +87,19 @@
     },
     {
       "source": "hn",
-      "topic": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "topic": "Block Anthropic traffic from your websites",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Don't pay Claude API rates",
+      "topic": "The free-energy principle: a unified brain theory? (2010) [pdf]",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "What code looks like when you're blind",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "TypeScript's new Content Mapper API is a big deal",
+      "topic": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
       "score": 3,
       "meta": {}
     },
@@ -165,19 +147,43 @@
     },
     {
       "source": "hn",
-      "topic": "Notes from atop the A.I. summit",
+      "topic": "We Still Need to Memorise",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "FLAME: Modified LAME MP3 encoder",
+      "topic": "Mistral 5 Architecture Notes",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "topic": "Ask HN: What are your predictions for 2027?",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The reconstructed Simula 1986 standard is now available",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
       "score": 2,
       "meta": {}
     },
@@ -201,55 +207,43 @@
     },
     {
       "source": "hn",
-      "topic": "Show HN: A web browser for going down rabbit holes",
+      "topic": "3FS: High Performance Distributed Filesystem",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The reconstructed Simula 1986 standard is now available",
+      "topic": "Ask HN: Future of AI?",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "topic": "I Got a Live Feed of Everyone's Gemini Chat Titles",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "5k chariots: the largest chariot battle ever fought",
+      "topic": "The next version of Bluetooth will stream video",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Evan Czaplicki: Dragging SQL into the '90s [video]",
+      "topic": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Google confirms sign-in requirement for extensive search results",
+      "topic": "What if the genie helped us experience beauty in code?",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Replicas halved p99 for my vector search; shards didn't",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "topic": "Leo I and Univac I: The Race to Build the First Business Computer",
       "score": 1,
       "meta": {}
     },
@@ -327,19 +321,31 @@
     },
     {
       "source": "hn",
-      "topic": "AMD's Venice SoC: Navigating the Data Canals",
+      "topic": "A 17 year old macOS bug",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "We Still Need to Memorise",
+      "topic": "Great Stalacpipe Organ",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Can Archives Remain Open in the Age of AI?",
+      "topic": "Was It Picasso's Work? Is It Yours?",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Valk Lang 0.11 Release",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "An Unneccessary Number of Alphas",
       "score": 0,
       "meta": {}
     }

@@ -1,8 +1,8 @@
 {
-  "slug": "1password-to-stop-using-linux-devices-after-fake-job-interview-l",
-  "title": "1Password Drops Linux Endpoints: Security Policy Review",
-  "description": "A review of 1Password's decision to ban internal Linux laptops after a fake job interview attack, covering endpoint security trade-offs and enterprise impacts.",
-  "date": "2026-12-20T12:20:22.741Z",
-  "words": 1138,
+  "slug": "cloudflare-blocks-users-who-try-to-avoid-being-fingerprinted",
+  "title": "Cloudflare Fingerprint Blocking Review: Privacy vs Bot Defense",
+  "description": "Cloudflare increasingly blocks users resisting browser fingerprinting. Here is an in-depth review of how the mechanism works, where it fails, and who it affects.",
+  "date": "2026-12-20T21:42:03.619Z",
+  "words": 1262,
   "provider": "gemini"
 }
