@@ -1,153 +1,159 @@
 {
-  "fetchedAt": "2026-12-20T12:18:50.236Z",
+  "fetchedAt": "2026-12-20T21:39:34.420Z",
   "candidates": [
     {
       "source": "hn",
-      "topic": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "score": 6,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "1Password to stop using Linux devices after fake job interview led to breach",
+      "topic": "Cloudflare blocks users who try to avoid being fingerprinted",
       "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Claudnt: A chatbot that refuses every request",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "City Wikis could make the internet kinda fun again",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Don't pay Claude API rates",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "What code looks like when you're blind",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "TypeScript's new Content Mapper API is a big deal",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Notes from atop the A.I. summit",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "FLAME: Modified LAME MP3 encoder",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "score": 2,
+      "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Show HN: A web browser for going down rabbit holes",
-      "score": 1,
+      "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The reconstructed Simula 1986 standard is now available",
-      "score": 1,
+      "topic": "Lode Runner 2099 (now with online vs/coop play)",
+      "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "score": 1,
+      "topic": "Block Anthropic traffic from your websites",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "5k chariots: the largest chariot battle ever fought",
-      "score": 1,
+      "topic": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Evan Czaplicki: Dragging SQL into the '90s [video]",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Google confirms sign-in requirement for extensive search results",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Replicas halved p99 for my vector search; shards didn't",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "AMD's Venice SoC: Navigating the Data Canals",
-      "score": 0,
+      "topic": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "We Still Need to Memorise",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Mistral 5 Architecture Notes",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Ask HN: What are your predictions for 2027?",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The reconstructed Simula 1986 standard is now available",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "3FS: High Performance Distributed Filesystem",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Ask HN: Future of AI?",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The next version of Bluetooth will stream video",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "What if the genie helped us experience beauty in code?",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Leo I and Univac I: The Race to Build the First Business Computer",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "A 17 year old macOS bug",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Can Archives Remain Open in the Age of AI?",
+      "topic": "Great Stalacpipe Organ",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Was It Picasso's Work? Is It Yours?",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Valk Lang 0.11 Release",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "An Unneccessary Number of Alphas",
       "score": 0,
       "meta": {}
     }

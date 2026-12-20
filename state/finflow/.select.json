@@ -1,10 +1,10 @@
 {
-  "pickedAt": "2026-12-20T12:18:50.277Z",
-  "topic": "1Password to stop using Linux devices after fake job interview led to breach",
+  "pickedAt": "2026-12-20T21:39:34.449Z",
+  "topic": "Cloudflare blocks users who try to avoid being fingerprinted",
   "angle": "a hands-on review framing: what it is, where it shines, where it fails, and who should use it",
-  "slug": "1password-to-stop-using-linux-devices-after-fake-job-interview-l",
+  "slug": "cloudflare-blocks-users-who-try-to-avoid-being-fingerprinted",
   "source": "hn",
   "sourceMeta": {},
   "finalScore": 4,
-  "remaining": 23
+  "remaining": 25
 }

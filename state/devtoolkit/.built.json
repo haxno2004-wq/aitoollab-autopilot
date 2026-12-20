@@ -1,8 +1,8 @@
 {
-  "slug": "1password-to-stop-using-linux-devices-after-fake-job-interview-l",
-  "title": "1Password Drops Linux Workstations: A Security Posture Review",
-  "description": "Explore why 1Password restricted internal Linux devices after a fake interview breach, balancing developer productivity, terminal workflows, and EDR controls.",
-  "date": "2026-12-20T12:21:51.378Z",
-  "words": 1080,
+  "slug": "cloudflare-blocks-users-who-try-to-avoid-being-fingerprinted",
+  "title": "Cloudflare Fingerprint Blocking: A Hands-On Developer Review",
+  "description": "Explore how Cloudflare detects and blocks fingerprint evasion techniques, how it affects dev tools and privacy, and what engineers can do to navigate it.",
+  "date": "2026-12-20T21:40:20.007Z",
+  "words": 1124,
   "provider": "gemini"
 }
