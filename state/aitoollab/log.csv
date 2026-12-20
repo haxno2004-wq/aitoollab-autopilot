@@ -183,3 +183,4 @@ timestamp,slug,topic_title,provider,words,success
 2026-12-18T22:06:07.099Z,academic-conferences-are-overloaded-peer-review-is-broken,Fixing Peer Review: Can AI Tools Save Academic Conferences?,gemini,926,success
 2026-12-19T12:11:48.983Z,new-versions-of-cockroachdb-are-going-to-be-closed-source,CockroachDB Goes Closed Source: Hands-On Architecture Review,gemini,1161,success
 2026-12-19T21:24:12.120Z,anthropic-is-becoming-one-of-the-greatest-threats-to-scientific,Anthropic Claude Review: Safety Model or Scientific Bottleneck?,gemini,1239,success
+2026-12-20T12:20:41.977Z,1password-to-stop-using-linux-devices-after-fake-job-interview-l,1Password Drops Linux Endpoints: Security Policy Review,gemini,1138,success
