@@ -163,3 +163,4 @@ timestamp,slug,topic_title,provider,words,success
 2026-12-19T12:11:39.307Z,new-versions-of-cockroachdb-are-going-to-be-closed-source,CockroachDB Goes Closed Source: Complete Hands-On Review,gemini,1033,success
 2026-12-19T21:24:36.360Z,anthropic-is-becoming-one-of-the-greatest-threats-to-scientific,Anthropic Review: Why Safety Guardrails Threaten Science,gemini,1279,success
 2026-12-20T12:20:22.077Z,1password-to-stop-using-linux-devices-after-fake-job-interview-l,1Password Review: Can You Trust It After the Linux Policy Shift?,gemini,1025,success
+2026-12-20T21:40:51.314Z,cloudflare-blocks-users-who-try-to-avoid-being-fingerprinted,Cloudflare vs Privacy: The Real Cost of Anti-Fingerprinting,gemini,1086,success
