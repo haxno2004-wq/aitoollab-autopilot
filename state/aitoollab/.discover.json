@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T21:23:28.305Z",
+  "fetchedAt": "2026-12-20T12:18:47.835Z",
   "candidates": [
     {
       "source": "hn",
@@ -27,12 +27,6 @@
     },
     {
       "source": "hn",
-      "topic": "Self-hosting your own media considered harmful according to YouTube",
-      "score": 5,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Show HN: A tool to safely migrate GitHub Actions workflows to Ubuntu-slim runner",
       "score": 4,
       "meta": {
@@ -51,19 +45,25 @@
     },
     {
       "source": "hn",
-      "topic": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "topic": "1Password to stop using Linux devices after fake job interview led to breach",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "topic": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "topic": "Claudnt: A chatbot that refuses every request",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "City Wikis could make the internet kinda fun again",
       "score": 4,
       "meta": {}
     },
@@ -99,19 +99,25 @@
     },
     {
       "source": "hn",
-      "topic": "Muse Glimmer 1.5",
+      "topic": "Don't pay Claude API rates",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Expanding our safeguards on AI research",
+      "topic": "What code looks like when you're blind",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "topic": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "TypeScript's new Content Mapper API is a big deal",
       "score": 3,
       "meta": {}
     },
@@ -159,25 +165,19 @@
     },
     {
       "source": "hn",
-      "topic": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "topic": "Notes from atop the A.I. summit",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "1Password to stop using Linux devices after fake job interview led to breach",
+      "topic": "FLAME: Modified LAME MP3 encoder",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+      "topic": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
       "score": 2,
       "meta": {}
     },
@@ -201,31 +201,55 @@
     },
     {
       "source": "hn",
-      "topic": "What Happened to 3dfx",
+      "topic": "Show HN: A web browser for going down rabbit holes",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Lisperati 1000 DIY handheld computer",
+      "topic": "The reconstructed Simula 1986 standard is now available",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "topic": "Cloudflare blocks users who try to avoid being fingerprinted",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "topic": "5k chariots: the largest chariot battle ever fought",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "City Wikis could make the internet kinda fun again",
+      "topic": "Evan Czaplicki: Dragging SQL into the '90s [video]",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Google confirms sign-in requirement for extensive search results",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Replicas halved p99 for my vector search; shards didn't",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
       "score": 1,
       "meta": {}
     },
@@ -303,67 +327,19 @@
     },
     {
       "source": "hn",
-      "topic": "Low Tech Webring Directory",
+      "topic": "AMD's Venice SoC: Navigating the Data Canals",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Disassembling a ThinkPad 220 from Japan",
+      "topic": "We Still Need to Memorise",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The law of leaky abstractions",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Linear scan register allocation in Datalog",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "What code looks like when you're blind",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Linux in the Land of LLMs [video]",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The Shoebox Mindset",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Pwning the Wii: Contentbomb",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Notes from atop the A.I. summit",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The Resurrection of StaLIn",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "HTC, the Haskell Typechecker",
+      "topic": "Can Archives Remain Open in the Age of AI?",
       "score": 0,
       "meta": {}
     }
