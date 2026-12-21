@@ -1,10 +1,13 @@
 {
-  "pickedAt": "2026-12-20T21:39:33.340Z",
-  "topic": "Cloudflare blocks users who try to avoid being fingerprinted",
+  "pickedAt": "2026-12-21T15:25:05.408Z",
+  "topic": "cli-developer-tools-kit: Node.js & Rust CLI Architecture, Interactive TUI & Argument Parsing Kit  curated Agent Skills for Claude Code, Curs",
   "angle": "a hands-on review framing: what it is, where it shines, where it fails, and who should use it",
-  "slug": "cloudflare-blocks-users-who-try-to-avoid-being-fingerprinted",
-  "source": "hn",
-  "sourceMeta": {},
-  "finalScore": 4,
-  "remaining": 25
+  "slug": "cli-developer-tools-kit-node-js-rust-cli-architecture-interactiv",
+  "source": "github",
+  "sourceMeta": {
+    "stars": 338,
+    "url": "https://github.com/loon5979/cli-developer-tools-kit"
+  },
+  "finalScore": 8,
+  "remaining": 28
 }
