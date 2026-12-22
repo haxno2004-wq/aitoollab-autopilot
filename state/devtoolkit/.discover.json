@@ -1,22 +1,10 @@
 {
-  "fetchedAt": "2026-12-22T14:03:00.530Z",
+  "fetchedAt": "2026-12-22T23:11:34.894Z",
   "candidates": [
     {
       "source": "hn",
-      "topic": "Upload your agent logs to accelerate open-source LLM research",
-      "score": 6,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "topic": "AI is worse for the climate than previously known",
       "score": 5,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "score": 4,
       "meta": {}
     },
     {
@@ -27,139 +15,163 @@
     },
     {
       "source": "hn",
-      "topic": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "topic": "Mistral Discovery: Frontier AI in the hands of scientists",
       "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "A simple shot shows promise to reverse osteoarthritis within weeks",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "\"I can't give you that tokenizer\"",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Opus 5.6 and Sonnet 5.6",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Kimi K3.2 Flash",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "I'm canceling my Anthropic Max subscription",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Google Antigravity on Android and iOS",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Apple Container",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Bosch launches official heat pump APIs for local and remote access",
-      "score": 2,
+      "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Vending-Bench 3",
-      "score": 1,
+      "topic": "Ask HN: Best book you read in 2026?",
+      "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Astra Refuses to Write Code",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "A map of almost 40k places in the US that have been renamed",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Simulated Violin",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "I'm in Love with the Logo",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "A Little Gift: Inboxctl",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "A Language Model Built by Hand",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The Sword Polisher Who Chooses Not to Finish",
-      "score": 0,
+      "topic": "Starship Caught",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Linux on Apple Silicon M1-M6",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Endometriosis: A cancer-like phenomenon",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Tell HN: Upvote interesting stories on /newest",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Anthropic is speedrunning the \"trust\" problem",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "New York governor vetoes threat to the open web",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "OpenRouter Introduces \"Verified ZDR\"",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "I do not consent to be governed by AI corporations",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "You probably want to train your own decision model",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Google got Gemini back to the frontier",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Anthropic's Crypto-Notes",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Bike Around NYC",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "My challenge to everyone making TLA+ model checkers",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Making AI represent knowledge more accurately using less space",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "BookedOS: Community Driven Android E-Ink Experience",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "An update on OpenAI's approach to safety cases",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Forgejo source repository compromised by disgruntled contributor",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Can an indoor antenna hear shooting stars?",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "BOOX Picco",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Melbourne, One Tram Stop at a Time",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Post-Millennium Problems",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Mental frameworks I've given up",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Reinstated My Guestbook After 20 Years",
       "score": 0,
       "meta": {}
     }
