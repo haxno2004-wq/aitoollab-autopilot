@@ -1,180 +1,153 @@
 {
-  "fetchedAt": "2026-12-21T15:25:05.374Z",
+  "fetchedAt": "2026-12-22T00:40:20.184Z",
   "candidates": [
     {
-      "source": "github",
-      "topic": "cli-developer-tools-kit: Node.js & Rust CLI Architecture, Interactive TUI & Argument Parsing Kit  curated Agent Skills for Claude Code, Curs",
+      "source": "hn",
+      "topic": "Don't cancel your subscriptions, open-source your traces",
       "score": 6,
-      "meta": {
-        "stars": 338,
-        "url": "https://github.com/loon5979/cli-developer-tools-kit"
-      }
-    },
-    {
-      "source": "hn",
-      "topic": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
-      "score": 5,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Unexpected goal drift during use of an internal model",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Where does one find a surviving compact X terminal?",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Ask HN: What are your predictions for 2027?",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Mistral 5 Architecture Notes",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Working on Servo and improving the web platform for everyone",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Formal Methods Theater",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "It took me 13 years to build a successor to Excel VBA",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-      "score": 2,
+      "topic": "Upload your agent logs to accelerate open-source LLM research",
+      "score": 6,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: I built an HTML tool that decodes HN comment history",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Opus 5.6 and Sonnet 5.6",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "OpenAI Voyager",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Google Antigravity on Android and iOS",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Opus 5.6 can't write a tokenizer",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "A protein-folding expert would like a word with mathematicians",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Darktable 5.8",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Free the Firmware",
+      "topic": "Starship Flight 16",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "OpenAI Voyager announced",
+      "topic": "Portugal's largest bank shuts website and app after cyberattack",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Meta Spies on Muse Conversations",
+      "topic": "The unreasonable effectiveness of affine transformations",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Mixture-of-Loops Transformer",
+      "topic": "A cheating scandal at the world stone skimming championship",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The rise and fall of hallucinated citations",
+      "topic": "How the carrier snail carefully dresses itself",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
-      "score": 1,
+      "topic": "Vending-Bench 3",
+      "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Rocq4All: A certified kernel for Lean and Rocq",
-      "score": 1,
+      "topic": "macOS Golden Gate 27.3.1 Released",
+      "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Good Rag: Typography details and meticulous typesetting",
-      "score": 1,
+      "topic": "An Update from the GameMaker Team",
+      "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "A Protein-Folding Expert Would Like a Word with Mathematicians",
-      "score": 1,
+      "topic": "Apple Container",
+      "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Everyone knows your location: tracking myself down through in-app ads",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "I am not afraid for the future of mathematics",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Professional Darts: Brutal schedule, merciless crowds, always on the road",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Anthropic Wants to End Humanity's Good Fortunes",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The digital library of inscriptions and calligraphies",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Darktable 5.8.0 Released",
+      "topic": "We are entering the software singularity",
       "score": 0,
       "meta": {}
     }
