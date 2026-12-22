@@ -1,12 +1,6 @@
 {
-  "fetchedAt": "2026-12-22T00:40:20.184Z",
+  "fetchedAt": "2026-12-22T14:03:00.530Z",
   "candidates": [
-    {
-      "source": "hn",
-      "topic": "Don't cancel your subscriptions, open-source your traces",
-      "score": 6,
-      "meta": {}
-    },
     {
       "source": "hn",
       "topic": "Upload your agent logs to accelerate open-source LLM research",
@@ -15,20 +9,50 @@
     },
     {
       "source": "hn",
-      "topic": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "topic": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "score": 5,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "DeepSeek prices may be causing Anthropic to influence government regulations",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+      "topic": "Ask HN: Where did you move to from Claude Code",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Show HN: I built an HTML tool that decodes HN comment history",
+      "topic": "Ask HN: Any way we could have an additional, non-AI frontpage?",
       "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "\"I can't give you that tokenizer\"",
+      "score": 3,
       "meta": {}
     },
     {
@@ -39,7 +63,13 @@
     },
     {
       "source": "hn",
-      "topic": "OpenAI Voyager",
+      "topic": "Kimi K3.2 Flash",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "I'm canceling my Anthropic Max subscription",
       "score": 3,
       "meta": {}
     },
@@ -51,103 +81,85 @@
     },
     {
       "source": "hn",
-      "topic": "Opus 5.6 can't write a tokenizer",
+      "topic": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
       "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "A protein-folding expert would like a word with mathematicians",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Darktable 5.8",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Starship Flight 16",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Portugal's largest bank shuts website and app after cyberattack",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The unreasonable effectiveness of affine transformations",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "A cheating scandal at the world stone skimming championship",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "How the carrier snail carefully dresses itself",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Vending-Bench 3",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "macOS Golden Gate 27.3.1 Released",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "An Update from the GameMaker Team",
-      "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Apple Container",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Bosch launches official heat pump APIs for local and remote access",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Vending-Bench 3",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Astra Refuses to Write Code",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "A map of almost 40k places in the US that have been renamed",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Simulated Violin",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "We are entering the software singularity",
+      "topic": "I'm in Love with the Logo",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "A Little Gift: Inboxctl",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "A Language Model Built by Hand",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The Sword Polisher Who Chooses Not to Finish",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Linux on Apple Silicon M1-M6",
       "score": 0,
       "meta": {}
     }

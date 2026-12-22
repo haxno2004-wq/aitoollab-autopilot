@@ -1,10 +1,10 @@
 {
-  "pickedAt": "2026-12-22T00:40:20.226Z",
-  "topic": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-  "angle": "a hands-on review framing: what it is, where it shines, where it fails, and who should use it",
-  "slug": "cursor-antigravity-and-positron-vulnerable-to-zero-click-rce-on",
+  "pickedAt": "2026-12-22T14:03:00.560Z",
+  "topic": "Upload your agent logs to accelerate open-source LLM research",
+  "angle": "a pragmatic setup-and-use guide focused on what it's genuinely good at, plus who should skip it",
+  "slug": "upload-your-agent-logs-to-accelerate-open-source-llm-research",
   "source": "hn",
   "sourceMeta": {},
   "finalScore": 6,
-  "remaining": 24
+  "remaining": 26
 }
