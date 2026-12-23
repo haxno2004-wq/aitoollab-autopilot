@@ -1,8 +1,8 @@
 {
-  "pickedAt": "2026-12-23T13:50:29.901Z",
-  "topic": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-  "angle": "a hands-on review framing: what it is, where it shines, where it fails, and who should use it",
-  "slug": "cloudflares-responsible-ai-page-stops-saying-they-dont-train-llm",
+  "pickedAt": "2026-12-23T23:01:38.650Z",
+  "topic": "Firecracker vs. GVisor for AI Agent Sandboxes",
+  "angle": "a practical head-to-head comparison with a clear decision framework",
+  "slug": "firecracker-vs-gvisor-for-ai-agent-sandboxes",
   "source": "hn",
   "sourceMeta": {},
   "finalScore": 4,
