@@ -99,7 +99,8 @@
     "the-interactive-guide-to-unicycling",
     "anthropic-is-becoming-one-of-the-greatest-threats-to-scientific",
     "1password-to-stop-using-linux-devices-after-fake-job-interview-l",
-    "cloudflare-blocks-users-who-try-to-avoid-being-fingerprinted"
+    "cloudflare-blocks-users-who-try-to-avoid-being-fingerprinted",
+    "show-hn-dardo-a-super-fast-open-source-rust-reimplementation-of"
   ],
   "usedTopics": [
     "A Brief History of the Bloomberg Terminal",
@@ -274,7 +275,8 @@
     "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
     "Upload your agent logs to accelerate open-source LLM research",
     "AI is worse for the climate than previously known",
-    "How the Clipboard Works"
+    "How the Clipboard Works",
+    "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive"
   ],
-  "lastRun": "2026-12-23T13:52:28.580Z"
+  "lastRun": "2026-12-23T23:02:42.836Z"
 }

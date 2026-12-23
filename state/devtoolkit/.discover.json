@@ -1,177 +1,177 @@
 {
-  "fetchedAt": "2026-12-23T13:50:30.628Z",
+  "fetchedAt": "2026-12-23T23:01:32.621Z",
   "candidates": [
     {
       "source": "hn",
-      "topic": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "topic": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+      "score": 6,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Tell HN: Upvote interesting stories on /newest",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Starship Caught",
+      "topic": "Shellvetica",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Tell HN: Claude Is Stopping My Everything",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The Blood programming language",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Verified ZDR",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "How the Clipboard Works",
+      "topic": "Undocumented Hacker News Features",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Moonshot Kimi 3.2 Flash",
-      "score": 2,
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Baldur's Gate II",
-      "score": 1,
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Microsoft's 1.4B Buildings",
-      "score": 1,
+      "topic": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Using GitHub from IPv6-only hosts",
-      "score": 1,
+      "topic": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Targeted model compression leads to compute multipliers",
-      "score": 1,
+      "topic": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "WebAssembly components define a canonical ABI for cross-language values",
-      "score": 1,
+      "topic": "Ironies of Automation [pdf]",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Ask HN: What is your experience with DeepSeek harness?",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: A benchmark for Libc string/memory functions",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Recovering your data from an undocumented file format using only vizbin",
-      "score": 1,
+      "topic": "Beating optimized CUDA with ordinary Rust",
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "The UK Web Archive: continuing our work behind the scenes",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "score": 1,
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Companies Race to Make Their Cochlear Implants Invisible",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Why Tonga Is Betting on Underwater Volcano Power",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "We are entering the software singularity",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The PhD System in Mathematics",
+      "topic": "C Appreciation: Curl",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "What happened to SkyMall's IP addresses?",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Ask HN: Books where one page holds what took you years to learn?",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Is technological stagnation behind construction's poor productivity?",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Exercise does not cause Atrial Fibrillation in men",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Inference engineering for decision models",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Undocumented Hacker News Features",
+      "topic": "Paged Out Issue #10 [pdf]",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Show HN: Cubicles",
+      "topic": "Anthropic's \"shadow company\" of AI agents",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Building a Flying Whale",
+      "topic": "The Technobenedictine Way",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Perplexity for Engineering",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The Tragedy of WebRTC",
       "score": 0,
       "meta": {}
     }
