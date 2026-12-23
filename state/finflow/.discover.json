@@ -1,12 +1,6 @@
 {
-  "fetchedAt": "2026-12-22T23:11:33.624Z",
+  "fetchedAt": "2026-12-23T13:50:29.866Z",
   "candidates": [
-    {
-      "source": "hn",
-      "topic": "Ask HN: Where did you move to from Claude Code",
-      "score": 4,
-      "meta": {}
-    },
     {
       "source": "hn",
       "topic": "Mistral Discovery: Frontier AI in the hands of scientists",
@@ -15,13 +9,19 @@
     },
     {
       "source": "hn",
-      "topic": "Bosch launches official heat pump APIs for local and remote access",
+      "topic": "Tell HN: Upvote interesting stories on /newest",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Ask HN: Best book you read in 2026?",
+      "topic": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
       "score": 4,
       "meta": {}
     },
@@ -33,145 +33,145 @@
     },
     {
       "source": "hn",
-      "topic": "Linux on Apple Silicon M1-M6",
+      "topic": "Tell HN: Claude Is Stopping My Everything",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Endometriosis: A cancer-like phenomenon",
+      "topic": "The Blood programming language",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Tell HN: Upvote interesting stories on /newest",
+      "topic": "Verified ZDR",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Anthropic is speedrunning the \"trust\" problem",
+      "topic": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "New York governor vetoes threat to the open web",
+      "topic": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "OpenRouter Introduces \"Verified ZDR\"",
+      "topic": "Moonshot Kimi 3.2 Flash",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "I do not consent to be governed by AI corporations",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "AI is worse for the climate than previously known",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "You probably want to train your own decision model",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Google got Gemini back to the frontier",
+      "topic": "Baldur's Gate II",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Anthropic's Crypto-Notes",
+      "topic": "Microsoft's 1.4B Buildings",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Bike Around NYC",
+      "topic": "Using GitHub from IPv6-only hosts",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "My challenge to everyone making TLA+ model checkers",
+      "topic": "Targeted model compression leads to compute multipliers",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Making AI represent knowledge more accurately using less space",
+      "topic": "WebAssembly components define a canonical ABI for cross-language values",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "BookedOS: Community Driven Android E-Ink Experience",
+      "topic": "Ask HN: What is your experience with DeepSeek harness?",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "topic": "Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "An update on OpenAI's approach to safety cases",
+      "topic": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Forgejo source repository compromised by disgruntled contributor",
+      "topic": "Show HN: A benchmark for Libc string/memory functions",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Can an indoor antenna hear shooting stars?",
+      "topic": "Show HN: Recovering your data from an undocumented file format using only vizbin",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The UK Web Archive: continuing our work behind the scenes",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Companies Race to Make Their Cochlear Implants Invisible",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The PhD System in Mathematics",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "BOOX Picco",
+      "topic": "How the Clipboard Works",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Melbourne, One Tram Stop at a Time",
+      "topic": "Undocumented Hacker News Features",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Post-Millennium Problems",
+      "topic": "Show HN: Cubicles",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Mental frameworks I've given up",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Reinstated My Guestbook After 20 Years",
+      "topic": "Building a Flying Whale",
       "score": 0,
       "meta": {}
     }
