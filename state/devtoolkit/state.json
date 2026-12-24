@@ -100,7 +100,8 @@
     "anthropic-is-becoming-one-of-the-greatest-threats-to-scientific",
     "1password-to-stop-using-linux-devices-after-fake-job-interview-l",
     "cloudflare-blocks-users-who-try-to-avoid-being-fingerprinted",
-    "show-hn-dardo-a-super-fast-open-source-rust-reimplementation-of"
+    "show-hn-dardo-a-super-fast-open-source-rust-reimplementation-of",
+    "llm-cli-simonw-for-developers-who-script-against-llm-apis-llm-cl"
   ],
   "usedTopics": [
     "A Brief History of the Bloomberg Terminal",
@@ -277,7 +278,8 @@
     "AI is worse for the climate than previously known",
     "How the Clipboard Works",
     "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
-    "qwen-code-cli: For developers working from the terminal, Qwen Code CLI is the Windows command line tool that sends code questions to Qwen mo"
+    "qwen-code-cli: For developers working from the terminal, Qwen Code CLI is the Windows command line tool that sends code questions to Qwen mo",
+    "llm-cli-simonw: For developers who script against LLM APIs, Llm Cli Simonw is the command line tool that sends prompts, streams replies, and"
   ],
-  "lastRun": "2026-12-24T13:56:37.394Z"
+  "lastRun": "2026-12-24T22:59:38.208Z"
 }
