@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-24T13:54:46.718Z",
+  "fetchedAt": "2026-12-24T22:58:56.026Z",
   "candidates": [
     {
       "source": "hn",
-      "topic": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "score": 7,
+      "topic": "Open-source AI backers are organizing for a Washington fight",
+      "score": 6,
       "meta": {}
     },
     {
@@ -12,7 +12,7 @@
       "topic": "qwen-code-cli: For developers working from the terminal, Qwen Code CLI is the Windows command line tool that sends code questions to Qwen mo",
       "score": 6,
       "meta": {
-        "stars": 157,
+        "stars": 201,
         "url": "https://github.com/lukman-grigoriev-21/qwen-code-cli"
       }
     },
@@ -21,31 +21,31 @@
       "topic": "llm-cli-simonw: For developers who script against LLM APIs, Llm Cli Simonw is the command line tool that sends prompts, streams replies, and",
       "score": 6,
       "meta": {
-        "stars": 151,
+        "stars": 200,
         "url": "https://github.com/Mehmet-team16/llm-cli-simonw"
       }
     },
     {
       "source": "hn",
-      "topic": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "score": 4,
       "meta": {}
     },
@@ -57,37 +57,25 @@
     },
     {
       "source": "hn",
-      "topic": "We are entering the software singularity",
+      "topic": "Tell HN: Merry Christmas",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "topic": "Getting Started with Open Models",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Beating optimized CUDA with ordinary Rust",
+      "topic": "New technology can diagnose four deadly diseases in an hour with little blood",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Derek Lowe: A Clinical Trial Nightmare",
+      "topic": "A full 0-click AirDrop chain from a TLS bug",
       "score": 3,
       "meta": {}
     },
@@ -96,7 +84,7 @@
       "topic": "agno-agents: Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and memory m",
       "score": 3,
       "meta": {
-        "stars": 150,
+        "stars": 199,
         "url": "https://github.com/masonzhou848/agno-agents"
       }
     },
@@ -105,103 +93,109 @@
       "topic": "goose-ai: Goose AI provides a local agent for Windows developers, pairing extensible MCP tooling with autonomous task execution and a reusab",
       "score": 3,
       "meta": {
-        "stars": 147,
+        "stars": 196,
         "url": "https://github.com/L3iborisov07/goose-ai"
       }
     },
     {
       "source": "hn",
-      "topic": "Meta Glasses Banned in the Netherlands",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Paged Out Issue #10 [pdf]",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Warn HN: Vultr server down for 3 days, support unreachable",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Samsung moves SmartThings API access behind paywall",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "New Inkling Interaction Model",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "ChromaType: Syntax Highlighting Baked into the Font",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "New technology can diagnose four deadly diseases in an hour with little blood",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The hard problem of consciousness doesn't correlate with anything",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Backdoor in upstream anacron since Dec 2025",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Sale of Meta glasses banned in the Netherlands",
+      "topic": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "A (Long) Peek into Reinforcement Learning",
+      "topic": "The IBM mainframe: How it runs and why it survives",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+      "topic": "I built a live commentator for my kids' table hockey game",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Ugly (But Fast) Dot Product",
+      "topic": "The App Store and the end of software scarcity",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "How Paul Dirac Discovered His Famous Equation",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "NitroUI builds native iOS and Android apps with React and TypeScript",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "A surgery could help prosthetics feel like a natural extension of the body",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Ask HN: Anyone here run A/B tests in physical stores?",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "An Ode to Header Files",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "OpenAI has banned composing music in Codex",
+      "topic": "Roc is sans-io",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Loyal Puli 1.5",
+      "topic": "Cutting files is a broken abstraction",
       "score": 0,
       "meta": {}
     }
