@@ -1,6 +1,12 @@
 {
-  "fetchedAt": "2026-12-23T23:01:35.583Z",
+  "fetchedAt": "2026-12-24T13:54:45.440Z",
   "candidates": [
+    {
+      "source": "hn",
+      "topic": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "score": 7,
+      "meta": {}
+    },
     {
       "source": "hn",
       "topic": "Show HN: archgw: open-source, intelligent proxy for AI agents, built on Envoy",
@@ -39,7 +45,25 @@
     },
     {
       "source": "hn",
-      "topic": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "topic": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "score": 4,
       "meta": {}
     },
@@ -75,55 +99,31 @@
     },
     {
       "source": "hn",
-      "topic": "Undocumented Hacker News Features",
+      "topic": "We are entering the software singularity",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Moonshot Kimi 3.2 Flash",
+      "topic": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Baldur's Gate II",
+      "topic": "Beating optimized CUDA with ordinary Rust",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "topic": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Anthropic's \"shadow company\" of AI agents",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Ironies of Automation [pdf]",
+      "topic": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
       "score": 3,
       "meta": {}
     },
@@ -171,31 +171,31 @@
     },
     {
       "source": "hn",
-      "topic": "Beating optimized CUDA with ordinary Rust",
+      "topic": "Meta Glasses Banned in the Netherlands",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The UK Web Archive: continuing our work behind the scenes",
+      "topic": "Paged Out Issue #10 [pdf]",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Companies Race to Make Their Cochlear Implants Invisible",
+      "topic": "Warn HN: Vultr server down for 3 days, support unreachable",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
+      "topic": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Why Tonga Is Betting on Underwater Volcano Power",
+      "topic": "Samsung moves SmartThings API access behind paywall",
       "score": 2,
       "meta": {}
     },
@@ -219,49 +219,49 @@
     },
     {
       "source": "hn",
-      "topic": "We are entering the software singularity",
+      "topic": "New Inkling Interaction Model",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "C Appreciation: Curl",
+      "topic": "ChromaType: Syntax Highlighting Baked into the Font",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "What happened to SkyMall's IP addresses?",
+      "topic": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Ask HN: Books where one page holds what took you years to learn?",
+      "topic": "New technology can diagnose four deadly diseases in an hour with little blood",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Is technological stagnation behind construction's poor productivity?",
+      "topic": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "topic": "Sale of Meta glasses banned in the Netherlands",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Exercise does not cause Atrial Fibrillation in men",
+      "topic": "A (Long) Peek into Reinforcement Learning",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "topic": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
       "score": 1,
       "meta": {}
     },
@@ -339,31 +339,25 @@
     },
     {
       "source": "hn",
-      "topic": "Inference engineering for decision models",
+      "topic": "Ugly (But Fast) Dot Product",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Paged Out Issue #10 [pdf]",
+      "topic": "Derek Lowe: A Clinical Trial Nightmare",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The Technobenedictine Way",
+      "topic": "OpenAI has banned composing music in Codex",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Perplexity for Engineering",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The Tragedy of WebRTC",
+      "topic": "Loyal Puli 1.5",
       "score": 0,
       "meta": {}
     },

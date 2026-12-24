@@ -1,10 +1,10 @@
 {
-  "pickedAt": "2026-12-23T23:01:35.624Z",
-  "topic": "Anthropic's \"shadow company\" of AI agents",
-  "angle": "a hands-on review framing: what it is, where it shines, where it fails, and who should use it",
-  "slug": "anthropics-shadow-company-of-ai-agents",
+  "pickedAt": "2026-12-24T13:54:45.544Z",
+  "topic": "Neon vs. Opus: we measured what benchmarks can't tell you",
+  "angle": "a practical head-to-head comparison with a clear decision framework",
+  "slug": "neon-vs-opus-we-measured-what-benchmarks-cant-tell-you",
   "source": "hn",
   "sourceMeta": {},
-  "finalScore": 5,
-  "remaining": 44
+  "finalScore": 7,
+  "remaining": 43
 }
