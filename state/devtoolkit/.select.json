@@ -1,13 +1,13 @@
 {
-  "pickedAt": "2026-12-24T13:54:46.760Z",
-  "topic": "qwen-code-cli: For developers working from the terminal, Qwen Code CLI is the Windows command line tool that sends code questions to Qwen mo",
+  "pickedAt": "2026-12-24T22:58:56.063Z",
+  "topic": "llm-cli-simonw: For developers who script against LLM APIs, Llm Cli Simonw is the command line tool that sends prompts, streams replies, and",
   "angle": "a hands-on review framing: what it is, where it shines, where it fails, and who should use it",
-  "slug": "qwen-code-cli-for-developers-working-from-the-terminal-qwen-code",
+  "slug": "llm-cli-simonw-for-developers-who-script-against-llm-apis-llm-cl",
   "source": "github",
   "sourceMeta": {
-    "stars": 157,
-    "url": "https://github.com/lukman-grigoriev-21/qwen-code-cli"
+    "stars": 200,
+    "url": "https://github.com/Mehmet-team16/llm-cli-simonw"
   },
-  "finalScore": 10,
-  "remaining": 31
+  "finalScore": 8,
+  "remaining": 29
 }
