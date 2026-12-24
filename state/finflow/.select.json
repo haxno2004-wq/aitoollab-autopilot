@@ -1,10 +1,10 @@
 {
-  "pickedAt": "2026-12-23T23:01:38.650Z",
-  "topic": "Firecracker vs. GVisor for AI Agent Sandboxes",
+  "pickedAt": "2026-12-24T13:54:50.203Z",
+  "topic": "Neon vs. Opus: we measured what benchmarks can't tell you",
   "angle": "a practical head-to-head comparison with a clear decision framework",
-  "slug": "firecracker-vs-gvisor-for-ai-agent-sandboxes",
+  "slug": "neon-vs-opus-we-measured-what-benchmarks-cant-tell-you",
   "source": "hn",
   "sourceMeta": {},
-  "finalScore": 4,
-  "remaining": 28
+  "finalScore": 7,
+  "remaining": 27
 }
