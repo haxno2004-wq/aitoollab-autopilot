@@ -1,177 +1,159 @@
 {
-  "fetchedAt": "2026-12-25T13:48:52.503Z",
+  "fetchedAt": "2026-12-25T22:58:53.321Z",
   "candidates": [
     {
       "source": "hn",
-      "topic": "Open-source AI backers are organizing for a Washington fight",
-      "score": 6,
+      "topic": "Freenet 1.0",
+      "score": 5,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Tell HN: Merry Christmas",
+      "topic": "The Grug Brained Developer",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Shellvetica",
+      "topic": "Found a backdoor on my NixOS laptop",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Getting Started with Open Models",
+      "topic": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Backdoor in upstream anacron since Dec 2025",
+      "topic": "/visualize (open-source skill to visualize anything)",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "A full 0-click AirDrop chain from a TLS bug",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The hard problem of consciousness doesn't correlate with anything",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The IBM mainframe: How it runs and why it survives",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "What's New in Ruby 4.1",
+      "topic": "Inference Cooperative",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "topic": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "I built a live commentator for my kids' table hockey game",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Opus disagreed with my decisions changed my project and lied about it",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Open-source Pixel Art games harness",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Roc is sans-io",
+      "topic": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Zerotier Data Security Incident",
+      "topic": "Challenging projects every programmer should try",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Anacron was backdoored, what now",
+      "topic": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "topic": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "KFC Japan breach exposes up to 17.45M app accounts",
+      "topic": "Show HN: Rejigged - New Designs from Technic sets you already own",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+      "topic": "Ask HN: What fiction books have you been reading in 2026?",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Evenlab, a new color space",
+      "topic": "World's largest telescope dome perform its first half-turn",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Recreation of the EIM-1 wedding alignment incident",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "C-Portify: USB-B to USB-C conversion kit",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Ruby 4.1.0 Released",
+      "topic": "Hy4.1 Flash",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Trying Nuance Audio's Glasses",
+      "topic": "Post-Millennium Problem 1",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "How Perplexity made sessions faster",
+      "topic": "I Built a Ruby Compiler",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "CollectWise (YC F24) Is Hiring",
+      "topic": "A proposal for a new KDE design system",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The Teletext Museum",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "What makes a quantum programming language?",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Why does England have green belts?",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "End of an Era",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "IEEE Commemorates 150 Years of the Telephone",
       "score": 0,
       "meta": {}
     }

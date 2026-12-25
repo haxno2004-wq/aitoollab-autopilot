@@ -173,3 +173,4 @@ timestamp,slug,topic_title,provider,words,success
 2026-12-24T13:56:40.860Z,ask-hn-best-book-you-read-in-2026,The Best Book on Hacker News in 2026: A Hands-On Review,gemini,1034,success
 2026-12-24T22:59:40.990Z,open-source-ai-backers-are-organizing-for-a-washington-fight,Open-Source AI at Risk: Practical Setup and When to Use It,gemini,1019,success
 2026-12-25T13:53:00.946Z,an-arm-hackintosh-with-a-metal-driver-for-amd-rdna3-gpus,Arm Hackintosh with RDNA3 Metal Driver: A Hands-On Review,gemini,1170,success
+2026-12-25T23:02:17.923Z,freenet-1-0,Freenet 1.0 Review: Hands-On Test of the Decentralized Web,gemini,975,success
