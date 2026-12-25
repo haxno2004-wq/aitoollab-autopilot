@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T22:58:56.026Z",
+  "fetchedAt": "2026-12-25T13:48:57.298Z",
   "candidates": [
     {
       "source": "hn",
@@ -8,11 +8,17 @@
       "meta": {}
     },
     {
+      "source": "hn",
+      "topic": "A full 0-click AirDrop chain from a TLS bug",
+      "score": 6,
+      "meta": {}
+    },
+    {
       "source": "github",
       "topic": "qwen-code-cli: For developers working from the terminal, Qwen Code CLI is the Windows command line tool that sends code questions to Qwen mo",
       "score": 6,
       "meta": {
-        "stars": 201,
+        "stars": 264,
         "url": "https://github.com/lukman-grigoriev-21/qwen-code-cli"
       }
     },
@@ -21,13 +27,13 @@
       "topic": "llm-cli-simonw: For developers who script against LLM APIs, Llm Cli Simonw is the command line tool that sends prompts, streams replies, and",
       "score": 6,
       "meta": {
-        "stars": 200,
+        "stars": 262,
         "url": "https://github.com/Mehmet-team16/llm-cli-simonw"
       }
     },
     {
       "source": "hn",
-      "topic": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "topic": "Opus had silently removed full protein sequences from our mutation SFT data",
       "score": 4,
       "meta": {}
     },
@@ -39,25 +45,19 @@
     },
     {
       "source": "hn",
-      "topic": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Shellvetica",
+      "topic": "Tell HN: Merry Christmas",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Tell HN: Merry Christmas",
+      "topic": "Shellvetica",
       "score": 3,
       "meta": {}
     },
@@ -69,13 +69,31 @@
     },
     {
       "source": "hn",
-      "topic": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "topic": "Backdoor in upstream anacron since Dec 2025",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "A full 0-click AirDrop chain from a TLS bug",
+      "topic": "The hard problem of consciousness doesn't correlate with anything",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The IBM mainframe: How it runs and why it survives",
       "score": 3,
       "meta": {}
     },
@@ -84,7 +102,7 @@
       "topic": "agno-agents: Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and memory m",
       "score": 3,
       "meta": {
-        "stars": 199,
+        "stars": 269,
         "url": "https://github.com/masonzhou848/agno-agents"
       }
     },
@@ -93,109 +111,103 @@
       "topic": "goose-ai: Goose AI provides a local agent for Windows developers, pairing extensible MCP tooling with autonomous task execution and a reusab",
       "score": 3,
       "meta": {
-        "stars": 196,
+        "stars": 260,
         "url": "https://github.com/L3iborisov07/goose-ai"
       }
     },
     {
       "source": "hn",
-      "topic": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "topic": "What's New in Ruby 4.1",
       "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The hard problem of consciousness doesn't correlate with anything",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Backdoor in upstream anacron since Dec 2025",
-      "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The IBM mainframe: How it runs and why it survives",
-      "score": 1,
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "I built a live commentator for my kids' table hockey game",
-      "score": 1,
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The App Store and the end of software scarcity",
-      "score": 1,
+      "topic": "Opus disagreed with my decisions changed my project and lied about it",
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "How Paul Dirac Discovered His Famous Equation",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "NitroUI builds native iOS and Android apps with React and TypeScript",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "A surgery could help prosthetics feel like a natural extension of the body",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Ask HN: Anyone here run A/B tests in physical stores?",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "An Ode to Header Files",
-      "score": 0,
+      "topic": "Show HN: Open-source Pixel Art games harness",
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Roc is sans-io",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Zerotier Data Security Incident",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Anacron was backdoored, what now",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "KFC Japan breach exposes up to 17.45M app accounts",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Evenlab, a new color space",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Cutting files is a broken abstraction",
+      "topic": "Ruby 4.1.0 Released",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Trying Nuance Audio's Glasses",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "How Perplexity made sessions faster",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "CollectWise (YC F24) Is Hiring",
       "score": 0,
       "meta": {}
     }

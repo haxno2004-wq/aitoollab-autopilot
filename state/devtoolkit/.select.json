@@ -1,13 +1,10 @@
 {
-  "pickedAt": "2026-12-24T22:58:56.063Z",
-  "topic": "llm-cli-simonw: For developers who script against LLM APIs, Llm Cli Simonw is the command line tool that sends prompts, streams replies, and",
+  "pickedAt": "2026-12-25T13:48:57.329Z",
+  "topic": "A full 0-click AirDrop chain from a TLS bug",
   "angle": "a hands-on review framing: what it is, where it shines, where it fails, and who should use it",
-  "slug": "llm-cli-simonw-for-developers-who-script-against-llm-apis-llm-cl",
-  "source": "github",
-  "sourceMeta": {
-    "stars": 200,
-    "url": "https://github.com/Mehmet-team16/llm-cli-simonw"
-  },
+  "slug": "a-full-0-click-airdrop-chain-from-a-tls-bug",
+  "source": "hn",
+  "sourceMeta": {},
   "finalScore": 8,
   "remaining": 29
 }
