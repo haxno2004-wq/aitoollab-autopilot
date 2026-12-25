@@ -1,10 +1,10 @@
 {
-  "pickedAt": "2026-12-25T13:48:57.329Z",
-  "topic": "A full 0-click AirDrop chain from a TLS bug",
+  "pickedAt": "2026-12-25T22:58:51.879Z",
+  "topic": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
   "angle": "a hands-on review framing: what it is, where it shines, where it fails, and who should use it",
-  "slug": "a-full-0-click-airdrop-chain-from-a-tls-bug",
+  "slug": "daedlock-hyperbox-hyper-fast-email-client-linux-macos-and-window",
   "source": "hn",
   "sourceMeta": {},
-  "finalScore": 8,
-  "remaining": 29
+  "finalScore": 6,
+  "remaining": 27
 }
