@@ -115,7 +115,8 @@
     "1password-to-stop-using-linux-devices-after-fake-job-interview-l",
     "cloudflare-blocks-users-who-try-to-avoid-being-fingerprinted",
     "ask-hn-best-book-you-read-in-2026",
-    "open-source-ai-backers-are-organizing-for-a-washington-fight"
+    "open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "ask-hn-does-anthropic-use-opted-out-claude-traces-to-build-rl-en"
   ],
   "usedTopics": [
     "logo-design-skill: A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, test",
@@ -303,7 +304,8 @@
     "Neon vs. Opus: we measured what benchmarks can't tell you",
     "Open-source AI backers are organizing for a Washington fight",
     "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-    "Freenet 1.0"
+    "Freenet 1.0",
+    "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
   ],
-  "lastRun": "2026-12-25T23:03:33.419Z"
+  "lastRun": "2026-12-26T13:07:23.810Z"
 }

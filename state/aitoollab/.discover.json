@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T22:58:48.105Z",
+  "fetchedAt": "2026-12-26T13:05:29.112Z",
   "candidates": [
     {
       "source": "hn",
@@ -9,6 +9,12 @@
         "points": 20,
         "url": "https://github.com/katanemo/archgw"
       }
+    },
+    {
+      "source": "hn",
+      "topic": "Open-source AI backers are organizing for a Washington fight",
+      "score": 6,
+      "meta": {}
     },
     {
       "source": "hn",
@@ -45,6 +51,18 @@
     },
     {
       "source": "hn",
+      "topic": "Ask HN: What fiction books have you been reading in 2026?",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
       "topic": "How to get more coding productivity with LLMs",
       "score": 4,
       "meta": {}
@@ -69,25 +87,31 @@
     },
     {
       "source": "hn",
+      "topic": "Shellvetica",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
       "topic": "The Grug Brained Developer",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Found a backdoor on my NixOS laptop",
+      "topic": "End of an Era",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "topic": "Inference Cooperative",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "/visualize (open-source skill to visualize anything)",
+      "topic": "Challenging projects every programmer should try",
       "score": 3,
       "meta": {}
     },
@@ -135,13 +159,37 @@
     },
     {
       "source": "hn",
-      "topic": "Inference Cooperative",
+      "topic": "A proposal for a new KDE design system",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "topic": "C-Portify: USB-B to USB-C conversion kit",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "World's largest telescope dome perform its first half-turn",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Thin NbP wires outperform copper in computer chips",
       "score": 2,
       "meta": {}
     },
@@ -165,55 +213,37 @@
     },
     {
       "source": "hn",
-      "topic": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "topic": "I Built a Ruby Compiler",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Challenging projects every programmer should try",
+      "topic": "Post-Millennium Problem 1",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "topic": "150 Years of the Telephone",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "topic": "Abandonment of safe medical advice by LLMs under patient resistance",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "topic": "A V.92 software modem that connects to real modems, plus the BBS",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Ask HN: What fiction books have you been reading in 2026?",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "World's largest telescope dome perform its first half-turn",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Recreation of the EIM-1 wedding alignment incident",
+      "topic": "London's facial recognition cameras blur the lines between security and privacy",
       "score": 1,
       "meta": {}
     },
@@ -291,31 +321,7 @@
     },
     {
       "source": "hn",
-      "topic": "C-Portify: USB-B to USB-C conversion kit",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Hy4.1 Flash",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Post-Millennium Problem 1",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "I Built a Ruby Compiler",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "A proposal for a new KDE design system",
+      "topic": "Happy Eyeballs v3 in Firefox",
       "score": 0,
       "meta": {}
     },
@@ -327,25 +333,31 @@
     },
     {
       "source": "hn",
-      "topic": "What makes a quantum programming language?",
+      "topic": "In-browser STM32 bare metal Arduino-like IDE",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Why does England have green belts?",
+      "topic": "Bookworm is a 3D PDF reader",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "End of an Era",
+      "topic": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "IEEE Commemorates 150 Years of the Telephone",
+      "topic": "Glibc cbrt is not monotonic",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "9 Mothers (YC P26) Is Hiring in Austin, TX",
       "score": 0,
       "meta": {}
     },
