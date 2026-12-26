@@ -102,7 +102,8 @@
     "cloudflare-blocks-users-who-try-to-avoid-being-fingerprinted",
     "show-hn-dardo-a-super-fast-open-source-rust-reimplementation-of",
     "llm-cli-simonw-for-developers-who-script-against-llm-apis-llm-cl",
-    "daedlock-hyperbox-hyper-fast-email-client-linux-macos-and-window"
+    "daedlock-hyperbox-hyper-fast-email-client-linux-macos-and-window",
+    "we-are-investigating-a-security-incident-affecting-the-gem-platf"
   ],
   "usedTopics": [
     "A Brief History of the Bloomberg Terminal",
@@ -283,7 +284,8 @@
     "llm-cli-simonw: For developers who script against LLM APIs, Llm Cli Simonw is the command line tool that sends prompts, streams replies, and",
     "A full 0-click AirDrop chain from a TLS bug",
     "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-    "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
+    "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "We are investigating a security incident affecting the Gem platform"
   ],
-  "lastRun": "2026-12-26T13:08:14.688Z"
+  "lastRun": "2026-12-26T21:55:53.748Z"
 }
