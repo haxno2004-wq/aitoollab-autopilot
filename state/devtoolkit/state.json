@@ -282,7 +282,8 @@
     "qwen-code-cli: For developers working from the terminal, Qwen Code CLI is the Windows command line tool that sends code questions to Qwen mo",
     "llm-cli-simonw: For developers who script against LLM APIs, Llm Cli Simonw is the command line tool that sends prompts, streams replies, and",
     "A full 0-click AirDrop chain from a TLS bug",
-    "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
+    "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+    "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
   ],
-  "lastRun": "2026-12-25T23:01:42.365Z"
+  "lastRun": "2026-12-26T13:08:14.688Z"
 }
