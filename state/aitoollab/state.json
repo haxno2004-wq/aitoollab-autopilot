@@ -116,7 +116,8 @@
     "cloudflare-blocks-users-who-try-to-avoid-being-fingerprinted",
     "ask-hn-best-book-you-read-in-2026",
     "open-source-ai-backers-are-organizing-for-a-washington-fight",
-    "ask-hn-does-anthropic-use-opted-out-claude-traces-to-build-rl-en"
+    "ask-hn-does-anthropic-use-opted-out-claude-traces-to-build-rl-en",
+    "we-are-investigating-a-security-incident-affecting-the-gem-platf"
   ],
   "usedTopics": [
     "logo-design-skill: A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, test",
@@ -305,7 +306,8 @@
     "Open-source AI backers are organizing for a Washington fight",
     "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
     "Freenet 1.0",
-    "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
+    "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "We are investigating a security incident affecting the Gem platform"
   ],
-  "lastRun": "2026-12-26T13:07:23.810Z"
+  "lastRun": "2026-12-26T21:55:34.971Z"
 }
