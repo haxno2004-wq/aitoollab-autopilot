@@ -1,15 +1,15 @@
 {
-  "fetchedAt": "2026-12-27T13:19:20.585Z",
+  "fetchedAt": "2026-12-27T22:20:34.634Z",
   "candidates": [
     {
       "source": "hn",
       "topic": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "score": 5,
+      "score": 6,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "topic": "Pulling Up the Ladder, Locking Down the Future",
       "score": 4,
       "meta": {}
     },
@@ -21,43 +21,55 @@
     },
     {
       "source": "hn",
-      "topic": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Roughly Here: Finds where you are from network delay alone",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "New Collision Attacks on SHA-512",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Asahi Linux Progress Linux 7.4",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "I spent 4 days trying to fake a human mouse",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Dav1d 1.6.0 Concorde",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "topic": "Model_Citizens: 40th Chaos Communication Congress",
       "score": 2,
       "meta": {}
     },
@@ -69,97 +81,91 @@
     },
     {
       "source": "hn",
-      "topic": "State of Obsidian 2026",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "We Built the Saturn V",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Dav1d 1.6.0 Concorde",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Asahi Linux Progress Linux 7.4",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "score": 1,
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "score": 1,
+      "topic": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Kioxia develops firmware-based SSD recovery for radiation errors in orbit",
-      "score": 1,
+      "topic": "New stool test detects 90% of colorectal cancer cases",
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Windows 3.1 source code leaked",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Experimental Rust verifier for the SHRINCS signature scheme",
+      "topic": "AI debt insurance cost surges to record level",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "He was one of the World's most wanted men. So he bought a west African country",
+      "topic": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Managers, here's why you should still hire human engineers",
+      "topic": "Everything I know about arithmetic tensor geometry",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Neural nets, fluids and splats on a 1988 console [video]",
+      "topic": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Revisiting Windows NT circa April 1991",
+      "topic": "The anime girl blocking bots from websites",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "I spent 4 days trying to fake a human mouse",
+      "topic": "Predictive store forwarding on Zen 3",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Full Birch and Swinnerton-Dyer Conjecture",
+      "topic": "How Does the P-85 EPiano2 Bark?",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Unraveling the Iridescence of Bird Feathers",
+      "topic": "The Vindication of Ernst Mach?",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Frequency Modulation Synthesis",
       "score": 0,
       "meta": {}
     }
