@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T22:20:34.427Z",
+  "fetchedAt": "2026-12-28T16:41:19.915Z",
   "candidates": [
     {
       "source": "hn",
@@ -9,12 +9,6 @@
         "points": 20,
         "url": "https://github.com/katanemo/archgw"
       }
-    },
-    {
-      "source": "hn",
-      "topic": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "score": 6,
-      "meta": {}
     },
     {
       "source": "hn",
@@ -45,31 +39,13 @@
     },
     {
       "source": "hn",
-      "topic": "Pulling Up the Ladder, Locking Down the Future",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "topic": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
       "score": 4,
       "meta": {}
     },
@@ -99,25 +75,37 @@
     },
     {
       "source": "hn",
-      "topic": "New Collision Attacks on SHA-512",
+      "topic": "I'm Exhausted",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Asahi Linux Progress Linux 7.4",
+      "topic": "Writing Leads to Thinking",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "I spent 4 days trying to fake a human mouse",
+      "topic": "I Give Up on Games",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "topic": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Ask HN: What are you building in your Christmas holidays?",
       "score": 3,
       "meta": {}
     },
@@ -165,49 +153,25 @@
     },
     {
       "source": "hn",
-      "topic": "Dav1d 1.6.0 Concorde",
+      "topic": "OpenSSH 10.7 Released",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Model_Citizens: 40th Chaos Communication Congress",
+      "topic": "University of Arizona Systems Down After Cybersecurity Incident",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Dither is a programming language for creative coding",
+      "topic": "Insecure RSA Keys in China's Passport-Issuing Certificates",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "New stool test detects 90% of colorectal cancer cases",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "topic": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
       "score": 2,
       "meta": {}
     },
@@ -231,31 +195,43 @@
     },
     {
       "source": "hn",
-      "topic": "Windows 3.1 source code leaked",
+      "topic": "NetHack 5.0.1",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "AI debt insurance cost surges to record level",
+      "topic": "Joining Thinking Machines",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+      "topic": "FastAPI now supports MCP (powered by FastMCP)",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Everything I know about arithmetic tensor geometry",
+      "topic": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "topic": "Magic the Gathering and D&D staff have unionized",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
       "score": 1,
       "meta": {}
     },
@@ -333,31 +309,37 @@
     },
     {
       "source": "hn",
-      "topic": "The anime girl blocking bots from websites",
+      "topic": "Using Codex for echolocation on a Pixel 8",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Predictive store forwarding on Zen 3",
+      "topic": "Exploring CPU Caches",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "How Does the P-85 EPiano2 Bark?",
+      "topic": "QBasically",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The Vindication of Ernst Mach?",
+      "topic": "Simulating audio effects with SPICE",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Frequency Modulation Synthesis",
+      "topic": "Unbricking a Fiio Echo Mini",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Are the Pelicans Unique?",
       "score": 0,
       "meta": {}
     },
