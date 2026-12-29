@@ -1,28 +1,10 @@
 {
-  "fetchedAt": "2026-12-28T16:41:17.329Z",
+  "fetchedAt": "2026-12-29T01:57:25.280Z",
   "candidates": [
-    {
-      "source": "github",
-      "topic": "llm-cli-simonw: For developers who script against LLM APIs, Llm Cli Simonw is the command line tool that sends prompts, streams replies, and",
-      "score": 6,
-      "meta": {
-        "stars": 468,
-        "url": "https://github.com/Mehmet-team16/llm-cli-simonw"
-      }
-    },
-    {
-      "source": "github",
-      "topic": "qwen-code-cli: For developers working from the terminal, Qwen Code CLI is the Windows command line tool that sends code questions to Qwen mo",
-      "score": 6,
-      "meta": {
-        "stars": 462,
-        "url": "https://github.com/lukman-grigoriev-21/qwen-code-cli"
-      }
-    },
     {
       "source": "hn",
       "topic": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "score": 5,
+      "score": 6,
       "meta": {}
     },
     {
@@ -33,157 +15,157 @@
     },
     {
       "source": "hn",
-      "topic": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "topic": "Anthropic is stealing researchers' work and banning their accounts?",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "I'm Exhausted",
+      "topic": "Linux man-pages are no longer maintained due to lack of funding",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Time to DeClaude",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Writing Leads to Thinking",
+      "topic": "US launches airstrikes on Cuba",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "I Give Up on Games",
+      "topic": "Check if Claude's trojan ran on your device",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "topic": "Claymation with Three.js",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "topic": "OpenSSH 10.7",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Ask HN: What are you building in your Christmas holidays?",
+      "topic": "Major breach of Ansible's official registry",
       "score": 3,
       "meta": {}
     },
     {
-      "source": "github",
-      "topic": "agno-agents: Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and memory m",
+      "source": "hn",
+      "topic": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
       "score": 3,
-      "meta": {
-        "stars": 463,
-        "url": "https://github.com/masonzhou848/agno-agents"
-      }
-    },
-    {
-      "source": "github",
-      "topic": "goose-ai: Goose AI provides a local agent for Windows developers, pairing extensible MCP tooling with autonomous task execution and a reusab",
-      "score": 3,
-      "meta": {
-        "stars": 456,
-        "url": "https://github.com/L3iborisov07/goose-ai"
-      }
+      "meta": {}
     },
     {
       "source": "hn",
-      "topic": "OpenSSH 10.7 Released",
+      "topic": "What will enter the public domain in 2027?",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "University of Arizona Systems Down After Cybersecurity Incident",
+      "topic": "The Mind of a DeepSeek Engineer",
       "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Insecure RSA Keys in China's Passport-Issuing Certificates",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "NetHack 5.0.1",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Joining Thinking Machines",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "FastAPI now supports MCP (powered by FastMCP)",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Magic the Gathering and D&D staff have unionized",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Using Codex for echolocation on a Pixel 8",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Exploring CPU Caches",
-      "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "QBasically",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Mosquito biting preferences at a large music festival",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The recovery of the Morris Worm's original source code, after 38 years",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: Stem Fission, a new music source separation model",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Beyond the Git bottleneck: scaling Git on any server",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Springer Nature websites offline for days after cyberattack",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The future of electronics is European: A sovereign factory in Hamburg [video]",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Old cRPGs on a Cheap Plastic Handheld",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Simulating audio effects with SPICE",
+      "topic": "Lockfree Programming: A Mental Model",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Unbricking a Fiio Echo Mini",
+      "topic": "Inference Cooperative",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Are the Pelicans Unique?",
+      "topic": "Progress in the slow removal of high memory",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Removing a fraud prevention test from Claude",
       "score": 0,
       "meta": {}
     }
