@@ -1,21 +1,9 @@
 {
-  "fetchedAt": "2026-12-29T01:57:25.280Z",
+  "fetchedAt": "2026-12-29T15:02:00.144Z",
   "candidates": [
     {
       "source": "hn",
-      "topic": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "score": 6,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Anthropic is stealing researchers' work and banning their accounts?",
+      "topic": "Check if Claude Desktop's hidden device check ran on your computer",
       "score": 4,
       "meta": {}
     },
@@ -27,7 +15,13 @@
     },
     {
       "source": "hn",
-      "topic": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "topic": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The recovery of the Morris Worm's original source code, after 38 years",
       "score": 4,
       "meta": {}
     },
@@ -39,133 +33,121 @@
     },
     {
       "source": "hn",
-      "topic": "US launches airstrikes on Cuba",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Check if Claude's trojan ran on your device",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Claymation with Three.js",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "OpenSSH 10.7",
+      "topic": "Removing a fraud prevention test from Claude",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Major breach of Ansible's official registry",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+      "topic": "The Mind of a DeepSeek Engineer",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "What will enter the public domain in 2027?",
-      "score": 2,
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The Mind of a DeepSeek Engineer",
-      "score": 2,
+      "topic": "OpenRouter for Uncensored Models",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "QBasically",
-      "score": 2,
+      "topic": "Anthropic removes Claude feature that silently scanned your devices",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Mosquito biting preferences at a large music festival",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Those times the US military tried to shoot down the planet Venus",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The recovery of the Morris Worm's original source code, after 38 years",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Stem Fission, a new music source separation model",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Beyond the Git bottleneck: scaling Git on any server",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Springer Nature websites offline for days after cyberattack",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The future of electronics is European: A sovereign factory in Hamburg [video]",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Old cRPGs on a Cheap Plastic Handheld",
-      "score": 0,
+      "topic": "NetBSD: The operating system that refuses to retire",
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Lockfree Programming: A Mental Model",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Gratitude in the Time of Private Equity",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Taming Reward Seeking in Inkling 2 Small and Mini",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Orbit verticality and size as predictors of vertical pupils in nocturnal mammals",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Milk and Cookies: An Abstract Algebra",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Inference Cooperative",
+      "topic": "ESPC386: An ESP32-Powered PC Emulator",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Progress in the slow removal of high memory",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Removing a fraud prevention test from Claude",
+      "topic": "Sinclair's Mysterious Japanese Laptop",
       "score": 0,
       "meta": {}
     }

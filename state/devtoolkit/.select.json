@@ -1,10 +1,10 @@
 {
-  "pickedAt": "2026-12-29T01:57:25.319Z",
-  "topic": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+  "pickedAt": "2026-12-29T15:02:00.187Z",
+  "topic": "Check if Claude Desktop's hidden device check ran on your computer",
   "angle": "a hands-on review framing: what it is, where it shines, where it fails, and who should use it",
-  "slug": "owasp-llm-v2-0-and-nist-ai-600-1-vendor-procurement-kit-and-cli",
+  "slug": "check-if-claude-desktops-hidden-device-check-ran-on-your-compute",
   "source": "hn",
   "sourceMeta": {},
-  "finalScore": 6,
-  "remaining": 25
+  "finalScore": 4,
+  "remaining": 24
 }
