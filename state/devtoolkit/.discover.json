@@ -1,153 +1,165 @@
 {
-  "fetchedAt": "2026-12-29T15:02:00.144Z",
+  "fetchedAt": "2026-12-29T23:42:20.318Z",
   "candidates": [
     {
       "source": "hn",
-      "topic": "Check if Claude Desktop's hidden device check ran on your computer",
+      "topic": "Ask HN: Best short but information dense books?",
+      "score": 5,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Unauthorized exfiltration from a testing environment",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Linux man-pages are no longer maintained due to lack of funding",
+      "topic": "A 26-year-old glibc bug that gives you root without a password",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "topic": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The recovery of the Morris Worm's original source code, after 38 years",
+      "topic": "1700 rave tapes uploaded to the Internet Archive",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Time to DeClaude",
+      "topic": "Europe's Electricity, Live",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Claymation with Three.js",
+      "topic": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Removing a fraud prevention test from Claude",
+      "topic": "Small, quirky, needy: building language models from scratch [video]",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The Mind of a DeepSeek Engineer",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "What will enter the public domain in 2027?",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "OpenRouter for Uncensored Models",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Anthropic removes Claude feature that silently scanned your devices",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Mosquito biting preferences at a large music festival",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Those times the US military tried to shoot down the planet Venus",
+      "topic": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "NetBSD: The operating system that refuses to retire",
+      "topic": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Lockfree Programming: A Mental Model",
+      "topic": "We have forgotten that privacy is a means, not a goal [video]",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Why is everyone making the same game?",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Gratitude in the Time of Private Equity",
+      "topic": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Taming Reward Seeking in Inkling 2 Small and Mini",
+      "topic": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+      "topic": "The next wave of software innovation will come from removing layers",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+      "topic": "Using Merkle trees as a final line of defense and a challenge",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+      "topic": "String operations are evil, pick a better data structure instead",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Orbit verticality and size as predictors of vertical pupils in nocturnal mammals",
+      "topic": "NTP Pool: Overserved and underserved countries",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Milk and Cookies: An Abstract Algebra",
+      "topic": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "REMspace founder Michael Raduga's experiments with lucid dreaming",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "5.4M Solar Panels",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "ESPC386: An ESP32-Powered PC Emulator",
+      "topic": "TexFont: A font that typesets LaTeX",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Sinclair's Mysterious Japanese Laptop",
+      "topic": "How Postgres Gets Developed",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Building a Statically Typed Shell",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Scientists turned fish cells into lasers",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Happy 17th Birthday to Krebsonsecurity.com",
       "score": 0,
       "meta": {}
     }
