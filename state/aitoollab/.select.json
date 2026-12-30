@@ -1,10 +1,10 @@
 {
-  "pickedAt": "2026-12-29T23:42:16.575Z",
-  "topic": "Ask HN: Best short but information dense books?",
+  "pickedAt": "2026-12-30T14:20:53.776Z",
+  "topic": "A 26-year-old glibc bug that gives you root without a password",
   "angle": "a hands-on review framing: what it is, where it shines, where it fails, and who should use it",
-  "slug": "ask-hn-best-short-but-information-dense-books",
+  "slug": "a-26-year-old-glibc-bug-that-gives-you-root-without-a-password",
   "source": "hn",
   "sourceMeta": {},
-  "finalScore": 5,
-  "remaining": 42
+  "finalScore": 4,
+  "remaining": 39
 }
