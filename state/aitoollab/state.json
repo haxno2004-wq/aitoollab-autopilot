@@ -117,7 +117,8 @@
     "ask-hn-best-book-you-read-in-2026",
     "open-source-ai-backers-are-organizing-for-a-washington-fight",
     "ask-hn-does-anthropic-use-opted-out-claude-traces-to-build-rl-en",
-    "we-are-investigating-a-security-incident-affecting-the-gem-platf"
+    "we-are-investigating-a-security-incident-affecting-the-gem-platf",
+    "how-llms-work-an-intuitive-and-visual-guide"
   ],
   "usedTopics": [
     "logo-design-skill: A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, test",
@@ -314,7 +315,8 @@
     "Anthropic is stealing researchers' work and banning their accounts?",
     "Check if Claude Desktop's hidden device check ran on your computer",
     "Ask HN: Best short but information dense books?",
-    "A 26-year-old glibc bug that gives you root without a password"
+    "A 26-year-old glibc bug that gives you root without a password",
+    "How LLMs work, an intuitive and visual guide"
   ],
-  "lastRun": "2026-12-30T14:26:15.313Z"
+  "lastRun": "2026-12-30T23:42:25.704Z"
 }

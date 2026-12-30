@@ -1,12 +1,6 @@
 {
-  "fetchedAt": "2026-12-30T14:20:53.740Z",
+  "fetchedAt": "2026-12-30T23:39:51.916Z",
   "candidates": [
-    {
-      "source": "hn",
-      "topic": "Ask HN: Best short but information dense books?",
-      "score": 7,
-      "meta": {}
-    },
     {
       "source": "hn",
       "topic": "Show HN: archgw: open-source, intelligent proxy for AI agents, built on Envoy",
@@ -15,6 +9,18 @@
         "points": 20,
         "url": "https://github.com/katanemo/archgw"
       }
+    },
+    {
+      "source": "hn",
+      "topic": "How LLMs work, an intuitive and visual guide",
+      "score": 6,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "RSS is the best social media network/platform/protocol, here's why",
+      "score": 6,
+      "meta": {}
     },
     {
       "source": "hn",
@@ -45,43 +51,31 @@
     },
     {
       "source": "hn",
-      "topic": "Unauthorized exfiltration from a testing environment",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "A 26-year-old glibc bug that gives you root without a password",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "topic": "'I'd like to speak to a human.' In California, that will soon be a right",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "topic": "A list of websites that are closed for the holidays",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The next wave of software innovation will come from removing layers",
+      "topic": "Surging electricity investment is transforming life in the global south",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Debunking the cats vs. snakes response time myth",
       "score": 4,
       "meta": {}
     },
@@ -111,43 +105,19 @@
     },
     {
       "source": "hn",
-      "topic": "Europe's Electricity, Live",
+      "topic": "Ladybird is now available for Windows",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Happy 17th Birthday to Krebsonsecurity.com",
+      "topic": "Withings' reverses banning GrapheneOS after pressure",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Small, quirky, needy: building language models from scratch [video]",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "We have forgotten that privacy is a means, not a goal [video]",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "topic": "How to Install Anubis on SteamOS",
       "score": 3,
       "meta": {}
     },
@@ -189,19 +159,25 @@
     },
     {
       "source": "hn",
-      "topic": "String operations are evil",
+      "topic": "Down the USB-C rabbit hole",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Show HN: Websites that closed for the holidays for security reasons",
+      "topic": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "A fast, formally verified, and trustworthy Wasm compiler",
+      "topic": "A rare portrait of the newsroom on the night the Titanic sank",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "ARMing Java: digging into an obscure hardware JVM",
       "score": 2,
       "meta": {}
     },
@@ -225,31 +201,37 @@
     },
     {
       "source": "hn",
-      "topic": "Beating Neural Nets with Code",
+      "topic": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Why is it so hard to buy things that work?",
+      "topic": "Cryptography's Main-Character-Syndrome Problem",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "ARMing Java: digging into an obscure hardware JVM",
+      "topic": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "topic": "Past Imperfect: The art of telling the full story",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "topic": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
       "score": 1,
       "meta": {}
     },
@@ -327,13 +309,31 @@
     },
     {
       "source": "hn",
-      "topic": "Beating Super Mario Bros. In Under 1 Minute",
+      "topic": "Terminal Graphics Kit",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The Usefulness of Useless Knowledge",
+      "topic": "Ask HN: Which Linux distros are your favs?",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "My Dinner with Rasputin",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Why Copenhagen is the coolest place to knit",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "A Forge for Fossil Repositories",
       "score": 0,
       "meta": {}
     },
