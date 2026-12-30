@@ -1,10 +1,10 @@
 {
-  "pickedAt": "2026-12-30T14:20:53.776Z",
-  "topic": "A 26-year-old glibc bug that gives you root without a password",
-  "angle": "a hands-on review framing: what it is, where it shines, where it fails, and who should use it",
-  "slug": "a-26-year-old-glibc-bug-that-gives-you-root-without-a-password",
+  "pickedAt": "2026-12-30T23:39:51.959Z",
+  "topic": "How LLMs work, an intuitive and visual guide",
+  "angle": "a step-by-step workflow tutorial with concrete setup advice and common pitfalls",
+  "slug": "how-llms-work-an-intuitive-and-visual-guide",
   "source": "hn",
   "sourceMeta": {},
-  "finalScore": 4,
+  "finalScore": 6,
   "remaining": 39
 }
