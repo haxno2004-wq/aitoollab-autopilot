@@ -1,10 +1,13 @@
 {
-  "pickedAt": "2026-12-30T14:20:54.646Z",
-  "topic": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-  "angle": "a hands-on review framing: what it is, where it shines, where it fails, and who should use it",
-  "slug": "fingerprinting-the-terminally-online-lies-damned-lies-and-term-x",
-  "source": "hn",
-  "sourceMeta": {},
-  "finalScore": 6,
-  "remaining": 23
+  "pickedAt": "2026-12-30T23:39:49.913Z",
+  "topic": "cyberpulse-cli:  Cyberpunk-styled AI & system automation CLI tool for developers",
+  "angle": "a step-by-step workflow tutorial with concrete setup advice and common pitfalls",
+  "slug": "cyberpulse-cli-cyberpunk-styled-ai-system-automation-cli-tool-fo",
+  "source": "github",
+  "sourceMeta": {
+    "stars": 149,
+    "url": "https://github.com/garden-36/cyberpulse-cli"
+  },
+  "finalScore": 9,
+  "remaining": 24
 }
