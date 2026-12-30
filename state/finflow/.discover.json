@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-29T23:42:19.469Z",
+  "fetchedAt": "2026-12-30T14:20:53.387Z",
   "candidates": [
     {
       "source": "hn",
       "topic": "Ask HN: Best short but information dense books?",
-      "score": 5,
+      "score": 7,
       "meta": {}
     },
     {
@@ -21,13 +21,31 @@
     },
     {
       "source": "hn",
+      "topic": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
       "topic": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "1700 rave tapes uploaded to the Internet Archive",
+      "topic": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The next wave of software innovation will come from removing layers",
       "score": 4,
       "meta": {}
     },
@@ -39,7 +57,7 @@
     },
     {
       "source": "hn",
-      "topic": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "topic": "Happy 17th Birthday to Krebsonsecurity.com",
       "score": 3,
       "meta": {}
     },
@@ -51,115 +69,85 @@
     },
     {
       "source": "hn",
-      "topic": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "score": 2,
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "We have forgotten that privacy is a means, not a goal [video]",
-      "score": 2,
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Why is everyone making the same game?",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The next wave of software innovation will come from removing layers",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Using Merkle trees as a final line of defense and a challenge",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "String operations are evil, pick a better data structure instead",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "NTP Pool: Overserved and underserved countries",
-      "score": 1,
+      "topic": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "String operations are evil",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: Websites that closed for the holidays for security reasons",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "A fast, formally verified, and trustworthy Wasm compiler",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Beating Neural Nets with Code",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "REMspace founder Michael Raduga's experiments with lucid dreaming",
+      "topic": "Why is it so hard to buy things that work?",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "5.4M Solar Panels",
+      "topic": "ARMing Java: digging into an obscure hardware JVM",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Beating Super Mario Bros. In Under 1 Minute",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "TexFont: A font that typesets LaTeX",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "How Postgres Gets Developed",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Building a Statically Typed Shell",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Scientists turned fish cells into lasers",
-      "score": 0,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Happy 17th Birthday to Krebsonsecurity.com",
+      "topic": "The Usefulness of Useless Knowledge",
       "score": 0,
       "meta": {}
     }
