@@ -119,7 +119,8 @@
     "ask-hn-does-anthropic-use-opted-out-claude-traces-to-build-rl-en",
     "we-are-investigating-a-security-incident-affecting-the-gem-platf",
     "how-llms-work-an-intuitive-and-visual-guide",
-    "california-outlaws-free-ai-tools-that-wont-tag-your-pictures"
+    "california-outlaws-free-ai-tools-that-wont-tag-your-pictures",
+    "chromium-the-open-source-web-browser-google-chrome-is-built-from"
   ],
   "usedTopics": [
     "logo-design-skill: A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, test",
@@ -318,7 +319,8 @@
     "Ask HN: Best short but information dense books?",
     "A 26-year-old glibc bug that gives you root without a password",
     "How LLMs work, an intuitive and visual guide",
-    "California outlaws free AI tools that won't tag your pictures"
+    "California outlaws free AI tools that won't tag your pictures",
+    "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid"
   ],
-  "lastRun": "2026-12-31T14:34:24.590Z"
+  "lastRun": "2026-12-31T23:41:36.044Z"
 }
