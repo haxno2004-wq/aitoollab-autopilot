@@ -1,13 +1,10 @@
 {
-  "pickedAt": "2026-12-30T23:39:49.913Z",
-  "topic": "cyberpulse-cli:  Cyberpunk-styled AI & system automation CLI tool for developers",
-  "angle": "a step-by-step workflow tutorial with concrete setup advice and common pitfalls",
-  "slug": "cyberpulse-cli-cyberpunk-styled-ai-system-automation-cli-tool-fo",
-  "source": "github",
-  "sourceMeta": {
-    "stars": 149,
-    "url": "https://github.com/garden-36/cyberpulse-cli"
-  },
-  "finalScore": 9,
-  "remaining": 24
+  "pickedAt": "2026-12-31T14:33:28.691Z",
+  "topic": "California outlaws free AI tools that won't tag your pictures",
+  "angle": "a curated alternatives/shortlist guide with honest trade-offs",
+  "slug": "california-outlaws-free-ai-tools-that-wont-tag-your-pictures",
+  "source": "hn",
+  "sourceMeta": {},
+  "finalScore": 7,
+  "remaining": 27
 }
