@@ -1,177 +1,153 @@
 {
-  "fetchedAt": "2027-01-01T14:58:39.948Z",
+  "fetchedAt": "2027-01-01T23:44:00.395Z",
   "candidates": [
     {
       "source": "hn",
-      "topic": "Ask HN: Good alternatives to Claude?",
+      "topic": "localhost has automatic subdomains",
       "score": 6,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "localhost has automatic subdomains",
-      "score": 5,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "River-1-Base: 2.66T-parameter open-weight model",
+      "topic": "What if the bottleneck is software demand, not supply?",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "topic": "Ask HN: What career will you switch to when AI replaces developers?",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "topic": "Ask HN: What tools are you using to avoid AI lock in?",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "score": 4,
+      "topic": "Tell HN: Travis CI shutting down by July 2027",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Optimus Gen 3 plays soccer [video]",
+      "topic": "Newer Claude seems more willing to implement user tracking",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "How to squeeze a ballet into 64KiB",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "The frustrations of Show HN in the AI age",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "topic": "The Bell: A Muon Detecting Christmas Ornament",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Tell HN: You can't ever change your Anthropic email",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Squid reveal a different evolutionary route to complex nervous systems",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Humans will walk on the Moon again before HS2 is finished",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Another jaguar spotted in Arizona, raising hope for species in US",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Espix: A small Unix-like operating system for the ESP32",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Open Problems in History",
+      "topic": "Chongqing on Cyberpunk 35mm",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Bliss lies on the other side of boredom",
+      "topic": "Public Domain Day 2027 in Literature",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Keeping SSH keys off my laptop",
+      "topic": "Detecting speech without AI in just 18 KiB of C",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Nice Plaintext Formats",
+      "topic": "Vim flaw allows Linux, macOS command execution when opening files",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The Joy of Kintsugi",
+      "topic": "Ask HN: What hidden gems did you ship in 2026?",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "When Dennis Hopper learned his father faked his death to spy in WWII",
+      "topic": "Is there anything left in the dream of cold fusion?",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "How not to release historic source code",
+      "topic": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "topic": "They got hooked on farming in videogames. Now they're trying to do it for real",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Beating Posits at Their Own Game: Takum Arithmetic",
+      "topic": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "My ears are getting worse and disk space is getting more expensive",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Blood on Z80: Porting a 2026 Systems Language to a 1976 Processor",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "A new generation of futexes",
+      "topic": "Ask HN: Print magazines worth supporting?",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "\"Read Kierkegaard. And Flush.\"",
+      "topic": "Fil-C's Legacy Capability Models",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "TinyGo on a Macintosh Plus",
+      "topic": "2026 Letter",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Lisp Interpreter in SQL",
+      "topic": "6K Monitors",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "40C3: The (Esperanto) ET-SoC-1 talk [video]",
+      "topic": "We got a copy of a scammer's computer drive",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Italian Radio 1983: A technical discussion",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Weirdstuff Warehouse Reopens",
       "score": 0,
       "meta": {}
     }
