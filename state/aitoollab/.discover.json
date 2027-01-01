@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T23:39:08.210Z",
+  "fetchedAt": "2027-01-01T14:58:20.508Z",
   "candidates": [
     {
       "source": "hn",
@@ -12,6 +12,12 @@
     },
     {
       "source": "hn",
+      "topic": "Ask HN: Good alternatives to Claude?",
+      "score": 6,
+      "meta": {}
+    },
+    {
+      "source": "hn",
       "topic": "Ask HN: What are some actual use cases of AI Agents right now?",
       "score": 5,
       "meta": {
@@ -21,7 +27,7 @@
     },
     {
       "source": "hn",
-      "topic": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "topic": "localhost has automatic subdomains",
       "score": 5,
       "meta": {}
     },
@@ -45,25 +51,25 @@
     },
     {
       "source": "hn",
-      "topic": "ChatGPT Desktop uploads local code with training and analytics off",
-      "score": 4,
-      "meta": {}
-    },
-    {
-      "source": "hn",
       "topic": "River-1-Base: 2.66T-parameter open-weight model",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "topic": "Tell HN: Opus 5.5 is aggressively checking licenses",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Cyclone vs. the file cache: Benchmarking a memory-mapped page cache",
+      "topic": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "score": 4,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
       "score": 4,
       "meta": {}
     },
@@ -90,48 +96,6 @@
         "points": 260,
         "url": "https://github.com/nex-crm/wuphf"
       }
-    },
-    {
-      "source": "hn",
-      "topic": "Tell HN: Happy New Year",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Claude Sift Beacon Evidence",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Ask HN: Good Alternatives to Claude?",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Eliminating Dead Code: Strategies and Risks",
-      "score": 3,
-      "meta": {}
     },
     {
       "source": "hn",
@@ -171,31 +135,43 @@
     },
     {
       "source": "hn",
-      "topic": "Performance Prompts",
+      "topic": "Optimus Gen 3 plays soccer [video]",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "\"Good Enough\" Local Inference on Mac",
+      "topic": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "9,502 programming languages in one self-reproducing loop",
+      "topic": "Tell HN: You can't ever change your Anthropic email",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "topic": "Squid reveal a different evolutionary route to complex nervous systems",
       "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
+      "topic": "Humans will walk on the Moon again before HS2 is finished",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "score": 2,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Espix: A small Unix-like operating system for the ESP32",
       "score": 2,
       "meta": {}
     },
@@ -219,37 +195,67 @@
     },
     {
       "source": "hn",
-      "topic": "Niri 26.12 Released",
+      "topic": "Open Problems in History",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "topic": "Bliss lies on the other side of boredom",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "topic": "Keeping SSH keys off my laptop",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
+      "topic": "Nice Plaintext Formats",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+      "topic": "The Joy of Kintsugi",
       "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "topic": "When Dennis Hopper learned his father faked his death to spy in WWII",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "How not to release historic source code",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Beating Posits at Their Own Game: Takum Arithmetic",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "My ears are getting worse and disk space is getting more expensive",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Blood on Z80: Porting a 2026 Systems Language to a 1976 Processor",
       "score": 1,
       "meta": {}
     },
@@ -327,25 +333,31 @@
     },
     {
       "source": "hn",
-      "topic": "Simulation of Gravitation",
+      "topic": "A new generation of futexes",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Open Problems in History",
+      "topic": "\"Read Kierkegaard. And Flush.\"",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Fil-C Forks",
+      "topic": "TinyGo on a Macintosh Plus",
       "score": 0,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "No One Knows What's Coming",
+      "topic": "Lisp Interpreter in SQL",
+      "score": 0,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "40C3: The (Esperanto) ET-SoC-1 talk [video]",
       "score": 0,
       "meta": {}
     },
