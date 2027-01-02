@@ -1,6 +1,12 @@
 {
-  "fetchedAt": "2027-01-01T23:43:58.941Z",
+  "fetchedAt": "2027-01-02T13:45:21.345Z",
   "candidates": [
+    {
+      "source": "hn",
+      "topic": "Ask HN: What tools are you using to avoid AI lock in?",
+      "score": 7,
+      "meta": {}
+    },
     {
       "source": "github",
       "topic": "cyberpulse-cli:  Cyberpunk-styled AI & system automation CLI tool for developers",
@@ -12,8 +18,14 @@
     },
     {
       "source": "hn",
-      "topic": "localhost has automatic subdomains",
+      "topic": "2026 in LLMs: The year of tools in a loop",
       "score": 6,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "River-1-Base: 2.66T-parameter open-weight model",
+      "score": 4,
       "meta": {}
     },
     {
@@ -24,139 +36,133 @@
     },
     {
       "source": "hn",
-      "topic": "Ask HN: What career will you switch to when AI replaces developers?",
+      "topic": "Blood language: More sweat and tears than proper benchmarking",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Ask HN: What tools are you using to avoid AI lock in?",
+      "topic": "Maple Mono 8: open-source rounded monospace font with variable weight",
       "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Tell HN: Travis CI shutting down by July 2027",
-      "score": 3,
+      "topic": "The Anthropocene Reviewed: Auld Lang Syne (2019) [audio]",
+      "score": 4,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Newer Claude seems more willing to implement user tracking",
-      "score": 3,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "How to squeeze a ballet into 64KiB",
+      "topic": "Stewart Brand has died",
       "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "The frustrations of Show HN in the AI age",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "The Bell: A Muon Detecting Christmas Ornament",
-      "score": 2,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Chongqing on Cyberpunk 35mm",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Public Domain Day 2027 in Literature",
-      "score": 1,
-      "meta": {}
-    },
-    {
-      "source": "hn",
-      "topic": "Detecting speech without AI in just 18 KiB of C",
-      "score": 1,
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Vim flaw allows Linux, macOS command execution when opening files",
-      "score": 1,
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Detecting speech without AI in just 18 KiB of C",
+      "score": 3,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Ask HN: What hidden gems did you ship in 2026?",
-      "score": 1,
+      "score": 3,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Is there anything left in the dream of cold fusion?",
-      "score": 1,
+      "topic": "StarCraft Ghost Full Game Restored (Mostly)",
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
-      "score": 1,
+      "topic": "3D printing: How we print our own server parts",
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "They got hooked on farming in videogames. Now they're trying to do it for real",
-      "score": 1,
+      "topic": "Turn your Mermaid architecture into claymotion",
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
-      "score": 1,
+      "topic": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "score": 2,
       "meta": {}
     },
     {
       "source": "hn",
       "topic": "Ask HN: Print magazines worth supporting?",
-      "score": 0,
+      "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Fil-C's Legacy Capability Models",
-      "score": 0,
+      "topic": "My 250-kilowatt home radar system",
+      "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "2026 Letter",
-      "score": 0,
+      "topic": "How many hours does it take to make a friend?",
+      "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "6K Monitors",
-      "score": 0,
+      "topic": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "We got a copy of a scammer's computer drive",
-      "score": 0,
+      "topic": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Italian Radio 1983: A technical discussion",
-      "score": 0,
+      "topic": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "score": 1,
       "meta": {}
     },
     {
       "source": "hn",
-      "topic": "Weirdstuff Warehouse Reopens",
+      "topic": "Show HN: Japanese Bug Fights but it's just a signed distance field",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Semaglutide linked to 5 kg weight loss but no increase in daily steps",
+      "score": 1,
+      "meta": {}
+    },
+    {
+      "source": "hn",
+      "topic": "Fonts Can Do What?",
       "score": 0,
       "meta": {}
     }
