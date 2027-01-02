@@ -1,10 +1,10 @@
 {
-  "pickedAt": "2027-01-01T23:43:56.515Z",
-  "topic": "localhost has automatic subdomains",
-  "angle": "a step-by-step workflow tutorial with concrete setup advice and common pitfalls",
-  "slug": "localhost-has-automatic-subdomains",
+  "pickedAt": "2027-01-02T13:45:20.570Z",
+  "topic": "Ask HN: What tools are you using to avoid AI lock in?",
+  "angle": "a hands-on review framing: what it is, where it shines, where it fails, and who should use it",
+  "slug": "ask-hn-what-tools-are-you-using-to-avoid-ai-lock-in",
   "source": "hn",
   "sourceMeta": {},
-  "finalScore": 6,
-  "remaining": 40
+  "finalScore": 7,
+  "remaining": 42
 }
